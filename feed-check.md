@@ -1,90 +1,96 @@
 # Feed check
 
-Run: 2026-11-28T12:02:07.019Z
+Run: 2026-11-28T22:25:02.027Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 50 | https://n1info.rs/feed/ | 50 | 1 |
+| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 2 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +72) | 76 | 0 |
-| Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 1 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +79) | 77 | 0 |
+| Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"svet":13,"hronika":5,"politika":8,"region":6,"drustvo":3,"zdravlje":1,"ostalo":3,"ekonomija":3,"zivot":5,"kultura":1,"sport":2}
-- [svet] U bombardovanju Gaze poginulo dvoje zaposlenih u Lekarima bez granica
-- [hronika] Apel Puteva Srbije: Bez zimske opreme ne krećite na put
-- [politika] Jovanović: SNS u teškoj situaciji, da su imali dobrog kandidata - raspisali bi predsedničke izbore i pre
-- [politika] Monarhisti neće učestvovati na predsedničkim izborima: Smatramo da na čelu države treba da bude kralj
-- [region] Igor Dodik: Svi funkcioneri, ministri, direktori, članovi kabineta proći će bezbednosne provere
-- [politika] Romska partija podržava Radomira Saičića: Sa jednakim razumevanjem predstavlja intelektualnu elitu i ljude sa margine
-  - flagged (self): Novi dan: Kampanja za izbor predsednika https://n1info.rs/najave-emisija/novi-dan-kampanja-za-izbor-predsednika/
+Categories: {"politika":13,"region":2,"drustvo":3,"hronika":2,"svet":8,"zivot":6,"ostalo":9,"ekonomija":4}
+- [politika] Karić za N1 potvrdio: Kandidovaću se za predsednika Srbije
+- [politika] Gašić: Nema saradnje sa Srpskom listom, razgovaramo sa opozicijom
+- [region] U Tirani 47 osoba zatražilo lekarsku pomoć tokom i posle protesta
+- [drustvo] "Scene su apokaliptične": Klizište kod Sremskih Karlovaca preti glavnom putu ka Novom Sadu
+- [hronika] Uhapšen osumnjičeni za ubistvo u Nišu: Muškarcu pesnicama zadao udarce u glavu
+- [region] Demokratska Crna Gora predlaže da srpski i crnogorski budu ravnopravno zastupljeni u procesu pristupanja EU
+  - flagged (self): Gledajte Dnevnik u 19h https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/
+  - flagged (self): Novi dan: Položaj i očekivanja nacionalnih manjina https://n1info.rs/najave-emisija/novi-dan-polozaj-i-ocekivanja-nacionalnih-manjina/
 
 Uncategorized sample (for tuning):
-- Tužilac Stamenković: Tužioci su sve aktivniji, ali ne svi, narod je rekao da hoće pravdu | https://n1info.rs/vesti/tuzilac-stamenkovic-tuzioci-su-sve-aktivniji-ali-ne-svi-narod-je-rekao-da-hoce-pravdu/ | tags: ["Vesti","branko stamenković","tužioci","tužilac","pravosuđe"]
-- Na današnji dan, 28. novembar: Magelan uplovio u Pacifik, umro Ante Marković... | https://n1info.rs/vesti/na-danasnji-dan-28-novembar-2026-godine/ | tags: ["Vesti","na današnji dan"]
-- ANEM: Lokalni funkcioner targetira redakciju portala Bujanovačke | https://n1info.rs/vesti/anem-lokalni-funkcioner-targetira-redakciju-portala-bujanovacke/ | tags: ["Vesti","bujanovačke","targetiranje novinara","novinari","targetiranje","targetiranje medija"]
+- AMSS upozorio vozače da zbog snega budu oprezni na području Avale i Kosmaja kod Beograda | https://n1info.rs/vesti/amss-upozorio-vozace-da-zbog-snega-budu-oprezni-na-podrucju-avale-i-kosmaja-kod-beograda/ | tags: ["Vesti","stanje na putevima","avala","amss","kosmaj"]
+- Dnevnik u 19 (27.11.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-27112026/ | tags: ["Dnevnik","vesti","dnevnik u 19","video","dnevnik"]
+- Putevi Srbije: U blizini tri tunela zbog snežnih padavina smanjeno ograničenje brzine vozila | https://n1info.rs/vesti/putevi-srbije-u-blizini-tri-tunela-zbog-sneznih-padavina-smanjeno-ogranicenje-brzine-vozila/ | tags: ["Vesti","putevi srbije","jp putevi srbije","sneg","tunel","stanje na putevima"]
+- Gledajte Dnevnik u 19h | https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/ | tags: ["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
+- Na Kopaoniku desetak centimetara snega | https://n1info.rs/vesti/kopaonik-trenutna-visina-sneznog-pokrivaca/ | tags: ["Vesti","kopaonik","snežni pokrivač","sneg"]
+- Dan uživo (27.11.2026) | https://n1info.rs/video/dan-uzivo/dan-uzivo-27112026/ | tags: ["Dan uživo","video","emisija","dan uzivo"]
+- Sneg u Kragujevcu pada 20 sati bez prestanka: Prvo sankanje, grudvanje i Sneško Belić ove zime (FOTO/VIDEO) | https://n1info.rs/vesti/sneg-kragujevac-sankanje-grudvanje-snesko-belic/ | tags: ["Vesti","sankanje","kragujevac","sneg","šumarice","sneško belić"]
+- Pokret Snaga Srbije: RIK da od nadležnih organa zatraži proveru podataka u biračkom spisku | https://n1info.rs/vesti/pokret-snaga-srbije-rik-da-od-nadleznih-organa-zatrazi-proveru-podataka-u-birackom-spisku/ | tags: ["Vesti","birački spisak","bogoljub karić","republička izborna komisija","pokret snaga srbije"]
 
 ## Nova.rs
-Categories: {"zabava":9,"sport":17,"hronika":7,"zivot":11,"svet":1,"drustvo":2,"zdravlje":1,"politika":1,"ostalo":1}
-- [zabava] Slavni italijanski zavodnik ponovo srećan u ljubavi: Uslikan sa 27 godina mlađom lepoticom (FOTO)
-- [sport] Slavna sportistkinja otkrila šokantne detalje o nasilju u srpskom sportu: Ovo je pet tačaka Studentske liste za promene
-- [hronika] Miroslav Filipović Fiki i još dve osobe uhapšene u Loznici: Sumnjiče se za paljenje vozila u Lozničkom Polju
-- [sport] Jago srušio Amerikance i naneo im bolan poraz u kvalifikacijama za Mundobasket
-- [zivot] Džejn Fonda došla u Beograd i oduševljeno priča o studentima, a direktorka Blica je intervjuiše i kiselo se smeška: Od slave kod Cece, preko Vučića u NIN-u do oskarovke, kratak je put
-- [svet] Veliki protivnik Makrona održao govor u kom je spomenuo poraze Vučića i Orbana: Najavio šta sve čeka Francusku ako postane predsednik
+Categories: {"sport":19,"drustvo":9,"hronika":4,"svet":4,"zivot":1,"zabava":6,"ekonomija":2,"politika":3,"ostalo":2}
+- [sport] Kostić zablistao, PSV juriša ka tituli VIDEO
+- [drustvo] Profesor Veljanovski: Opozicija nema argumente u slučaju Informer, ono što je on radio sa slobodom medija nema nikakve veze
+- [hronika] Uhapšen Nišlija, star 18 godina, zbog sumnje da je počinio ubistvo
+- [sport] Radnički pregazio Šapićev Novi Beograd i osvojio trofej u Kupu Srbije
+- [sport] Lukić i Ipsvič odoleli Aston Vili
+- [svet] Demokrate Crne Gore predložile dva zakona: Srpski jezik u institucijama EU, ravnopravna upotreba ćirilice i latinice
 
 Uncategorized sample (for tuning):
-- Probudi se - Cela emisija - 27.11.2026. | https://nova.rs/emisije/probudi-se-cela-emisija-27112026/ | tags: ["Emisije","probudi se cela emisija"]
+- Dnevnik - Cela emisija - 27.11.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-27112026/ | tags: ["Emisije","dnevnik cela emisija"]
+- Među nama - Cela emisija - 27.11.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-27112026/ | tags: ["Emisije","među nama cela emisija"]
 
 ## B92
-Categories: {"zivot":16,"ostalo":2,"sport":12,"drustvo":5,"ekonomija":10,"politika":6,"svet":11,"kultura":6,"zdravlje":6,"zabava":2,"tehnologija":1,"hronika":3}
-- [zivot] Amerikanka se javila srpskoj ambasadi zbog Radomira Saičića: "Gde se prijavljuje za boravak?" VIDEO
-- [ostalo] Džej Lo ima savršenu frizuru za prazničnu sezonu – neka vam bude inspiracija FOTO/VIDEO
-- [sport] Henman ne veruje u Đokovića: "Najveći je svih vremena, ali..."
-- [drustvo] Stigle nove doze vakcina protiv gripa u Novi Sad: Građani mogu da zakažu vakcinaciju
-- [ekonomija] Drastično poskupljenje: Skuplja struja za milione domaćinstava za čak 85 odsto
-- [politika] PSG podržao kandidaturu Radomira Saičića
+Categories: {"zivot":23,"sport":15,"svet":16,"region":2,"ekonomija":10,"zdravlje":3,"ostalo":2,"zabava":2,"hronika":3,"drustvo":2,"kultura":1,"politika":1}
+- [zivot] Jakov Jozinović otvorio dušu u Beogradu: "Hteli su da me zabrane" FOTO/VIDEO
+- [sport] Salah pogodio mrežu, pa promašio autobus VIDEO
+- [svet] Puklo između Rima i Kijeva?; Meloni zamerila Zelenskom: "Širiš sukob"
+- [sport] Palmeiras posle 58 godina dočekao osvetu u finalu Kopa Libertadores!
+- [region] Apsolutni haos na ulicama Tirane: Molotovljev koktel zapalio policajca – scene su dramatične VIDEO
+- [sport] Deveta u nizu za PSŽ, het-trik Vahija i iznenađenje u Le Manu
 
 Uncategorized sample (for tuning):
-- Džej Lo ima savršenu frizuru za prazničnu sezonu – neka vam bude inspiracija FOTO/VIDEO | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/288861/dzenifer-lopez-ima-savrsenu-frizuru-za-praznicnu-sezonu/vest | tags: ["Najnovije"]
-- Danas počinje Božićni post: Koliko traje i koja su osnovna pravila? | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/288804/danas-pocinje-bozicni-post/vest | tags: []
+- Novine: "Širi se prostor za istinu"; "Razbuktava se 'rat' tužilaca" FOTO | https://www.b92.net/info/razno/288965/novine-siri-se-prostor-za-istinu-razbuktava-se-rat-tuzilaca-foto/vest | tags: ["Info"]
+- Tajna savršene linije Emine Jahović u 45. godini zbog koje izgleda kao "bomba" FOTO | https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/288870/tajna-savrsene-linije-emine-jahovic-u-45-godini/vest | tags: []
 
 ## Blic
-Categories: {"svet":8,"kultura":5,"ekonomija":19,"zabava":13,"drustvo":6,"zivot":6,"hronika":4,"politika":8,"zdravlje":1}
-- [svet] "NESTAJU" Uznemirujuća studija: Neki od najvećih gradova u Africi tonu brže nego što se ranije mislilo, ugroženo 7 miliona ljudi
-- [kultura] Jedan od najcenjenijih holivudskih reditelja najavio kraj karijere: "Više nemam strpljenja kao nekada"
-- [ekonomija] Od januara novi iznosi naknada za auto-puteve u Srbiji: Evo računice za 100, 200 i 300 kilometara (tabele)
-- [zabava] Ovo je nova voditeljka RTS-a: Marija Kuzmanović se pojavila u jutarnjem programu, bila je student generacije
-- [drustvo] (VIDEO) ČAS JE LEVO, ČAS DESNO Dramatičan snimak kod Valjeva: Proklizavanje na opasnom prevoju i sa zimskim gumama, vozač pokušava da održi kontrolu
-- [zabava] "USRED NOĆI JE BAČENO NEŠTO JAČE OD PETARDE" Aca Kos o incidentu u zgradi u kojoj živi sa Čedom Jovanovićem: "Postoji video nadzor, ne plašim se"
-  - flagged (betting): MaxBet omogućio nastup Džanana Muse protiv Litvanije: Uz Zmajeve kada je najpotrebnije https://www.blic.rs/slobodno-vreme/maxbet-omogucio-nastup-dzanana-muse-protiv-litvanije/rgfxnwk
-
-## Politika
-Categories: {"hronika":6,"kultura":1,"ostalo":8,"sport":1,"ekonomija":1,"svet":3}
-- [hronika] U poplavama u Peruu i Ekvadoru poginule 34 osobe
-- [kultura] Izložba „Doba vere” od 3. decembra u Narodnom muzeju Srbije
-- [hronika] Više od 400 udesa u Bavarskoj zbog snega, prevrtali se kamioni
-- [ostalo] Grlić Radman: Obeštećenje bivših logoraša iz Morinja korak ka rešavanju otvorenih pitanja
-- [ostalo] Omaž Aleksandru Beliću u SANU
-- [ostalo] Dron zaustavio saobraćaj na aerodromu Keln–Bon
+Categories: {"svet":10,"zivot":20,"drustvo":6,"zabava":10,"hronika":8,"politika":9,"ekonomija":2,"ostalo":2,"zdravlje":1,"kultura":2}
+- [svet] Japan razmatra nabavku nuklearnih podmornica: Tokio menja bezbednosnu strategiju
+- [zivot] "Otišla sam na jedan dan, a ti meni zauvek, zašto?" Raskinula veridbu sa Bojanom Simićem malo pre njegovog tragičnog udesa, a sad poručuje: "Ništa nas rastaviti neće" (FOTO)
+- [drustvo] Najlepša fotografija današnje snežne idile stiže iz ovog grada u Srbiji: Pogledajte kako su mališani uživali u snežnom pokrivaču (Foto)
+- [zabava] DŽEJLA I JAKOV PRISNIJI VIŠE NEGO IKAD NA KONCERTU! Grle se i pevaju zajedno, a varnice sevaju samo tako, pevačica puca kako izgleda u haljini sa kristalima (Video)
+- [zivot] Veterinari otkrivaju: Ovo je 5 razloga zašto mačka obožava vaše krilo
+- [zivot] "NE MOGU, POGINUO MI JE OČUH" Sin Ivane Šašić u šoku zbog smrti Bojana Simića, pevačica otkrila tužne detalje: "Udario je u zid, nije pio dok je bio sa mnom"
 
 Uncategorized sample (for tuning):
-- Grlić Radman: Obeštećenje bivših logoraša iz Morinja korak ka rešavanju otvorenih pitanja | https://www.politika.rs/scc/clanak/807014/grlic-radman-obestecenje-bivsih-logorasa-iz-morinja-korak-ka-resavanju-otvorenih-pitanja | tags: []
-- Omaž Aleksandru Beliću u SANU | https://www.politika.rs/scc/clanak/807013/omaz-aleksandru-belicu-u-sanu | tags: []
-- Dron zaustavio saobraćaj na aerodromu Keln–Bon | https://www.politika.rs/scc/clanak/807012/dron-zaustavio-saobracaj-na-aerodromu-keln-bon | tags: []
-- IDF se vraća obuci kako bi ispravio propuste od 7. oktobra | https://www.politika.rs/scc/clanak/807010/idf-se-vraca-obuci-kako-bi-ispravio-propuste-od-7-oktobra | tags: []
-- U Srbiji sutra oblačno i hladno, do tri stepena | https://www.politika.rs/scc/clanak/807008/u-srbiji-sutra-oblacno-i-hladno-do-tri-stepena | tags: []
-- Talibani u provinciji Balk zabranili upotrebu ženskih imena u dokumentima | https://www.politika.rs/scc/clanak/807004/talibani-u-provinciji-balk-zabranili-upotrebu-zenskih-imena-u-dokumentima | tags: []
-- Milijarder kupuje „Lukoil” bez gotovine, za NIS to ne može da bude slučaj | https://www.politika.rs/scc/clanak/806918/milijarder-kupuje-lukoil-bez-gotovine-za-nis-to-ne-moze-da-bude-slucaj | tags: []
-- Jubilej Andžeja Vajde | https://www.politika.rs/scc/clanak/807003/jubilej-andzeja-vajde | tags: []
+- Američki sveštenik koji želi da ukine pravo glasa ženama | https://www.blic.rs/bbc/americki-svestenik-koji-zeli-da-ukine-pravo-glasa-zenama/bg1sy75 | tags: []
+- Zašto mi porodica nije rekla da sam crnkinja | https://www.blic.rs/bbc/zasto-mi-porodica-nije-rekla-da-sam-crnkinja/nm9vvh4 | tags: []
+
+## Politika
+Categories: {"zdravlje":1,"politika":2,"svet":9,"sport":2,"ostalo":4,"hronika":2}
+- [zdravlje] Lekari u Pakistanu izvadili delimično formiran skelet fetusa iz stomaka desetogodišnjeg dečaka
+- [politika] Srpska lista odgovorila Jugoslavu Gašiću: Opstanak Srba važniji je od političkih ambicija
+- [svet] Libija traži ratnu odštetu od Ukrajine zbog napada na Bengazi
+- [svet] Iran koristio Maskov Starlink za napade na američke snage, tvrdi „Vašington post”
+- [sport] Radnički potopio Novi Beograd za četvrti trofej Kupa Srbije
+- [svet] Iran neće otvoriti Ormuski moreuz dok SAD ne prihvate njegove uslove
+
+Uncategorized sample (for tuning):
+- Pušenje tokom trudnoće ostavlja posledice već na početku | https://www.politika.rs/scc/clanak/807193/pusenje-tokom-trudnoce-ostavlja-posledice-vec-na-pocetku | tags: []
+- Huti izveli napade na Saudijsku Arabiju: na meti aerodrom, rafinerija i elektrane | https://www.politika.rs/scc/clanak/807187/huti-izveli-napade-na-saudijsku-arabiju-na-meti-aerodrom-rafinerija-i-elektrane | tags: []
+- Grčki zamenik ministra unutrašnjih poslova podneo ostavku zbog optužbi za korupciju | https://www.politika.rs/scc/clanak/807182/grcki-zamenik-ministra-unutrasnjih-poslova-podneo-ostavku-zbog-optuzbi-za-korupciju | tags: []
+- Više od veka posle Ajnštajna, naučnici otkrili granice njegove teorije | https://www.politika.rs/scc/clanak/807175/vise-od-veka-posle-ajnstajna-naucnici-otkrili-granice-njegove-teorije | tags: []
 
 ## RTS
-Categories: {"ekonomija":3,"svet":4,"drustvo":5,"politika":4,"zivot":2,"hronika":2}
-- [ekonomija] Izveštaj Komisije o biračkom spisku – 879.000 birača više nego punoletnih stanovnika, uočeni obrasci organizovanih upisa
-- [svet] Eksplozija u blizini škole u Avganistanu - sedam učenika poginulo, 97 povređeno
-- [drustvo] Pomozimo petogodišnjem Viktoru da pobedi tumor, porodici potrebna sredstva za nastavak lečenja u Kini
-- [svet] Gazi preti nova humanitarna katastrofa, 1,3 miliona Palestinaca na udaru nevremena
-- [ekonomija] Pošta, Poštanska štedionica i uloga MMF-a – šta se dešavalo iza kulisa isplate penzija
-- [politika] Vukadinović: Saičić ubedljivi favorit, SNS rizikuje i ako izađe na izbore i ako od njih odustane
+Categories: {"hronika":3,"drustvo":4,"ekonomija":4,"svet":7,"zivot":1,"politika":1}
+- [hronika] Hapšenje u Nišu, sumnja se da je zadao udarce muškarcu na ulici koji je od zadobijenih povreda preminuo
+- [drustvo] Zabelela se Srbija – usporen saobraćaj na auto-putu "Miloš Veliki", vozačima se savetuje oprez
+- [ekonomija] Gradilište Ekspa bez čuvara, rokovi ističu - šta je na kocki ako Srbija odustane
+- [drustvo] Tribina "Novinar ne može biti politički zatvorenik" – Bratina: Hapšenje Vučićevića je gušenje slobodne reči
+- [svet] Mercedes nudi “turbo bonuse” - inženjerima otpremnine veće od 400.000 evra
+- [drustvo] Javni servisi na prekretnici - od političkog uticaja do poverenja javnosti
