@@ -1,16 +1,16 @@
 # Probe
 
-Run: 2026-11-28T22:25:16.149Z
+Run: 2026-11-29T12:16:15.766Z
 
 ## B92 feeds
-RSS directory page https://www.b92.net/info/rss/: 16854 bytes; feed-like links found: 0
-- https://www.b92.net/info/rss/vesti.xml -> 17592 bytes, 20 items, newest 2026-11-28T22:18:00.000Z, oldest 2026-11-28T16:47:00.000Z
-    * Puklo između Rima i Kijeva?; Meloni zamerila Zelenskom: "Širiš sukob" | 2026-11-28T22:18 | cats=["Info"] | https://www.b92.net/info/svet/288991/meloni-i-zelenski-napad-ukrajine-na-bengazi-izazvao-zahladjenje-odnosa-italije-i-kijeva/vest
-    * Apsolutni haos na ulicama Tirane: Molotovljev koktel zapalio policajca – scene su dramatične VIDEO | 2026-11-28T22:00 | cats=["Info"] | https://www.b92.net/info/region/288990/policajac-zahvacen-plamenom-tokom-nereda-u-albaniji/vest
-    * Zemljotres pokrenuo uzbunu kod Los Anđelesa; Plamen buknuo u rafineriji nafte VIDEO | 2026-11-28T21:40 | cats=["Info"] | https://www.b92.net/info/svet/288985/zemljotres-zatresao-kaliforniju-pa-buknuo-plamen-u-rafineriji/vest
-    * Povukli su crvenu liniju: "Amerikanci, možete samo da sanjate" | 2026-11-28T21:28 | cats=["Info"] | https://www.b92.net/info/svet/288984/iran-tvrdi-da-je-preuzeo-kontrolu-nad-persijskim-zalivom/vest
-    * Odmazda je počela; Lansirane su četiri balističke rakete VIDEO | 2026-11-28T21:12 | cats=["Info"] | https://www.b92.net/info/svet/288982/huti-tvrde-da-su-gadjali-aerodrom-rafineriju-i-dve-elektrane-u-saudijskoj-arabiji/vest
-    * Masakr u Mjanmaru: Napad na svadbu; Poginuli i učenici | 2026-11-28T20:53 | cats=["Info"] | https://www.b92.net/info/svet/288980/mjanmar-desetine-mrtvih-u-napadima-vojske/vest
+RSS directory page https://www.b92.net/info/rss/: 17813 bytes; feed-like links found: 0
+- https://www.b92.net/info/rss/vesti.xml -> 17287 bytes, 20 items, newest 2026-11-29T12:09:00.000Z, oldest 2026-11-29T06:55:00.000Z
+    * Amerika otvara nove vojne baze; Sukob se zaoštrava? | 2026-11-29T12:09 | cats=["Info"] | https://www.b92.net/info/svet/289075/sad-planiraju-da-otvore-vojne-baze-u-africi/vest
+    * Spasioci izvlače tela iz ruševina – raste broj poginulih u urušavanju zgrade u Pakistanu VIDEO | 2026-11-29T11:57 | cats=["Info"] | https://www.b92.net/info/svet/289071/urusila-se-zgrada-u-pakistanu-16-poginulih/vest
+    * Katastrofa u Ukrajini: Mnogo mrtvih; Odzvanjaju eksplozije; Lansiran napad na Moskvu FOTO/VIDEO | 2026-11-29T11:47 | cats=["Info"] | https://www.b92.net/info/svet/288997/rat-u-ukrajini-1739-dan/vest
+    * Iranske diplomate proterane iz BiH – ovo je razlog | 2026-11-29T11:39 | cats=["Info"] | https://www.b92.net/info/region/289069/cetvorica-iranskih-diplomata-proterana-iz-bosne-i-hercegovine/vest
+    * Tragedija kod Pančeva: Muškarac poginuo kada je izašao iz zaustavljenog vozila | 2026-11-29T11:29 | cats=["Info"] | https://www.b92.net/info/hronika/289067/saobracajna-nesreca-kod-panceva/vest
+    * RHMZ upozorio: Debeli minus i opasna pojava do petka u Srbiji | 2026-11-29T11:13 | cats=["Info"] | https://www.b92.net/info/drustvo/289062/vremenska-prognoza-za-srbiju-jak-mraz/vest
 - https://www.b92.net/info/rss/svevesti.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/najnovije.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/info.xml -> ERROR HTTP_404
@@ -20,54 +20,54 @@ RSS directory page https://www.b92.net/info/rss/: 16854 bytes; feed-like links f
 - https://www.b92.net/info/rss/drustvo.xml -> ERROR HTTP_404
 - https://www.b92.net/rss/ -> 226741 bytes, 0 items, newest -, oldest -
 - https://www.b92.net/rss -> 226741 bytes, 0 items, newest -, oldest -
-- https://www.b92.net/feed/ -> 16722 bytes, 20 items, newest 2026-11-28T22:19:00.000Z, oldest 2026-11-28T20:30:00.000Z
-    * Jakov Jozinović otvorio dušu u Beogradu: "Hteli su da me zabrane" FOTO/VIDEO | 2026-11-28T22:19 | cats=["Najnovije"] | https://www.b92.net/zivot/aktuelno/288969/jakov-jozinovic-u-beogradskoj-areni/vest
-    * Puklo između Rima i Kijeva?; Meloni zamerila Zelenskom: "Širiš sukob" | 2026-11-28T22:18 | cats=["Najnovije"] | https://www.b92.net/info/svet/288991/meloni-i-zelenski-napad-ukrajine-na-bengazi-izazvao-zahladjenje-odnosa-italije-i-kijeva/vest
-    * Salah pogodio mrežu, pa promašio autobus VIDEO | 2026-11-28T22:18 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/evrokupovi/288928/salah-usao-u-pogresan-autobus/vest
-    * Palmeiras posle 58 godina dočekao osvetu u finalu Kopa Libertadores! | 2026-11-28T22:05 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/vesti/288989/palmeiras-pobedio-estudijantes-i-osvojio-kopa-libertadores-2026/vest
-    * Apsolutni haos na ulicama Tirane: Molotovljev koktel zapalio policajca – scene su dramatične VIDEO | 2026-11-28T22:00 | cats=["Najnovije"] | https://www.b92.net/info/region/288990/policajac-zahvacen-plamenom-tokom-nereda-u-albaniji/vest
-    * Deveta u nizu za PSŽ, het-trik Vahija i iznenađenje u Le Manu | 2026-11-28T21:56 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/lige-petice/288987/psz-siguran-lil-posle-pobede-protiv-bajerna-porazen-u-domacem-prvenstvu/vest
+- https://www.b92.net/feed/ -> 17681 bytes, 20 items, newest 2026-11-29T12:14:00.000Z, oldest 2026-11-29T10:58:00.000Z
+    * Otkaz – posle pet meseci | 2026-11-29T12:14 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/lige-petice/289070/union-berlin-otpustio-trenera-maura-lustrinelija/vest
+    * Amerika otvara nove vojne baze; Sukob se zaoštrava? | 2026-11-29T12:09 | cats=["Najnovije"] | https://www.b92.net/info/svet/289075/sad-planiraju-da-otvore-vojne-baze-u-africi/vest
+    * Ceo Balkan priča o nastupu Naomi Kembel: Manekenka napravila pometnju na Jahorini FOTO/VIDEO | 2026-11-29T12:06 | cats=["Najnovije"] | https://www.b92.net/zivot/aktuelno/289074/naomi-kembel-na-jahorini-slavna-manekenka-privukla-paznju-celog-balkana-video/vest
+    * Kostić ponovo rešeta – Srbin nastavio golgetersku seriju VIDEO | 2026-11-29T12:00 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/vesti/289066/filip-kostic-gol-za-psv-ajndhoven-protiv-go-ahed-iglsa/vest
+    * Veliki nedeljni horoskop: Vodolijama je vreme da pokrenu svoj biznis, Lavove očekuje ljubav | 2026-11-29T11:57 | cats=["Najnovije"] | https://superzena.b92.net/astro/aktuelno/289072/nedeljni-horoskop-od-30-novembra-do-6-decembra/vest
+    * Spasioci izvlače tela iz ruševina – raste broj poginulih u urušavanju zgrade u Pakistanu VIDEO | 2026-11-29T11:57 | cats=["Najnovije"] | https://www.b92.net/info/svet/289071/urusila-se-zgrada-u-pakistanu-16-poginulih/vest
 
 ### B92 homepage headlines vs feeds
-homepage: 594036 bytes, 67 headline-like links
-- Zemljotres pokrenuo uzbunu kod Los Anđelesa; Plamen buknuo u rafineriji nafte VIDEO | https://www.b92.net/info/svet/288985/zemljotres-zatresao-kaliforniju-pa-buknuo-plamen-u-rafineriji/vest | in feeds: vesti.xml,
-- Milej digao uloge: &quot;Foklandi će jednog dana biti naši&quot;; Britanci odmah reagovali | https://www.b92.net/info/svet/288970/milej-foklandska-ostrva-jednog-dana-ce-biti-pod-kontrolom-argentine/vest | in feeds: vesti.xml
-- Neočekivani obrt u Izraelu: Netanjahu bi prepustio vlast; Postoji jedan uslov... | https://www.b92.net/info/svet/288951/netanjahu-ponudio-ajzenkotu-mesto-premijera-u-izraelu/vest | in feeds: vesti.xml
-- Najteži udar na Putinov &quot;Rubikon&quot;? VIDEO | https://www.b92.net/info/svet/288966/ukrajinci-razneli-bazu-elitne-ruske-jedinice-rubikon-30-mrtvih-i-vise-od-70-povredjenih-vojnika/vest | in feeds: vesti.xml
-- Odmazda je počela; Lansirane su četiri balističke rakete VIDEO | https://www.b92.net/info/svet/288982/huti-tvrde-da-su-gadjali-aerodrom-rafineriju-i-dve-elektrane-u-saudijskoj-arabiji/vest | in feeds: vesti.xml,
-- Loša vest za sve građane sa ovim tipom kredita | https://www.b92.net/biz/srbija/vesti/288911/dinarski-krediti-sa-promenljivom-kamatom-najvise-izlozeni-poskupljenju/vest | in feeds: NONE
-- Povukli su crvenu liniju: &quot;Amerikanci, možete samo da sanjate&quot; | https://www.b92.net/info/svet/288984/iran-tvrdi-da-je-preuzeo-kontrolu-nad-persijskim-zalivom/vest | in feeds: vesti.xml,
-- Real se ovoga puta nije izvukao – &quot;Bernabeu&quot; utišan! | https://www.b92.net/sport/fudbal/lige-petice/288981/laliga-alaves-pobedio-real-u-madridu-21/vest | in feeds: NONE
-- Oglasili se Mađari o vozu Beograd–Budimpešta: Gde je zapelo? | https://www.b92.net/biz/svet/vesti/288935/oglasili-se-madjari-o-vozu-beograd-budimpesta-gde-je-zapelo/vest | in feeds: NONE
-- Alimpijević odredio tim za Italiju – 10 novih imena u sastavu Srbije | https://www.b92.net/sport/kosarka/srpska-kosarka/288978/alimpijevic-odredio-tim-za-italiju/vest | in feeds: NONE
-- Apsolutni haos na ulicama Tirane: Molotovljev koktel zapalio policajca – scene su dramatič | https://www.b92.net/info/region/288990/policajac-zahvacen-plamenom-tokom-nereda-u-albaniji/vest | in feeds: vesti.xml,
-- Slučajno ste osvežili X i izgubili objavu? Stiže opcija koja rešava najveću muku korisnika | https://www.b92.net/tehnopolis/aktuelno/287701/mreza-x-uvodi-dugme-undo-vratite-izgubljene-objave-nakon-slucajnog-osvezavanja-stranice/vest | in feeds: NONE
-- Jakov Jozinović otvorio dušu u Beogradu: &quot;Hteli su da me zabrane&quot; FOTO/VIDEO | https://www.b92.net/zivot/aktuelno/288969/jakov-jozinovic-u-beogradskoj-areni/vest | in feeds: NONE
-- Popusti još traju; Tajni kupac otkriva najveće zamke &quot;crnog petka&quot; | https://www.b92.net/biz/srbija/vesti/288901/popusti-jos-traju-tajni-kupac-otkriva-najvece-zamke-crnog-petka/vest | in feeds: NONE
-- uživo Rusija žestoko udara: Ima mrtvih u Kremenčuku i Zaporožju; Kijev strahuje od novih n | https://www.b92.net/info/svet/288797/rat-u-ukrajini-1738-dan/vest | in feeds: vesti.xml
-- Nove cene putarina u Srbiji od 1. januara: Evo koliko ćemo plaćati vožnju | https://www.b92.net/biz/srbija/vesti/288949/nove-cene-putarina-u-srbiji-od-1-januara-evo-koliko-cemo-placati-voznju/vest | in feeds: NONE
-- Stanojević zagrmeo zbog Teleoptik – Partizan: &quot;Nenormalno!&quot; VIDEO | https://www.b92.net/sport/fudbal/srpski-fudbal/288971/aleksandar-stanojevic-o-partizan-teleoptik-u-kupu-nije-normalno/vest | in feeds: NONE
-- Naomi Kembel stigla u Sarajevo: Otvara zimsku sezonu na Jahorini | https://www.b92.net/zivot/aktuelno/288927/naomi-kembel-stigla-u-sarajevo-otvara-zimsku-sezonu-na-jahorini/vest | in feeds: NONE
-- Teško ubistvo u Kruševcu: Nakon svađe, pretukao stanodavca | https://www.b92.net/lokal/krusevac/hronika/288868/tesko-ubistvo-u-krusevcu-nakon-svadje-pretukao-stanodavca/vest | in feeds: NONE
-- Kruno Simon: &quot;Među prvima mi se javio Micić&quot; | https://www.b92.net/sport/kosarka/vesti/288885/kruno-simon-srbija-je-rang-iznad-hrvatske/vest | in feeds: NONE
-- Haos u Indiji zbog Netflixa: Zahtevaju da se ne emituje pakistanska serija | https://www.b92.net/kultura/aktuelno/288224/indijska-vlada-trazi-od-netflixa-da-ne-emituje-pakistansku-seriju/vest | in feeds: NONE
-- Poginuo bivši muž naše pevačice: Zakucao se u zid Novog groblja | https://www.b92.net/zivot/aktuelno/288936/poginuo-bivsi-muz-nase-pevacice-zakucao-se-u-zid-novog-groblja/vest | in feeds: NONE
+homepage: 595486 bytes, 63 headline-like links
+- uživo Katastrofa u Ukrajini: Mnogo mrtvih; Odzvanjaju eksplozije; Lansiran napad na Moskvu | https://www.b92.net/info/svet/288997/rat-u-ukrajini-1739-dan/vest | in feeds: vesti.xml,
+- RHMZ upozorio: Debeli minus i opasna pojava do petka u Srbiji | https://www.b92.net/info/drustvo/289062/vremenska-prognoza-za-srbiju-jak-mraz/vest | in feeds: vesti.xml,
+- Tragedija kod Pančeva: Muškarac poginuo kada je izašao iz zaustavljenog vozila | https://www.b92.net/info/hronika/289067/saobracajna-nesreca-kod-panceva/vest | in feeds: vesti.xml,
+- Spasioci izvlače tela iz ruševina – raste broj poginulih u urušavanju zgrade u Pakistanu V | https://www.b92.net/info/svet/289071/urusila-se-zgrada-u-pakistanu-16-poginulih/vest | in feeds: vesti.xml,
+- Amerika otvara nove vojne baze; Sukob se zaoštrava? | https://www.b92.net/info/svet/289075/sad-planiraju-da-otvore-vojne-baze-u-africi/vest | in feeds: vesti.xml,
+- Stadion zavejan pred duel sa Zvezdom – Novi Pazar zove navijače u pomoć FOTO | https://www.b92.net/sport/fudbal/srpski-fudbal/289060/novi-pazar-zove-navijace-u-pomoc-stadion-zavejan-pred-duel-sa-zvezdom/vest | in feeds: NONE
+- Zašto stranci sve više kupuju nekretnine na ovoj lokaciji? | https://www.b92.net/biz/moj-kvadrat/aktuelno/289036/stranci-sve-vise-kupuju-nekretnine-na-siciliji-palermo-prednjaci-po-prodaji/vest | in feeds: NONE
+- Iranske diplomate proterane iz BiH – ovo je razlog | https://www.b92.net/info/region/289069/cetvorica-iranskih-diplomata-proterana-iz-bosne-i-hercegovine/vest | in feeds: vesti.xml,
+- OPEK+ pred važnom odlukom: Hoće li zadržati postojeće kvote i u 2027? | https://www.b92.net/biz/svet/vesti/289047/ministri-zemalja-opek-plus-danas-o-proizvodnim-kvotama-na-naftu-u-2027-godini/vest | in feeds: NONE
+- Srbija ponovo širi krila: Novi košarkaški megdan sa Italijanima! | https://www.b92.net/sport/promo/promo/288700/srbija-ponovo-siri-krila-novi-kosarkaski-megdan-sa-italijanima/vest | in feeds: NONE
+- &quot;Sparta&quot; je napadnuta, i Nemci su pobesneli; Kijevu stiglo upozorenje FOTO/VIDEO | https://www.b92.net/info/svet/289049/nemacka-upozorila-ukrajinu-nakon-napada-na-ruske-brodove/vest | in feeds: vesti.xml
+- Ceo Balkan priča o nastupu Naomi Kembel: Manekenka napravila pometnju na Jahorini FOTO/VID | https://www.b92.net/zivot/aktuelno/289074/naomi-kembel-na-jahorini-slavna-manekenka-privukla-paznju-celog-balkana-video/vest | in feeds: NONE
+- Saudijci više neće &quot;bacati pare&quot;? Država menja strategiju | https://www.b92.net/biz/svet/vesti/288938/saudijska-arabija-menja-ekonomsku-strategiju/vest | in feeds: NONE
+- Vučić: &quot;U četvrtak donosimo odluku o predsedničkim izborima&quot;; &quot;Čuo sam idej | https://www.b92.net/info/politika/289026/vucic-u-cetvrtak-donosimo-odluku-o-predsednickim-izborima/vest | in feeds: vesti.xml
+- Pogođeni najtežim talasom inflacije: Iranski rijal pao na rekordno nizak nivo | https://www.b92.net/biz/svet/vesti/289028/iranski-rijal-pao-na-rekordno-nizak-nivo-usled-inflacije-i-sankcija/vest | in feeds: NONE
+- Šta vas tera da po pljusku dođete na stadion? | https://www.b92.net/sport/fudbal/srpski-fudbal/288993/utisci-sa-stadiona-u-humskoj-i-meca-partizan-radnicki-nis/vest | in feeds: NONE
+- Zaboravljeni triler sa Mikijem Rurkom i Robertom De Nirom: Jedna od najmračnijih priča osa | https://www.b92.net/kultura/filmtv/289064/andjeosko-srce-zaboravljeni-mracni-triler-sa-mikijem-rurkom-i-robertom-de-nirom/vest | in feeds: NONE
+- Bačena bomba na kuću u Kruševcu: Uhapšen osumnjičeni | https://www.b92.net/lokal/krusevac/hronika/289029/bacena-bomba-na-kucu-u-krusevcu-uhapsen-osumnjiceni/vest | in feeds: NONE
+- Mesto karmičkog susreta: Vreme je da Pionir postane italijanski košmar | https://www.b92.net/sport/kosarka/srpska-kosarka/288917/srbija-italija-najava-mec-kvalifikacija-za-mundobasket-2027/vest | in feeds: NONE
+- Održan tajni sastanak: Ovaj susret niko nije očekivao | https://www.b92.net/zivot/aktuelno/289042/kralj-carls-i-princ-hari-odrzali-tajni-sastanak-u-skotskoj/vest | in feeds: NONE
+- Otkriveni novi bizarni detalji o &quot;ljudima-krticama&quot;: Misterija koja intrigira po | https://www.b92.net/zivot/aktuelno/289031/ljudi-krtice-u-njujorku-novi-bizarni-detalji-o-slucaju-koji-zbunjuje-javnost-foto/vest | in feeds: NONE
 - Totalni debakl Zvezde – rekordan poraz kod kuće!; Navaro se izvinio navijačima | https://www.b92.net/sport/kosarka/euroleague/287750/uzivo-crvena-zvezda-virtus-14-kolo-evrolige/vest | in feeds: NONE
 - Partizan konačno osvojio pustinju – italijanska lisica presudila Dubaiju!; &quot;To je don | https://www.b92.net/sport/kosarka/euroleague/288030/uzivo-partizan-dubai-14-kolo-evrolige/vest | in feeds: NONE
 - Srbija pretrpela katastrofu u Klajpedi, mnogo spornih odluka na štetu &quot;Orlova&quot; | https://www.b92.net/sport/kosarka/vesti/288373/uzivo-litvanija-srbija-lajv-prenos/vest | in feeds: NONE
+- Gaštarov golčinom doneo Zvezdi zasluženi bod; Burna konferencija Rijere: &quot;Frustriran  | https://www.b92.net/sport/fudbal/evrokupovi/288372/liga-konferencije-gent-crvena-zvezda-11-golcina-gastarova/vest | in feeds: NONE
 
 ### B92 homepage markup samples (to find where story images live)
 ```html
-="icon"> <svg width='10' height="9"> <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="288985" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/288985/zemljotres-zatresao-kaliforniju-pa-buknuo-plamen-u-rafineriji/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2024-04-30/22728_pozar-depositphotos-geniuslady-2111596_s.webp?timestamp=1795901840" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2024-04-30/22728_pozar-depositphotos-geniuslady-2111596_kf.jpg?timestamp=1795901840" alt="Zemljotres pokrenuo uzbunu kod Los Anđelesa; Plamen buknuo u rafineriji nafte VIDEO" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+ <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="288997" > <div class="news-item-image-wrapper"> <span class="live-dot"><span></span></span> <a href="https://www.b92.net/info/svet/288997/rat-u-ukrajini-1739-dan/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2025-10-17/178967_najnovija-vest-b92_s.webp?timestamp=1795952868" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2025-10-17/178967_najnovija-vest-b92_kf.jpg?timestamp=1795952868" alt="Katastrofa u Ukrajini: Mnogo mrtvih; Odzvanjaju eksplozije; Lansiran napad na Moskvu FOTO/VIDEO" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-ef="https://www.b92.net/svi-komentari/288985" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/288985/zemljotres-zatresao-kaliforniju-pa-buknuo-plamen-u-rafineriji/vest"> <span data-upscore-title > Zemljotres pokrenuo uzbunu kod Los Anđelesa; Plamen buknuo u rafineriji nafte VIDEO </span> </a></h2> <p class="news-item-description">Požar je izbio u rafineriji nafte kompanije Š
+ef="https://www.b92.net/svi-komentari/288997" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/288997/rat-u-ukrajini-1739-dan/vest"> <span class="live-text-title"> uživo </span> <span data-upscore-title > Katastrofa u Ukrajini: Mnogo mrtvih; Odzvanjaju eksplozije; Lansiran napad na Moskvu FOTO/VIDEO </span> </a></h2> <p class="news-item-description">Rat u Ukrajini – 1.739. dan. Ruske snage napa
 ```
 ```html
- <p class="news-item-date"> 28.11.2026.</p> <p class="news-item-before-time"> <span class="before-time-number">42</span> <span class="before-time-text">min</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="288970" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/288970/milej-foklandska-ostrva-jednog-dana-ce-biti-pod-kontrolom-argentine/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2024-06-28/40635_12323493_s.webp?timestamp=1795895466" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2024-06-28/40635_12323493_kf.jpg?timestamp=1795895466" alt="Milej digao uloge: &quot;Foklandi će jednog dana biti naši&quot;; Britanci odmah reagovali" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+ <p class="news-item-date"> 29.11.2026.</p> <p class="news-item-before-time"> <span class="before-time-number">26</span> <span class="before-time-text">min</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="289062" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/drustvo/289062/vremenska-prognoza-za-srbiju-jak-mraz/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2025-12-13/194949_shutterstock-2576391623_s.webp?timestamp=1795952228" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2025-12-13/194949_shutterstock-2576391623_kf.jpg?timestamp=1795952228" alt="RHMZ upozorio: Debeli minus i opasna pojava do petka u Srbiji" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-ef="https://www.b92.net/svi-komentari/288970" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/288970/milej-foklandska-ostrva-jednog-dana-ce-biti-pod-kontrolom-argentine/vest"> <span data-upscore-title > Milej digao uloge: &quot;Foklandi će jednog dana biti naši&quot;; Britanci odmah reagovali </span> </a></h2> <p class="news-item-description">Predsednik Argentine Havijer Milej izjavio je
+tps://www.b92.net/svi-komentari/289062" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/drustvo" class="news-item-category" style="color:#106DB9" >Društvo</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/drustvo/289062/vremenska-prognoza-za-srbiju-jak-mraz/vest"> <span data-upscore-title > RHMZ upozorio: Debeli minus i opasna pojava do petka u Srbiji </span> </a></h2> <p class="news-item-description">Republilčki hidrometeorološki zavod (RHMZ) ob
 ```
 img tags on homepage: 188; with data-src: 0; picture/source: 538
 
@@ -76,14 +76,14 @@ img tags on homepage: 188; with data-src: 0; picture/source: 538
 feed https://n1info.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@N1infoTV ; https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw
   https://www.youtube.com/@N1infoTV -> id UCpglal7d5mhV4lA1b3-DsCw  name N1
-  video feed OK: 15 videos, newest 2026-11-28T19:40: Dnevnik/ Sarajevo/ 28.11.2026. | thumb yes
+  video feed OK: 15 videos, newest 2026-11-29T12:05: Tačka na 7: Hoćemo li u državi dobiti i entitet 'kraljevinu' ? | thumb yes
   https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw -> id UCpglal7d5mhV4lA1b3-DsCw
-  video feed OK: 15 videos, newest 2026-11-28T19:40: Dnevnik/ Sarajevo/ 28.11.2026. | thumb yes
+  video feed OK: 15 videos, newest 2026-11-29T12:05: Tačka na 7: Hoćemo li u državi dobiti i entitet 'kraljevinu' ? | thumb yes
 ### Nova.rs
 feed https://nova.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg
   https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg -> id UCloa3CgQMtGSeqjLkpQlEFg
-  video feed OK: 15 videos, newest 2026-11-28T20:33: Predsednički izbori - višak u biračkom spisku, ali bez manjka interesovanja | thumb yes
+  video feed OK: 15 videos, newest 2026-11-29T12:02: Kako je Steva Koska sa 80 godina dobio pasoš i prvi put gledao Partizan u inostr | thumb yes
 ### B92
 feed https://www.b92.net/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@B92TV
@@ -93,7 +93,7 @@ homepage YouTube channel links: https://www.youtube.com/@B92TV
 feed https://www.blic.rs/rss/danasnje-vesti: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@Bliconline1 ; https://www.youtube.com/channel/UCvUZc0dr8pQkjYwKhw632Zw
   https://www.youtube.com/@Bliconline1 -> id UCh8iuMWj3-8WvABLcAjWDPQ  name Blic
-  video feed OK: 15 videos, newest 2026-11-28T19:00: "REKLA SAM JOJ DA NE POSTOJI ZA MENE" Sita Ahmić o sukobu sa Aneli i Karićima: " | thumb yes
+  video feed OK: 15 videos, newest 2026-11-29T11:36: ČOVEK ŽIVI I GREŠI Ljuba Aličić o Mirki Vasiljević, Dara Bubamara otkrila: "Dečk | thumb yes
   https://www.youtube.com/channel/UCvUZc0dr8pQkjYwKhw632Zw -> id UCvUZc0dr8pQkjYwKhw632Zw
   video feed OK: 15 videos, newest 2025-12-17T19:42: AI u školama: Posete srednjoškolaca kompanijama Nordeus, Vega IT i Tenderly | thumb yes
 ### Politika
