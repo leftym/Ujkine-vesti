@@ -1,96 +1,93 @@
 # Feed check
 
-Run: 2026-11-28T22:25:02.027Z
+Run: 2026-11-29T12:16:00.835Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 2 |
+| N1 | yes | 50 | https://n1info.rs/feed/ | 50 | 1 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +79) | 77 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +71) | 77 | 1 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"politika":13,"region":2,"drustvo":3,"hronika":2,"svet":8,"zivot":6,"ostalo":9,"ekonomija":4}
-- [politika] Karić za N1 potvrdio: Kandidovaću se za predsednika Srbije
-- [politika] Gašić: Nema saradnje sa Srpskom listom, razgovaramo sa opozicijom
-- [region] U Tirani 47 osoba zatražilo lekarsku pomoć tokom i posle protesta
-- [drustvo] "Scene su apokaliptične": Klizište kod Sremskih Karlovaca preti glavnom putu ka Novom Sadu
-- [hronika] Uhapšen osumnjičeni za ubistvo u Nišu: Muškarcu pesnicama zadao udarce u glavu
-- [region] Demokratska Crna Gora predlaže da srpski i crnogorski budu ravnopravno zastupljeni u procesu pristupanja EU
-  - flagged (self): Gledajte Dnevnik u 19h https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/
+Categories: {"politika":14,"hronika":6,"zivot":8,"ostalo":2,"svet":10,"ekonomija":2,"zdravlje":1,"drustvo":5,"region":2}
+- [politika] Zorana Mihajlović: Vreme je da žena bude predsednica Srbije
+- [politika] Nemanja Šarović ulazi u trku za predsednika Srbije: Smatram da sam najkvalifikovaniji kandidat
+- [hronika] Uhapšene dve osobe zbog ilegalnog iskopavanja peska i šljunka iz Velike Morave
+- [zivot] Znatno smanjuje vidljivost - kako da očistite masne tragove sa vetrobranskog stakla
+- [ostalo] Milan Antonijević se dobro oseća nakon što mu je pozlilo u jutarnjem programu
+- [politika] BIRODI: Radimo na analizi opravdanosti za krivičnu prijavu protiv Vučića zbog sajta "Ko si bre ti"
   - flagged (self): Novi dan: Položaj i očekivanja nacionalnih manjina https://n1info.rs/najave-emisija/novi-dan-polozaj-i-ocekivanja-nacionalnih-manjina/
 
 Uncategorized sample (for tuning):
-- AMSS upozorio vozače da zbog snega budu oprezni na području Avale i Kosmaja kod Beograda | https://n1info.rs/vesti/amss-upozorio-vozace-da-zbog-snega-budu-oprezni-na-podrucju-avale-i-kosmaja-kod-beograda/ | tags: ["Vesti","stanje na putevima","avala","amss","kosmaj"]
-- Dnevnik u 19 (27.11.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-27112026/ | tags: ["Dnevnik","vesti","dnevnik u 19","video","dnevnik"]
-- Putevi Srbije: U blizini tri tunela zbog snežnih padavina smanjeno ograničenje brzine vozila | https://n1info.rs/vesti/putevi-srbije-u-blizini-tri-tunela-zbog-sneznih-padavina-smanjeno-ogranicenje-brzine-vozila/ | tags: ["Vesti","putevi srbije","jp putevi srbije","sneg","tunel","stanje na putevima"]
-- Gledajte Dnevnik u 19h | https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/ | tags: ["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
-- Na Kopaoniku desetak centimetara snega | https://n1info.rs/vesti/kopaonik-trenutna-visina-sneznog-pokrivaca/ | tags: ["Vesti","kopaonik","snežni pokrivač","sneg"]
-- Dan uživo (27.11.2026) | https://n1info.rs/video/dan-uzivo/dan-uzivo-27112026/ | tags: ["Dan uživo","video","emisija","dan uzivo"]
-- Sneg u Kragujevcu pada 20 sati bez prestanka: Prvo sankanje, grudvanje i Sneško Belić ove zime (FOTO/VIDEO) | https://n1info.rs/vesti/sneg-kragujevac-sankanje-grudvanje-snesko-belic/ | tags: ["Vesti","sankanje","kragujevac","sneg","šumarice","sneško belić"]
-- Pokret Snaga Srbije: RIK da od nadležnih organa zatraži proveru podataka u biračkom spisku | https://n1info.rs/vesti/pokret-snaga-srbije-rik-da-od-nadleznih-organa-zatrazi-proveru-podataka-u-birackom-spisku/ | tags: ["Vesti","birački spisak","bogoljub karić","republička izborna komisija","pokret snaga srbije"]
+- Milan Antonijević se dobro oseća nakon što mu je pozlilo u jutarnjem programu | https://n1info.rs/vesti/milan-antonijevic-se-dobro-oseca-nakon-sto-mu-je-pozlilo-u-jutarnjem-programu/ | tags: ["Vesti","hitna pomoć","savo manojlović","milan antonijević","poverenik za zaštitu ravnopravnosti"]
+- Pukla cev u Višnjici: Voda mesec dana curi niz ulicu jer komšija ne pušta u dvorište da se zavrne ventil | https://n1info.rs/vesti/pukla-cev-u-visnjici-voda-mesec-dana-curi-voda-niz-ulicu-jer-komsija-ne-pusta-u-dvoriste-da-se-zavrne-ventil/ | tags: ["Vesti","jkp vodovod i kanalizacija","višnjica","pukla cev","voda","vodovodna mreža"]
 
 ## Nova.rs
-Categories: {"sport":19,"drustvo":9,"hronika":4,"svet":4,"zivot":1,"zabava":6,"ekonomija":2,"politika":3,"ostalo":2}
-- [sport] Kostić zablistao, PSV juriša ka tituli VIDEO
-- [drustvo] Profesor Veljanovski: Opozicija nema argumente u slučaju Informer, ono što je on radio sa slobodom medija nema nikakve veze
-- [hronika] Uhapšen Nišlija, star 18 godina, zbog sumnje da je počinio ubistvo
-- [sport] Radnički pregazio Šapićev Novi Beograd i osvojio trofej u Kupu Srbije
-- [sport] Lukić i Ipsvič odoleli Aston Vili
-- [svet] Demokrate Crne Gore predložile dva zakona: Srpski jezik u institucijama EU, ravnopravna upotreba ćirilice i latinice
+Categories: {"zabava":8,"politika":6,"sport":14,"hronika":3,"zivot":9,"svet":6,"drustvo":3,"ostalo":1}
+- [zabava] Pitanje o seriji "Vratiće se rode" u "Superpoteri" Aleksandru donelo 900.000 dinara: Da li biste vi znali odgovor?
+- [politika] Nemanja Šarović najavio kandidaturu za predsednika Srbije
+- [sport] VIDEO Sjajna Angelina Topić oborila rekord u disciplini Ivane Španović
+- [politika] Saičić došao sa suprugom na prikupljanje potpisa za svoju kandidaturu i obratio se okupljenim građanima
+- [hronika] Uhapšeni otac i sin zbog ilegalnog vađenja peska i šljunka iz Velike Morave: Za godinu dana navodno zaradili 480 miliona dinara
+- [sport] Rešena drama oko Muse: Nakon što je prozvao savez, pronađene pare da igra za reprezentaciju
 
 Uncategorized sample (for tuning):
-- Dnevnik - Cela emisija - 27.11.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-27112026/ | tags: ["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 27.11.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-27112026/ | tags: ["Emisije","među nama cela emisija"]
+- Pokreni se - Cela emisija - 28.11.2026. | https://nova.rs/emisije/pokreni-se-cela-emisija-28112026/ | tags: ["Emisije","pokreni se cela emisija"]
 
 ## B92
-Categories: {"zivot":23,"sport":15,"svet":16,"region":2,"ekonomija":10,"zdravlje":3,"ostalo":2,"zabava":2,"hronika":3,"drustvo":2,"kultura":1,"politika":1}
-- [zivot] Jakov Jozinović otvorio dušu u Beogradu: "Hteli su da me zabrane" FOTO/VIDEO
-- [sport] Salah pogodio mrežu, pa promašio autobus VIDEO
-- [svet] Puklo između Rima i Kijeva?; Meloni zamerila Zelenskom: "Širiš sukob"
-- [sport] Palmeiras posle 58 godina dočekao osvetu u finalu Kopa Libertadores!
-- [region] Apsolutni haos na ulicama Tirane: Molotovljev koktel zapalio policajca – scene su dramatične VIDEO
-- [sport] Deveta u nizu za PSŽ, het-trik Vahija i iznenađenje u Le Manu
+Categories: {"svet":11,"zivot":23,"sport":11,"region":1,"kultura":4,"hronika":3,"ekonomija":10,"ostalo":3,"drustvo":1,"tehnologija":3,"politika":5,"zabava":1,"zdravlje":4}
+- [svet] Amerika otvara nove vojne baze; Sukob se zaoštrava?
+- [zivot] Ceo Balkan priča o nastupu Naomi Kembel: Manekenka napravila pometnju na Jahorini FOTO/VIDEO
+- [sport] Kostić ponovo rešeta – Srbin nastavio golgetersku seriju VIDEO
+- [svet] Spasioci izvlače tela iz ruševina – raste broj poginulih u urušavanju zgrade u Pakistanu VIDEO
+- [zivot] Veliki nedeljni horoskop: Vodolijama je vreme da pokrenu svoj biznis, Lavove očekuje ljubav
+- [sport] Bivši UFC borac moli za pomoć: Traži posao i novac za hranu
+  - flagged (sponsored): Srbija ponovo širi krila: Novi košarkaški megdan sa Italijanima! https://www.b92.net/sport/promo/promo/288700/srbija-ponovo-siri-krila-novi-kosarkaski-megdan-sa-italijanima/vest
 
 Uncategorized sample (for tuning):
-- Novine: "Širi se prostor za istinu"; "Razbuktava se 'rat' tužilaca" FOTO | https://www.b92.net/info/razno/288965/novine-siri-se-prostor-za-istinu-razbuktava-se-rat-tuzilaca-foto/vest | tags: ["Info"]
-- Tajna savršene linije Emine Jahović u 45. godini zbog koje izgleda kao "bomba" FOTO | https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/288870/tajna-savrsene-linije-emine-jahovic-u-45-godini/vest | tags: []
+- Koliko je normalno da menstruacija kasni? Zbog tri situacije morate posetiti ginekologa | https://superzena.b92.net/lepa-i-zdrava/zdravlje-zene/289048/koliko-je-normalno-da-menstruacija-kasni/vest | tags: []
+- Kada se sadi božićna pšenica? Uz ove savete će vam biti gusta i zelena | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/289057/kada-se-sadi-bozicna-psenica-saveti-da-vam-bude-gusta-i-zelena/vest | tags: ["Najnovije"]
+- Danas se slavi Sveti Matej: Da li postoje posebni običaji na Matejevdan? | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/289012/danas-se-slavi-sveti-matej-evo-koji-su-obicaji/vest | tags: []
 
 ## Blic
-Categories: {"svet":10,"zivot":20,"drustvo":6,"zabava":10,"hronika":8,"politika":9,"ekonomija":2,"ostalo":2,"zdravlje":1,"kultura":2}
-- [svet] Japan razmatra nabavku nuklearnih podmornica: Tokio menja bezbednosnu strategiju
-- [zivot] "Otišla sam na jedan dan, a ti meni zauvek, zašto?" Raskinula veridbu sa Bojanom Simićem malo pre njegovog tragičnog udesa, a sad poručuje: "Ništa nas rastaviti neće" (FOTO)
-- [drustvo] Najlepša fotografija današnje snežne idile stiže iz ovog grada u Srbiji: Pogledajte kako su mališani uživali u snežnom pokrivaču (Foto)
-- [zabava] DŽEJLA I JAKOV PRISNIJI VIŠE NEGO IKAD NA KONCERTU! Grle se i pevaju zajedno, a varnice sevaju samo tako, pevačica puca kako izgleda u haljini sa kristalima (Video)
-- [zivot] Veterinari otkrivaju: Ovo je 5 razloga zašto mačka obožava vaše krilo
-- [zivot] "NE MOGU, POGINUO MI JE OČUH" Sin Ivane Šašić u šoku zbog smrti Bojana Simića, pevačica otkrila tužne detalje: "Udario je u zid, nije pio dok je bio sa mnom"
+Categories: {"kultura":4,"ekonomija":13,"svet":7,"zabava":14,"politika":10,"zivot":5,"drustvo":7,"hronika":8,"zdravlje":1,"ostalo":1}
+- [kultura] "Čuo sam dovoljno o srpskoj kulturi, muzici i ljudima da sam poželeo da dođem kod vas": Rasel Krou stiže u Kragujevac i otkriva šta ga je inspirisalo za Gladijatora
+- [ekonomija] Analizirali 170 godina finansijskih kriza i 800.000 članaka: Na berzama se pojavio isti signal kao 2007. godine, i jeziv je
+- [svet] Hiljade ljudi na ulicama sa jednim istim zahtevom: Gruzija opet na nogama uprkos masovnim hapšenjima, progonu i drakonskim kaznama!
+- [zabava] "EMISIJE NORMALNO IDU" Istina o angažmanu Predraga Sarape na Pinku
+- [ekonomija] Stop prinudnom iseljenju iz jedinog doma: Studentska lista najavila reformu rada izvršitelja, a ovo je njihov ceo plan za stanove, kirije i poreze
+- [politika] Saičić na Voždovcu pozdravio građane koji daju potpis za njegovu predsedničku kandidaturu, Tika Stanić na Dorćolu recitovao "Na Drini ćuprija" (foto, video)
 
 Uncategorized sample (for tuning):
-- Američki sveštenik koji želi da ukine pravo glasa ženama | https://www.blic.rs/bbc/americki-svestenik-koji-zeli-da-ukine-pravo-glasa-zenama/bg1sy75 | tags: []
-- Zašto mi porodica nije rekla da sam crnkinja | https://www.blic.rs/bbc/zasto-mi-porodica-nije-rekla-da-sam-crnkinja/nm9vvh4 | tags: []
+- U fotografijama: Održana stota parada za Dan zahvalnosti u Njujorku | https://www.blic.rs/bbc/u-fotografijama-odrzana-stota-parada-za-dan-zahvalnosti-u-njujorku/bw5dqed | tags: []
 
 ## Politika
-Categories: {"zdravlje":1,"politika":2,"svet":9,"sport":2,"ostalo":4,"hronika":2}
-- [zdravlje] Lekari u Pakistanu izvadili delimično formiran skelet fetusa iz stomaka desetogodišnjeg dečaka
-- [politika] Srpska lista odgovorila Jugoslavu Gašiću: Opstanak Srba važniji je od političkih ambicija
-- [svet] Libija traži ratnu odštetu od Ukrajine zbog napada na Bengazi
-- [svet] Iran koristio Maskov Starlink za napade na američke snage, tvrdi „Vašington post”
-- [sport] Radnički potopio Novi Beograd za četvrti trofej Kupa Srbije
-- [svet] Iran neće otvoriti Ormuski moreuz dok SAD ne prihvate njegove uslove
+Categories: {"ostalo":9,"svet":5,"hronika":2,"drustvo":1,"sport":2,"ekonomija":1}
+- [ostalo] U Beogradu obeleženo 110 godina od smrti vojvode Vuka
+- [svet] Iran tvrdi da SAD planiraju uspostavljanje vojnih baza u istočnoj Africi
+- [ostalo] Bitan resurs male države
+- [ostalo] Najmanje 12 privedenih posle sukoba u blizini skupa pristalica Marin Le Pen
+- [ostalo] VJT u dopisu evropskim institucijama o kršenju evropskih propisa i standarda
+- [svet] BiH proterala četvoricu iranskih diplomata zbog sumnje na obaveštajni rad
 
 Uncategorized sample (for tuning):
-- Pušenje tokom trudnoće ostavlja posledice već na početku | https://www.politika.rs/scc/clanak/807193/pusenje-tokom-trudnoce-ostavlja-posledice-vec-na-pocetku | tags: []
-- Huti izveli napade na Saudijsku Arabiju: na meti aerodrom, rafinerija i elektrane | https://www.politika.rs/scc/clanak/807187/huti-izveli-napade-na-saudijsku-arabiju-na-meti-aerodrom-rafinerija-i-elektrane | tags: []
-- Grčki zamenik ministra unutrašnjih poslova podneo ostavku zbog optužbi za korupciju | https://www.politika.rs/scc/clanak/807182/grcki-zamenik-ministra-unutrasnjih-poslova-podneo-ostavku-zbog-optuzbi-za-korupciju | tags: []
-- Više od veka posle Ajnštajna, naučnici otkrili granice njegove teorije | https://www.politika.rs/scc/clanak/807175/vise-od-veka-posle-ajnstajna-naucnici-otkrili-granice-njegove-teorije | tags: []
+- U Beogradu obeleženo 110 godina od smrti vojvode Vuka | https://www.politika.rs/scc/clanak/807298/u-beogradu-obelezeno-110-godina-od-smrti-vojvode-vuka | tags: []
+- Bitan resurs male države | https://www.politika.rs/scc/clanak/807206/bitan-resurs-male-drzave | tags: []
+- Najmanje 12 privedenih posle sukoba u blizini skupa pristalica Marin Le Pen | https://www.politika.rs/scc/clanak/807296/najmanje-12-privedenih-posle-sukoba-u-blizini-skupa-pristalica-marin-le-pen | tags: []
+- VJT u dopisu evropskim institucijama o kršenju evropskih propisa i standarda | https://www.politika.rs/scc/clanak/807295/vjt-u-dopisu-evropskim-institucijama-o-krsenju-evropskih-propisa-i-standarda | tags: []
+- Kada će krenuti putnički vozovi između Beograda i Budimpešte | https://www.politika.rs/scc/clanak/807292/kada-ce-krenuti-putnicki-vozovi-izmedu-beograda-i-budimpeste | tags: []
+- Program „Svet aforizama – aforizmi u svetu” | https://www.politika.rs/scc/clanak/807291/program-svet-aforizama-aforizmi-u-svetu | tags: []
+- Uskoković menja bravu na kabinetu dok zaposleni traže njegovu smenu | https://www.politika.rs/scc/clanak/807290/uskokovic-menja-bravu-na-kabinetu-dok-zaposleni-traze-njegovu-smenu | tags: []
+- Sutra veoma hladno, tokom dana sunčano | https://www.politika.rs/scc/clanak/807286/sutra-veoma-hladno-tokom-dana-suncano | tags: []
 
 ## RTS
-Categories: {"hronika":3,"drustvo":4,"ekonomija":4,"svet":7,"zivot":1,"politika":1}
-- [hronika] Hapšenje u Nišu, sumnja se da je zadao udarce muškarcu na ulici koji je od zadobijenih povreda preminuo
-- [drustvo] Zabelela se Srbija – usporen saobraćaj na auto-putu "Miloš Veliki", vozačima se savetuje oprez
-- [ekonomija] Gradilište Ekspa bez čuvara, rokovi ističu - šta je na kocki ako Srbija odustane
-- [drustvo] Tribina "Novinar ne može biti politički zatvorenik" – Bratina: Hapšenje Vučićevića je gušenje slobodne reči
-- [svet] Mercedes nudi “turbo bonuse” - inženjerima otpremnine veće od 400.000 evra
-- [drustvo] Javni servisi na prekretnici - od političkog uticaja do poverenja javnosti
+Categories: {"drustvo":3,"politika":4,"hronika":6,"svet":3,"region":1,"ekonomija":2,"zivot":1}
+- [drustvo] Sneg ostavio delove zapadne Srbije bez struje, ekipe na terenu – RHMZ upozorava na jak jutarnji mraz do petka
+- [politika] Zorana Mihajlović: Vreme je da žena bude predsednica
+- [hronika] Poginuo muškarac u saobraćajnoj nesreći na putu Pančevo-Vršac
+- [hronika] Milanu Antonijeviću pozlilo tokom gostovanja u Jutarnjem programu TV Prva
+- [politika] Vučić: U četvrtak sednica GO SNS-a na kojoj ćemo doneti odluku o predsedničkim izborima
+- [politika] Počelo prikupljanje potpisa za kandidaturu Radomira Saičića za predsedničke izbore
