@@ -1,96 +1,111 @@
 # Vesti health report
 
-Run: 2026-11-29T22:34:12.575Z  |  items: 290  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-11-30T14:04:28.956Z  |  items: 284  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **LOW** [Blic] Possible ads NOT flagged: "Procurile prve slike novog telefona na preklop: Motorola sprema kompaktan model koji će biti jeftinija konkurencija Samsungu i Apple"; "Šta strani investitori sada traže u Srbiji umesto jeftine radne snage? "Blic Biznis" otkriva 3 uslova koja odlučuju o novim fabrikama i radnim mestima"
+1. **LOW** [B92] Possible ads NOT flagged: "Posle pukotina na zidovima, popustio i pod Skupštine Vojvodine"
+2. **LOW** [Blic] Possible ads NOT flagged: "Automobili u SAD sve skuplji, ali postoje načini da se prođe znatno jeftinije: Evo kako kupci mogu da uštede hiljade dolara"
+3. **LOW** [Front page] Cluster "Poslanička grupa "Srbija pobeđuje" podnela Predlog zaključka o zaštiti slobode medija" has 18 items: chained matches may have merged related but different stories.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 50 | 0.1h | 100% | 24% | 4 |
-| Nova.rs | yes | 50 | 0.2h | 100% | 2% | 0 |
-| B92 | yes | 80 | 0.1h | 95% | 3% | 0 |
-| Blic | yes | 70 | 0.3h | 100% | 1% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 25% | 0 |
-| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
+| N1 | yes | 44 | 0.0h | 100% | 9% | 0 |
+| Nova.rs | yes | 50 | 0.3h | 100% | 0% | 0 |
+| B92 | yes | 80 | 0.1h | 96% | 4% | 2 |
+| Blic | yes | 70 | 0.0h | 100% | 1% | 0 |
+| Politika | yes | 20 | 0.1h | 100% | 15% | 0 |
+| RTS | yes | 20 | 0.0h | 100% | 5% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 58.8] Ljubljana dobila novog gradonačelnika posle 20 godina – Luka Mesec pobedio Zorana Jankovića u drugom krugu izbora
-   - also (n1): Ljubljana izabrala novog gradonačelnika, Zoran Janković poražen nakon 20 godina vladanja
-   - also (politika): Luka Mesec novi gradonačelnik Ljubljane, osvojio 51,4 odsto glasova u drugom krugu
-   - also (nova): (VIDEO) Zoran Janković nakon 20 godina doživeo izborni poraz: Novi gradonačelnik Ljubljane Luka Mesec
-   - also (blic): Zoran Janković izgubio na izborima u Sloveniji! Posle 20 godina Ljubljana dobila novog gradonačelnika: Lider levice odneo pobedu u tesnoj trci
-2. [multi, 5 outlets, score 55.5] Javni izvršitelji: Dužnici mogu da traže od suda da njihov jedini dom bude izuzet od izvršenja
-   - also (b92): Javni izvršitelji: "Dužnici mogu da traže od suda da njihov jedini dom bude izuzet od izvršenja"
-   - also (n1): Komora izvršitelja nakon apela Studentskog pokreta: Dužnici mogu da traže izuzeće jedinog doma
-   - also (nova): Komora izvršitelja odgovorila na apel Studentskog pokreta
-   - also (blic): Oglasila se Komora javnih izvršitelja povodom apela Studentske liste: Dužnici mogu da traže od suda da njihov jedini dom bude izuzet od izvršenja
-3. [multi, 5 outlets, score 54.6] Eksplozija besa u Albaniji: Policajac pucao na poslanika; Raste broj povređenih VIDEO
-   - also (politika): U Tirani 12 povređenih na današnjem protestu, jedan policajac suspendovan
-   - also (n1): Povređen poslanik na protestu u Tirani: Policajac na njega pucao gumenim mecima
-   - also (blic): (Foto) Policija upucala albanskog opozicionog poslanika! Eskalacija protesta u Tirani: Gumeni metak ga pogodio u leđa dok je bežao, leteli suzavci i Molotovljevi kokteli
-   - also (nova): Na protestu u Tirani poslanik demokrata pogođen gumenim metkom
-4. [multi, 4 outlets, score 49] Desnica odnela pobedu na izborima u Španiji, Sančez im čestitao
-   - also (nova): Španija promenila vlast: Desnica odnela pobedu na izborima
-   - also (b92): To je to za Sančeza; Desnica ostvarila istorijsku pobedu
-   - also (rts): Prvi rezultati izbora u Španiji – najviše mandata Narodnoj stranci, Sančez čestitao Feihou na pobedi
-5. [multi, 3 outlets, score 39] Teniseri Italije četvrti put uzastopno osvojili Dejvis kup
-   - also (nova): Alkaraz tuguje, novi šok za Španiju - totalna dominacija Italije u Dejvis kupu i to bez Sinera
-   - also (b92): Ne pomaže ni Alkaras – Italija četvrti put zaredom osvojila Dejvis kup!
-6. [multi, 3 outlets, score 36.9] Alimpijević: Uživao sam u utakmici, igrači su mi vratili veru u trenerski posao
-   - also (nova): Alimpijević oduševljen: Bogdan i Jokić redovno pišu iz Amerike, ovo vraća veru u trenerski posao - Srbija je uvek mogla da se ponosi velikim igračima
-   - also (b92): Alimpijević poslao snažnu poruku: "Jokić i Bogdan redovno pišu, ovo mi vraća veru"
-7. [multi, 3 outlets, score 33.2] Studentska lista prikuplja potpise za Saičićevu kandidaturu za predsedničke izbore, on poručio: "Dirnut sam"
-   - also (rts): Prikupljanje potpisa za kandidaturu za predsedničke izbore; Saičić: Dirnut sam ovolikom podrškom, vidi se entuzijazam
-   - also (n1): Prikupljanje potpisa za predsedničku kandidaturu Radomira Saičića u Nišu i Valjevu
-8. [multi, 2 outlets, score 29] Lavrov žestoko udario na Evropu: "Hteli su da istrebe Ruse"
-   - also (politika): Lavrov: Evropa je pripremala Kijev za masovno istrebljenje Rusa
-9. [multi, 2 outlets, score 28.9] Užas u Beogradu: Devojka stradala u Ovči
-   - also (blic): Voz udario devojku i usmrtio je! Tragedija u Beogradu: Očevici opisali užas: "Nije videla da nailazi..."
-10. [multi, 2 outlets, score 28.5] UST: Tužilac Surla ponovo iznosi neistine kako bi Dolovac dobila još jedan mandat
-   - also (politika): UST: Miodrag Surla ponovo iznosi neistine sa ciljem da omogući Dolovac još jedan mandat
+1. [multi, 6 outlets, score 68.5] Poslanička grupa "Srbija pobeđuje" podnela Predlog zaključka o zaštiti slobode medija
+   - also (nova): Poslanici oko SNS podneli Skupštini Srbije predlog zaključka o zaštiti slobode medija
+   - also (b92): Aleksandra Ilić izabrana za predsednicu Odbora za pravosuđe, Feđa Dimović zamenik predsednika
+   - also (blic): Evo ko je Dejan Pavlović, šef kabineta Aleksandra Čupića
+   - also (b92): Poslanička grupa "Aleksandar Vučić – Srbija pobeđuje" podnela Predlog zaključka o zaštiti slobode medija
+   - also (n1): Poslanici oko SNS podneli Skupštini Srbije predlog zaključka o zaštiti slobode medija
+   - also (nova): Aleksandra Ilić izabrana za predsednicu Odbora za pravosuđe, državnu upravu i lokalnu samoupravu
+   - also (politika): Odbor o ostavkama Bodiroge i još troje poslanika, Dejan Pavlović šef kabineta predsednika Skupštine
+   - also (blic): Aleksandar Mirković (SNS): Podneli smo Skupštini Srbije i Čupiću Predlog zaključka o zaštiti slobode medija
+   - also (politika): Mirković: Sloboda medija ne sme biti privilegija istomišljenika
+   - also (n1): Aleksandra Ilić izabrana za predsednicu skupštinskog Odbora za pravosuđe
+   - also (rts): Administrativni odbor usvojio ostavke četiri poslanika, Pavlović novi šef kabineta predsednika parlamenta
+   - also (b92): Skupštinski odbor razmatrao ostavke četiri poslanika; Izabran i šef kabineta predsednika Skupštine
+   - also (nova): Koliko godina imaju najpoznatiji poslanici Studentske liste
+   - also (nova): Ko je Dejan Pavlović, novi šef kabineta Aleksandra Čupića
+   - also (nova): Usvojene ostavke Bodiroge i još trojice poslanika, Dejan Pavlović šef kabineta predsednika Skupštine
+   - also (blic): Slobodan Vukasović sa Studentske liste podneo ostavku na mesto poslanika u Skupštini, izabran i Čupićev šef kabineta
+   - also (n1): Usvojene ostavke Bodiroge i još trojice poslanika, Dejan Pavlović šef kabineta predsednika Skupštine
+2. [multi, 5 outlets, score 56.9] Studentski pokret: Vlada u tehničkom mandatu da izmiri obaveze za 2026. i ne opterećuje budžet za 2027. godinu
+   - also (b92): Studenti u blokadi uputili oštro upozorenje Vladi u tehničkom mandatu FOTO
+   - also (nova): Studentski pokret poručio tehničkoj vladi: Nezakonite budžetske odluke podrazumevaju krivičnu odgovornost
+   - also (n1): Studenti upozorili Vladu u tehničkom mandatu: "Nezakonito preuzimanje budžetskih obaveza može povlačiti i krivičnu odgovornost nadležnih lica"
+   - also (blic): Studenti izdali upozorenje Vladi u tehničkom mandatu zbog budžeta za 2027, subvencija za poljoprivrednike i plata u javnom sektoru
+3. [multi, 4 outlets, score 48.9] Presuđena još jedna kazna doživotne robije u Srbiji; Evo o kom slučaju je reč...
+   - also (rts): Branko Pušica osuđen na kaznu doživotnog zatvora zbog ubistva bračnog para u Arilju
+   - also (nova): Preinačena presuda Branku Pušici: Doživotni zatvor za dvostruko ubistvo u Arilju
+   - also (blic): Izrečena doživotna robija za Branka Pušicu: Evo koji po redu je ovo osuđenik u Srbiji koji će ostati iza rešetaka do kraja života
+   - also (blic): Osuđen na doživotnu robiju zbog ubistva bračnog para u Arilju: Preinačena presuda Branku Pušici za dvostruko ubistvo u kafiću
+4. [multi, 4 outlets, score 47.4] Produžen pritvor za još 30 dana Kričku i Sekuloviću
+   - also (nova): Marku Kričaku i Bošku Sekuloviću produžen pritvor za 30 dana
+   - also (n1): Produžen pritvor Kričku i Sekuloviću
+   - also (blic): Produžen pritvor Marku Kričku i Bošku Sekuloviću: Osumnjičeni za zloupotrebu položaja u slučaju ubistva u restoranu "27"
+5. [multi, 3 outlets, score 39] Aleksić: Ispitati transfere miliona evra porodica Veselinovića i Radoičića iz Poštanske štedionice u Alta banku
+   - also (nova): "Veselinović i Radoičić preko Alta banke sklonili 12,7 miliona evra"
+   - also (n1): Aleksić: Pad Alta banke nije bio slučajan, Radoičić i Veselinović odmah posle izbora tu prebacili novac, podigli i pobegli
+6. [multi, 3 outlets, score 37.5] Incident na Novom Beogradu: Vozač autobusa povređen u sukobu sa putnikom
+   - also (politika): Sukob u gradskom autobusu na Novom Beogradu, vozač završio u bolnici
+   - also (blic): Putnik napao vozača gradskog autobusa nožem! Užas na Novom Beogradu
+7. [multi, 3 outlets, score 36.4] Niška policija isključila 29 vozača – dvojica imala više od dva promila alkohola, jedan vozio pod dejstvom marihuane
+   - also (blic): Za volanom mortus pijani i "naduvani": U Nišu uhvaćeno 28 alkoholisanih i jedan drogirani vozač, dva završila na trežnjenju zbog nasilničke vožnje
+   - also (n1): Zbog alkohola u Nišu iz saobraćaja isključeno 28 vozača, zbog marihuane jedan
+8. [multi, 3 outlets, score 34.4] Rast spoljnotrgovinske razmene u prvih 10 meseci: Izvoz veći za 9,1 odsto, a uvoz za 5,5 odsto u odnosu na isti period 2025.
+   - also (b92): Realni rast BDP-a 4,4 odsto u odnosu na isti period prošle godine
+   - also (blic): Industrijska proizvodnja u Srbiji u oktobru veća za 0,3 odsto nego u istom mesecu 2025. godine
+   - also (n1): RZS: Realni rast BDP u trećem kvartalu 4,4 odsto u odnosu na isti period 2025.
+   - also (n1): RZS: Rast industrijske proizvodnje u oktobru 0,3 odsto u odnosu na isti mesec 2025.
+9. [multi, 3 outlets, score 33.9] Filmska udruženja traže smene zbog rušenja bioskopa Jugoslovenske kinoteke
+   - also (n1): Filmska udruženja zahtevaju odgovornost zbog rušenja bioskopa Muzeja kinoteke u Beogradu
+   - also (nova): "Hitno razrešenje Erdeljanovića, potpisao ugovor s firmom Macure": Filmska udruženja traže utvrđivanje odgovornosti rukovodstva Kinoteke zbog rušenja bioskopa
+10. [multi, 3 outlets, score 33.8] Sanja Savičić izabrana za predsednicu Odbora za ustavna pitanja i zakonodavstvo
+   - also (nova): Poslanica Sanja Savčić predsednica skupštinskog Odbora za ustavna pitanja i zakonodavstvo
+   - also (n1): Poslanica Sanja Savčić predsednica skupštinskog Odbora za ustavna pitanja i zakonodavstvo
 
 ## Details
 ### N1
-Categories: {"svet":13,"ostalo":12,"politika":9,"region":3,"zivot":6,"drustvo":3,"sport":1,"ekonomija":2,"hronika":1}
-Flagged:
-- (self) Utisak nedelje: Gosti Jovo Bakić, Miodrag Surla i Milan Zvezdanović <https://n1info.rs/najave-emisija/utisak-nedelje-gosti-jovo-bakic-miodrag-surla-milan-zvezdanovic/>
-- (self) Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
-- (self) Studio live: Je li i VBA prisluškivala građane? <https://n1info.rs/najave-emisija/studio-live-je-li-i-vba-prisluskivala-gradjane/>
-- (self) Novi dan: Energetski sistem na testu izdržljivosti <https://n1info.rs/najave-emisija/novi-dan-energetski-sistem-na-testu-izdrzljivosti/>
+Categories: {"svet":5,"kultura":3,"politika":9,"zivot":6,"ekonomija":6,"hronika":6,"drustvo":4,"region":1,"ostalo":4}
 Uncategorized sample:
-- UST: Tužilac Surla ponovo iznosi neistine kako bi Dolovac dobila još jedan mandat <https://n1info.rs/vesti/ust-tuzilac-surla-ponovo-iznosi-neistine-kako-bi-dolovac-dobila-jos-jedan-mandat/> tags=["Vesti","udruženje sudija i tužilaca","izbori vst","tužilaštvo","zagorka dolovac","miodrag surla"]
-- Obrušen put i oštećeni objekti uz gradilište u Mladenovcu: Ni pet meseci kasnije šteta nije sanirana, investitor nastavio radove <https://n1info.rs/vesti/obrusen-put-osteceni-objekti-gradiliste-mladenovac/> tags=["Vesti","investitor","mladenovac","obrušen put","stambeno-poslovni kompleks","građevinsko zemljište"]
-- Dnevnik u 19 (29.11.2026) <https://n1info.rs/video/dnevnik-n1-29-novembar-2026/> tags=["Video","Dnevnik","video","dnevnik","dnevnik u 19","vesti"]
-- Dnevnik u 19 (28.11.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-28112026/> tags=["Dnevnik","dnevnik u 19"]
-- Utisak nedelje: Gosti Jovo Bakić, Miodrag Surla i Milan Zvezdanović <https://n1info.rs/najave-emisija/utisak-nedelje-gosti-jovo-bakic-miodrag-surla-milan-zvezdanovic/> tags=["Najave emisija","utisak nedelje","najava emisije"]
-- Kamioni na Preševu na ulaz čekaju tri sata, nešto kraća zadržavanja i na Šidu, Batrovcima i Kelebiji <https://n1info.rs/vesti/kamioni-na-presevu-na-ulaz-cekaju-tri-sata-nesto-kraca-zadrzavanja-i-na-sidu-batrovcima-i-kelebiji/> tags=["Vesti","granični prelaz batrovci","amss","stanje na putevima","kamioni","teretnjaci"]
+- Do 11. januara konkurs za regionalnu novinarsku nagradu Gordana Suša <https://n1info.rs/vesti/do-11-januara-konkurs-za-regionalnu-novinarsku-nagradu-gordana-susa/> tags=["Vesti","nuns","gordana suša","novinarstvo","nagrada","novinari"]
+- UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje <https://n1info.rs/vesti/uns-vecernje-novosti-raskidaju-ugovore-sa-honorarcima-od-sutra-jedno-izdanje/> tags=["Vesti","honorarci","otpuštanja","dopisnici","novosti"]
+- Zimska idila na Povlenu <https://n1info.rs/foto/zimska-idila-na-povlenu/> tags=["Foto","sneg","povlen","planina"]
+- Nestorović: Počelo prikupljanje potpisa za predsedničku trku, pokušaću da uđem u drugi krug <https://n1info.rs/vesti/nestorovic-pocelo-prikupljanje-potpisa-za-predsednicku-trku-pokusacu-da-udjem-u-drugi-krug/> tags=["Vesti","predsednički izbori 2026","branimir nestorović","kandidatura","izbori 2026","potpisi"]
 
 ### Nova.rs
-Categories: {"sport":22,"svet":9,"zivot":1,"hronika":2,"zabava":3,"politika":6,"drustvo":6,"ostalo":1}
-Uncategorized sample:
-- Dnevnik - Cela emisija - 28.11.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-28112026/> tags=["Emisije","dnevnik cela emisija"]
+Categories: {"svet":6,"sport":6,"politika":10,"zivot":5,"zabava":8,"hronika":7,"drustvo":4,"kultura":3,"ekonomija":1}
 
 ### B92
-Categories: {"sport":17,"svet":10,"hronika":2,"zivot":19,"ekonomija":10,"region":5,"zdravlje":4,"zabava":3,"drustvo":1,"kultura":2,"politika":3,"ostalo":2,"tehnologija":2}
+Categories: {"sport":11,"drustvo":3,"svet":10,"zivot":17,"hronika":3,"ekonomija":11,"zabava":6,"politika":8,"ostalo":3,"kultura":3,"zdravlje":3,"tehnologija":2}
+Flagged:
+- (promo) Black Friday je prošao, ali digitalna groznica ne prestaje: Šta nam donosi Cyber Monday? <https://www.b92.net/zivot/aktuelno/289323/black-friday-je-prosao-u-mocartbet-donosi-cyber-monday/vest>
+- (sponsored) Međunarodna naučna konferencija u Pirotu: Saradnja institucija i privrede ključna protiv nelegalne trgovine <https://www.b92.net/biz/promo/promo/289284/medjunarodna-naucna-konferencija-u-pirotu-saradnja-institucija-i-privrede-kljucna-protiv-nelegalne-trgovine/vest>
 Uncategorized sample:
-- Nova Mis Univerzuma je dokaz da i žena sa detetom ima pravo na snove <https://superzena.b92.net/superstav/marija/288425/mis-univerzuma-2026-je-prvi-put-udata-zena-i-majka/vest> tags=[]
-- Hitna mera u Kragujevcu: Zbog najavljenih niskih temperatura uvodi se neprekidno grejanje <https://www.b92.net/lokal/kragujevac/servisne-informacije/289099/hitna-mera-u-kragujevcu-zbog-najavljenih-niskih-temperatura-uvodi-se-neprekidno-grejanje/vest> tags=[]
+- Sneg oborio 75 trafostanica kod Gornjeg Milanovca: Oko 100 potrošača i dalje bez struje <https://www.b92.net/lokal/cacak/servisne-informacije/289358/sneg-oborio-75-trafostanica-kod-gornjeg-milanovca-oko-100-potrosaca-i-dalje-bez-struje/vest> tags=[]
+- Operateri menjaju raspored kanala – TV Prva i B92 od 1. decembra na novim pozicijama <https://www.b92.net/info/razno/289347/operateri-menjaju-raspored-kanala-tv-prva-i-b92-od-1-decembra-na-novim-pozicijama/vest> tags=["Info"]
+- Ovako Skandinavke osvežavaju jorgane bez pranja: Dovoljno je samo jednu stvar da uradite <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/289330/kako-da-osvezite-jorgane-bez-pranja-probajte-nordijski-trik/vest> tags=[]
 
 ### Blic
-Categories: {"politika":8,"zabava":18,"svet":13,"hronika":3,"tehnologija":1,"drustvo":9,"zivot":12,"ekonomija":3,"zdravlje":1,"ostalo":1,"kultura":1}
+Categories: {"politika":9,"kultura":5,"drustvo":5,"svet":8,"zabava":12,"zivot":6,"ekonomija":17,"hronika":6,"zdravlje":1,"ostalo":1}
 Uncategorized sample:
-- Gugl privremeno odustao od 'ilegalne gradnje' data centra u Belgiji <https://www.blic.rs/bbc/gugl-privremeno-odustao-od-ilegalne-gradnje-data-centra-u-belgiji/2xbz1kw> tags=[]
+- Pagani Huayra 70 Anima u Las Vegasu: Dijamanti, platina i lična priča <https://www.blic.rs/good-life/automobili-i-jahte/pagani-redefinise-luksuz-premijera-modela-anima-sa-unikatnim-dizajnom/jygldxn> tags=[]
 
 ### Politika
-Categories: {"sport":2,"ostalo":5,"svet":7,"region":1,"politika":3,"hronika":2}
+Categories: {"svet":7,"politika":2,"hronika":2,"ekonomija":2,"zdravlje":1,"sport":1,"ostalo":3,"kultura":1,"drustvo":1}
 Uncategorized sample:
-- Huti: U pet ciljeva u Saudijskoj Arabiji su Džeda i Rijad <https://www.politika.rs/scc/clanak/807441/huti-u-pet-ciljeva-u-saudijskoj-arabiji-su-dzeda-i-rijad> tags=[]
-- Desnica nadomak vlasti u Madridu <https://www.politika.rs/scc/clanak/807439/desnica-nadomak-vlasti-u-madridu> tags=[]
-- UST: Miodrag Surla ponovo iznosi neistine sa ciljem da omogući Dolovac još jedan mandat <https://www.politika.rs/scc/clanak/807429/ust-miodrag-surla-ponovo-iznosi-neistine-sa-ciljem-da-omoguci-dolovac-jos-jedan-mandat> tags=[]
-- IRGC: Treći tanker u Ormuzu naišao na minu i zapalio se <https://www.politika.rs/scc/clanak/807423/irgc-treci-tanker-u-ormuzu-naisao-na-minu-i-zapalio-se> tags=[]
-- Krah: EU će se raspasti, Balkan postaje srce nove Evrope <https://www.politika.rs/scc/clanak/807405/krah-eu-ce-se-raspasti-balkan-postaje-srce-nove-evrope> tags=[]
+- Mirković: Sloboda medija ne sme biti privilegija istomišljenika <https://www.politika.rs/scc/clanak/807572/mirkovic-sloboda-medija-ne-sme-biti-privilegija-istomisljenika> tags=[]
+- Salvador poslao u borbu protiv bandi robotske pse naoružane puškama <https://www.politika.rs/scc/clanak/807568/salvador-poslao-u-borbu-protiv-bandi-robotske-pse-naoruzane-puskama> tags=[]
+- Na Krit za četiri dana stiglo više od 3.200 migranata <https://www.politika.rs/scc/clanak/807563/na-krit-za-cetiri-dana-stiglo-vise-od-3-200-migranata> tags=[]
 
 ### RTS
-Categories: {"svet":3,"drustvo":4,"region":2,"zivot":1,"politika":6,"hronika":4}
+Categories: {"politika":5,"drustvo":6,"hronika":6,"svet":2,"ostalo":1}
+Uncategorized sample:
+- "Improvizacija stare dragačevske svadbe" - očuvanje tradicije i narodnih običaja <https://www.rts.rs/vesti/srbija-danas/6092162/improvizacija-stare-dragacevske-svadbe---ocuvanje-tradicije-i-narodnih-obicaja.html> tags=["Srbija danas"]
