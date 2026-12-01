@@ -1,111 +1,99 @@
 # Vesti health report
 
-Run: 2026-11-30T14:04:28.956Z  |  items: 284  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-01T06:34:53.229Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **LOW** [B92] Possible ads NOT flagged: "Posle pukotina na zidovima, popustio i pod Skupštine Vojvodine"
-2. **LOW** [Blic] Possible ads NOT flagged: "Automobili u SAD sve skuplji, ali postoje načini da se prođe znatno jeftinije: Evo kako kupci mogu da uštede hiljade dolara"
-3. **LOW** [Front page] Cluster "Poslanička grupa "Srbija pobeđuje" podnela Predlog zaključka o zaštiti slobode medija" has 18 items: chained matches may have merged related but different stories.
+1. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: protiv(2), obelezava(1), svetski(1), borbe(1), kasno(1), otkrivanje(1), dalje(1), veliki(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [N1] Possible ads NOT flagged: "Svetski dan borbe protiv AIDS-a: Besplatno testiranje na HIV, hepatitise i sifilis u Beogradu"
+3. **LOW** [Nova.rs] Possible ads NOT flagged: "Promocija trostrukog CD-a legendarnog harmonikaša Ljubiše Pavkovića okupila brojne pripadnike estrade"
+4. **LOW** [Blic] Possible ads NOT flagged: "Lična karta besplatna, JMBG ide u istoriju: Plan Studentske liste za dokumenta"; "Generacija Z više ceni fleksibilno radno vreme i besplatne obroke nego penzije: Evo šta je pokazalo istraživanje u Americi"; "(VIDEO) Atrakcija na Dunavskom tornju za koji mnogu ne znaju! Za samo 5 evra omiljeni grad Srba videćete na dlanu, a postoji i mogućnost besplatne vožnje"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 44 | 0.0h | 100% | 9% | 0 |
-| Nova.rs | yes | 50 | 0.3h | 100% | 0% | 0 |
-| B92 | yes | 80 | 0.1h | 96% | 4% | 2 |
+| N1 | yes | 47 | 0.1h | 100% | 11% | 1 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 2% | 0 |
+| B92 | yes | 80 | 0.2h | 95% | 1% | 0 |
 | Blic | yes | 70 | 0.0h | 100% | 1% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 15% | 0 |
-| RTS | yes | 20 | 0.0h | 100% | 5% | 0 |
+| Politika | yes | 20 | 0.1h | 100% | 30% | 0 |
+| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 6 outlets, score 68.5] Poslanička grupa "Srbija pobeđuje" podnela Predlog zaključka o zaštiti slobode medija
-   - also (nova): Poslanici oko SNS podneli Skupštini Srbije predlog zaključka o zaštiti slobode medija
-   - also (b92): Aleksandra Ilić izabrana za predsednicu Odbora za pravosuđe, Feđa Dimović zamenik predsednika
-   - also (blic): Evo ko je Dejan Pavlović, šef kabineta Aleksandra Čupića
-   - also (b92): Poslanička grupa "Aleksandar Vučić – Srbija pobeđuje" podnela Predlog zaključka o zaštiti slobode medija
-   - also (n1): Poslanici oko SNS podneli Skupštini Srbije predlog zaključka o zaštiti slobode medija
-   - also (nova): Aleksandra Ilić izabrana za predsednicu Odbora za pravosuđe, državnu upravu i lokalnu samoupravu
-   - also (politika): Odbor o ostavkama Bodiroge i još troje poslanika, Dejan Pavlović šef kabineta predsednika Skupštine
-   - also (blic): Aleksandar Mirković (SNS): Podneli smo Skupštini Srbije i Čupiću Predlog zaključka o zaštiti slobode medija
-   - also (politika): Mirković: Sloboda medija ne sme biti privilegija istomišljenika
-   - also (n1): Aleksandra Ilić izabrana za predsednicu skupštinskog Odbora za pravosuđe
-   - also (rts): Administrativni odbor usvojio ostavke četiri poslanika, Pavlović novi šef kabineta predsednika parlamenta
-   - also (b92): Skupštinski odbor razmatrao ostavke četiri poslanika; Izabran i šef kabineta predsednika Skupštine
-   - also (nova): Koliko godina imaju najpoznatiji poslanici Studentske liste
-   - also (nova): Ko je Dejan Pavlović, novi šef kabineta Aleksandra Čupića
-   - also (nova): Usvojene ostavke Bodiroge i još trojice poslanika, Dejan Pavlović šef kabineta predsednika Skupštine
-   - also (blic): Slobodan Vukasović sa Studentske liste podneo ostavku na mesto poslanika u Skupštini, izabran i Čupićev šef kabineta
-   - also (n1): Usvojene ostavke Bodiroge i još trojice poslanika, Dejan Pavlović šef kabineta predsednika Skupštine
-2. [multi, 5 outlets, score 56.9] Studentski pokret: Vlada u tehničkom mandatu da izmiri obaveze za 2026. i ne opterećuje budžet za 2027. godinu
-   - also (b92): Studenti u blokadi uputili oštro upozorenje Vladi u tehničkom mandatu FOTO
-   - also (nova): Studentski pokret poručio tehničkoj vladi: Nezakonite budžetske odluke podrazumevaju krivičnu odgovornost
-   - also (n1): Studenti upozorili Vladu u tehničkom mandatu: "Nezakonito preuzimanje budžetskih obaveza može povlačiti i krivičnu odgovornost nadležnih lica"
-   - also (blic): Studenti izdali upozorenje Vladi u tehničkom mandatu zbog budžeta za 2027, subvencija za poljoprivrednike i plata u javnom sektoru
-3. [multi, 4 outlets, score 48.9] Presuđena još jedna kazna doživotne robije u Srbiji; Evo o kom slučaju je reč...
-   - also (rts): Branko Pušica osuđen na kaznu doživotnog zatvora zbog ubistva bračnog para u Arilju
-   - also (nova): Preinačena presuda Branku Pušici: Doživotni zatvor za dvostruko ubistvo u Arilju
-   - also (blic): Izrečena doživotna robija za Branka Pušicu: Evo koji po redu je ovo osuđenik u Srbiji koji će ostati iza rešetaka do kraja života
-   - also (blic): Osuđen na doživotnu robiju zbog ubistva bračnog para u Arilju: Preinačena presuda Branku Pušici za dvostruko ubistvo u kafiću
-4. [multi, 4 outlets, score 47.4] Produžen pritvor za još 30 dana Kričku i Sekuloviću
-   - also (nova): Marku Kričaku i Bošku Sekuloviću produžen pritvor za 30 dana
-   - also (n1): Produžen pritvor Kričku i Sekuloviću
-   - also (blic): Produžen pritvor Marku Kričku i Bošku Sekuloviću: Osumnjičeni za zloupotrebu položaja u slučaju ubistva u restoranu "27"
-5. [multi, 3 outlets, score 39] Aleksić: Ispitati transfere miliona evra porodica Veselinovića i Radoičića iz Poštanske štedionice u Alta banku
-   - also (nova): "Veselinović i Radoičić preko Alta banke sklonili 12,7 miliona evra"
-   - also (n1): Aleksić: Pad Alta banke nije bio slučajan, Radoičić i Veselinović odmah posle izbora tu prebacili novac, podigli i pobegli
-6. [multi, 3 outlets, score 37.5] Incident na Novom Beogradu: Vozač autobusa povređen u sukobu sa putnikom
-   - also (politika): Sukob u gradskom autobusu na Novom Beogradu, vozač završio u bolnici
-   - also (blic): Putnik napao vozača gradskog autobusa nožem! Užas na Novom Beogradu
-7. [multi, 3 outlets, score 36.4] Niška policija isključila 29 vozača – dvojica imala više od dva promila alkohola, jedan vozio pod dejstvom marihuane
-   - also (blic): Za volanom mortus pijani i "naduvani": U Nišu uhvaćeno 28 alkoholisanih i jedan drogirani vozač, dva završila na trežnjenju zbog nasilničke vožnje
-   - also (n1): Zbog alkohola u Nišu iz saobraćaja isključeno 28 vozača, zbog marihuane jedan
-8. [multi, 3 outlets, score 34.4] Rast spoljnotrgovinske razmene u prvih 10 meseci: Izvoz veći za 9,1 odsto, a uvoz za 5,5 odsto u odnosu na isti period 2025.
-   - also (b92): Realni rast BDP-a 4,4 odsto u odnosu na isti period prošle godine
-   - also (blic): Industrijska proizvodnja u Srbiji u oktobru veća za 0,3 odsto nego u istom mesecu 2025. godine
-   - also (n1): RZS: Realni rast BDP u trećem kvartalu 4,4 odsto u odnosu na isti period 2025.
-   - also (n1): RZS: Rast industrijske proizvodnje u oktobru 0,3 odsto u odnosu na isti mesec 2025.
-9. [multi, 3 outlets, score 33.9] Filmska udruženja traže smene zbog rušenja bioskopa Jugoslovenske kinoteke
-   - also (n1): Filmska udruženja zahtevaju odgovornost zbog rušenja bioskopa Muzeja kinoteke u Beogradu
-   - also (nova): "Hitno razrešenje Erdeljanovića, potpisao ugovor s firmom Macure": Filmska udruženja traže utvrđivanje odgovornosti rukovodstva Kinoteke zbog rušenja bioskopa
-10. [multi, 3 outlets, score 33.8] Sanja Savičić izabrana za predsednicu Odbora za ustavna pitanja i zakonodavstvo
-   - also (nova): Poslanica Sanja Savčić predsednica skupštinskog Odbora za ustavna pitanja i zakonodavstvo
-   - also (n1): Poslanica Sanja Savčić predsednica skupštinskog Odbora za ustavna pitanja i zakonodavstvo
+1. [multi, 5 outlets, score 58] SRBIJU OKOVAO DEBELI MINUS! Kragujevac i Kruševac hladniji i od ledene Moskve: RHMZ ne prestaje da niže upozorenja, negde i zbog TRI OPASNE POJAVE
+   - also (n1): U Srbiji danas veoma hladno, jutarnja temperatura do -13 stepeni
+   - also (rts): Ledeni dan u Srbiji, temperatura do minus 13 stepeni – upozorenje na mraz i poledicu
+   - also (nova): U Srbiji danas sunčano i veoma hladno
+   - also (politika): Veoma hladno, temperature od minus 13 do nula stepeni
+2. [multi, 4 outlets, score 49] Hitna pomoć: Dve osobe povređene u dva udesa u Beogradu
+   - also (n1): Hitna pomoć: U dve saobraćajne nezgode u Beogradu dvoje povređeno
+   - also (politika): Dve osobe povređene u saobraćajnim nezgodama tokom noći u Beogradu
+   - also (blic): Dve saobraćajne nesreće tokom noći u Beogradu: Povređeni devojka (23) i pešak (30), intervenisali i vatrogasci
+3. [multi, 4 outlets, score 47.4] Novi zemljotres pogodio Aljasku: Tlo se ne smiruje
+   - also (blic): Razoran zemljotres pogodio američku državu, usledio još jedan žestok udar! Tlo se ne smiruje, izdato upozorenje na cunami
+   - also (n1): Zemljotres magnitude 6,8 pogodio južni Meksiko
+   - also (politika): Novi zemljotres pogodio obalu Aljaske
+4. [multi, 4 outlets, score 43.8] Studentski pokret najavio okupljanje u Pionirskom parku uoči predaje potpisa za Saičića
+   - also (blic): Ovaj kandidat može ozbiljno profitirati! Kome će otići 1.700.000 glasova ako SNS ako ne izađe na predsedničke izbore: "Nekima će i Saičić biti prihvatljiv"
+   - also (nova): „Ponovo predajemo potpise pobednika“: Studenti za sutra zakazali okupljanje u Pionirskom parku
+   - also (blic): Studentska lista sutra predaje RIK-u potpise podrške za kandidaturu Saičića na predsedničkim izborima
+   - also (n1): Studentski pokret najavio okupljanje u Pionirskom parku u utorak, uoči predaje potpisa za Saičića
+   - also (n1): Influenserka Milica Popadić najavila kandidaturu za predsedničke izbore
+5. [multi, 4 outlets, score 42.5] Ministarstvo poljoprivrede: U budžetu nije predviđena isplata druge rate podsticaja za poljoprivredu
+   - also (n1): Ministarstvo poručilo studentima: Sredstva za drugu ratu podsticaja nisu bila predviđena budžetom
+   - also (nova): Ministarstvo poljoprivrede odgovorilo Studentskom pokretu: Druga rata podsticaja nije ni obećana ni budžetirana
+   - also (blic): Ministarstvo poljoprivrede: U budžetu nije predviđena isplata druge rate podsticaja za poljoprivredu
+6. [multi, 3 outlets, score 39] Mediji: Kim Džong Un prešao granicu sa Kinom, očekuje se sastanak sa Sijem
+   - also (blic): Opsadno stanje u Pekingu, mere bezbednosti na najvišem nivou! Kim Džong Un stigao u Kinu: Ovo je njegova prva državna poseta moćnom susedu
+   - also (b92): Tajanstveni voz prešao granicu: Kim Džong Un stigao u Kinu
+7. [multi, 3 outlets, score 39] Ledeni talas iz Rusije okovao Srbiju – zemlja je u debelom minusu; Evo kakvo će vreme biti do Nove godine
+   - also (rts): Vremenska prognoza 1. decembar 2026.
+   - also (blic): (MAPA) LEDENI TALAS IZ RUSIJE OKOVAO SRBIJU Već početak decembra donosi žestok minus: Detaljna prognoza do Nove godine
+8. [multi, 3 outlets, score 38.5] Danas se obeležava Svetski dan borbe protiv HIV-a, kasno otkrivanje i dalje veliki problem
+   - also (b92): Svetski dan borbe protiv AIDS-a: Kasno otkrivanje HIV infekcije i dalje veliki izazov
+   - also (blic): Sutra se obeležava Svetski dan borbe protiv AIDS-a: U Srbiji od početka godine otkriveno 147 novih slučajeva HIV infekcije
+9. [multi, 3 outlets, score 33.4] Valić Nedeljković: Izveštavanje o predizbornoj kampanji mora biti analitičko, a ne faktografsko
+   - also (nova): Valić Nedeljković (REM): Izveštavanje o kampanji za predsedničke izbore mora biti analitičko
+   - also (n1): Valić Nedeljković: Izveštavanje o kampanji za predsedničke izbore mora biti analitičko
+10. [multi, 3 outlets, score 32.9] Hitnoj pomoći nedostaju lekovi i oprema
+   - also (rts): Hitnoj pomoći nedostaju lekovi i oprema – šta su sve otkrili revizori u Beogradu
+   - also (nova): Državni revizor: Hitnoj pomoći u Beogradu nedostaje četvrtina neophodne medicinske opreme
 
 ## Details
 ### N1
-Categories: {"svet":5,"kultura":3,"politika":9,"zivot":6,"ekonomija":6,"hronika":6,"drustvo":4,"region":1,"ostalo":4}
+Categories: {"ekonomija":5,"hronika":1,"region":3,"zivot":6,"svet":14,"kultura":5,"drustvo":2,"ostalo":5,"politika":6}
+Flagged:
+- (self) Global fokus: Španija ide udesno <https://n1info.rs/najave-emisija/global-fokus-spanija-ide-udesno/>
 Uncategorized sample:
-- Do 11. januara konkurs za regionalnu novinarsku nagradu Gordana Suša <https://n1info.rs/vesti/do-11-januara-konkurs-za-regionalnu-novinarsku-nagradu-gordana-susa/> tags=["Vesti","nuns","gordana suša","novinarstvo","nagrada","novinari"]
-- UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje <https://n1info.rs/vesti/uns-vecernje-novosti-raskidaju-ugovore-sa-honorarcima-od-sutra-jedno-izdanje/> tags=["Vesti","honorarci","otpuštanja","dopisnici","novosti"]
-- Zimska idila na Povlenu <https://n1info.rs/foto/zimska-idila-na-povlenu/> tags=["Foto","sneg","povlen","planina"]
-- Nestorović: Počelo prikupljanje potpisa za predsedničku trku, pokušaću da uđem u drugi krug <https://n1info.rs/vesti/nestorovic-pocelo-prikupljanje-potpisa-za-predsednicku-trku-pokusacu-da-udjem-u-drugi-krug/> tags=["Vesti","predsednički izbori 2026","branimir nestorović","kandidatura","izbori 2026","potpisi"]
+- Utisak nedelje: Gosti Jovo Bakić, Miodrag Surla i Milan Zvezdanović (29.11.2026) <https://n1info.rs/video/utisak-nedelje-gosti-jovo-bakic-miodrag-surla-i-milan-zvezdanovic-29112026/> tags=["Video","miodrag surla","video","utisak nedelje","utisak video","emisija"]
+- Može li postojeći elektroenergetski sistem da izdrži predstojeću zimu: "Neophodne sistemske promene" <https://n1info.rs/vesti/moze-li-postojeci-elektroenergetski-sistem-da-izdrzi-predstojecu-zimu-neophodne-sistemske-promene/> tags=["Vesti","tent","rudarski basen kolubara","elektroenergetska mreža","bez struje","sneg"]
+- Idemo dalje: Srđan Popović, Miloš Vlalukin i International Belgrade Singers <https://n1info.rs/video/idemo-dalje/idemo-dalje-srdjan-popovic-milos-vlalukin-i-international-belgrade-singers/> tags=["Idemo dalje","video","international belgrade singers","miloš vlalukin","emisija","srđan popović"]
+- Novi optimizam obeležava 22 godine postojanja: Irena Joveva dobitnica nagrade "Veliko hvala" <https://n1info.rs/vesti/novi-optimizam-obelezava-22-godine-postojanja-irena-joveva-dobitnica-nagrade-veliko-hvala/> tags=["Vesti","irena joveva","novi optimizam","željko bodrožić","nagrade","godišnjica"]
+- Fabrici dečije obuće u Beloj Palanci sutra zaplenjuju vozila, vlasnik tvrdi da je žrtva odlazeće vlasti <https://n1info.rs/vesti/fabrici-decije-obuce-u-beloj-palanci-sutra-zaplenjuju-vozila-vlasnik-tvrdi-da-je-zrtva-odlazece-vlasti/> tags=["Vesti","obuća","zaplena imovine","bela palanka","pavle","fabrika obuće"]
 
 ### Nova.rs
-Categories: {"svet":6,"sport":6,"politika":10,"zivot":5,"zabava":8,"hronika":7,"drustvo":4,"kultura":3,"ekonomija":1}
+Categories: {"sport":14,"ekonomija":5,"zabava":11,"zivot":2,"svet":5,"politika":5,"drustvo":5,"ostalo":1,"hronika":2}
+Uncategorized sample:
+- Dnevnik - Cela emisija - 29.11.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-29112026/> tags=["Emisije","dnevnik cela emisija"]
 
 ### B92
-Categories: {"sport":11,"drustvo":3,"svet":10,"zivot":17,"hronika":3,"ekonomija":11,"zabava":6,"politika":8,"ostalo":3,"kultura":3,"zdravlje":3,"tehnologija":2}
-Flagged:
-- (promo) Black Friday je prošao, ali digitalna groznica ne prestaje: Šta nam donosi Cyber Monday? <https://www.b92.net/zivot/aktuelno/289323/black-friday-je-prosao-u-mocartbet-donosi-cyber-monday/vest>
-- (sponsored) Međunarodna naučna konferencija u Pirotu: Saradnja institucija i privrede ključna protiv nelegalne trgovine <https://www.b92.net/biz/promo/promo/289284/medjunarodna-naucna-konferencija-u-pirotu-saradnja-institucija-i-privrede-kljucna-protiv-nelegalne-trgovine/vest>
+Categories: {"drustvo":6,"zdravlje":3,"hronika":2,"zivot":17,"ostalo":1,"sport":14,"svet":12,"ekonomija":12,"politika":5,"tehnologija":2,"zabava":4,"kultura":2}
 Uncategorized sample:
-- Sneg oborio 75 trafostanica kod Gornjeg Milanovca: Oko 100 potrošača i dalje bez struje <https://www.b92.net/lokal/cacak/servisne-informacije/289358/sneg-oborio-75-trafostanica-kod-gornjeg-milanovca-oko-100-potrosaca-i-dalje-bez-struje/vest> tags=[]
-- Operateri menjaju raspored kanala – TV Prva i B92 od 1. decembra na novim pozicijama <https://www.b92.net/info/razno/289347/operateri-menjaju-raspored-kanala-tv-prva-i-b92-od-1-decembra-na-novim-pozicijama/vest> tags=["Info"]
-- Ovako Skandinavke osvežavaju jorgane bez pranja: Dovoljno je samo jednu stvar da uradite <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/289330/kako-da-osvezite-jorgane-bez-pranja-probajte-nordijski-trik/vest> tags=[]
+- Na današnji dan, 1. decembar <https://www.b92.net/info/razno/289527/na-danasnji-dan-1-decembar/vest> tags=["Najnovije"]
 
 ### Blic
-Categories: {"politika":9,"kultura":5,"drustvo":5,"svet":8,"zabava":12,"zivot":6,"ekonomija":17,"hronika":6,"zdravlje":1,"ostalo":1}
+Categories: {"zivot":11,"zabava":18,"tehnologija":5,"svet":10,"ekonomija":8,"hronika":5,"drustvo":4,"politika":6,"ostalo":1,"zdravlje":2}
 Uncategorized sample:
-- Pagani Huayra 70 Anima u Las Vegasu: Dijamanti, platina i lična priča <https://www.blic.rs/good-life/automobili-i-jahte/pagani-redefinise-luksuz-premijera-modela-anima-sa-unikatnim-dizajnom/jygldxn> tags=[]
+- Naslovna strana za 1.12. <https://www.blic.rs/print/naslovna-strana-za-112/ynbk8hg> tags=[]
 
 ### Politika
-Categories: {"svet":7,"politika":2,"hronika":2,"ekonomija":2,"zdravlje":1,"sport":1,"ostalo":3,"kultura":1,"drustvo":1}
+Categories: {"svet":5,"ostalo":6,"politika":3,"hronika":3,"sport":3}
 Uncategorized sample:
-- Mirković: Sloboda medija ne sme biti privilegija istomišljenika <https://www.politika.rs/scc/clanak/807572/mirkovic-sloboda-medija-ne-sme-biti-privilegija-istomisljenika> tags=[]
-- Salvador poslao u borbu protiv bandi robotske pse naoružane puškama <https://www.politika.rs/scc/clanak/807568/salvador-poslao-u-borbu-protiv-bandi-robotske-pse-naoruzane-puskama> tags=[]
-- Na Krit za četiri dana stiglo više od 3.200 migranata <https://www.politika.rs/scc/clanak/807563/na-krit-za-cetiri-dana-stiglo-vise-od-3-200-migranata> tags=[]
+- Danas se obeležava Svetski dan borbe protiv HIV-a, kasno otkrivanje i dalje veliki problem <https://www.politika.rs/scc/clanak/807762/danas-se-obelezava-svetski-dan-borbe-protiv-hiv-a-kasno-otkrivanje-i-dalje-veliki-problem> tags=[]
+- Robotizovani psi u borbi protiv bandi na Haitiju <https://www.politika.rs/scc/clanak/807728/robotizovani-psi-u-borbi-protiv-bandi-na-haitiju> tags=[]
+- Otežan saobraćaj u Srbiji zbog snega, na snazi zabrane za teretna vozila <https://www.politika.rs/scc/clanak/807759/otezan-saobracaj-u-srbiji-zbog-snega-na-snazi-zabrane-za-teretna-vozila> tags=[]
+- Veoma hladno, temperature od minus 13 do nula stepeni <https://www.politika.rs/scc/clanak/807757/veoma-hladno-temperature-od-minus-13-do-nula-stepeni> tags=[]
+- Hitnoj pomoći nedostaju lekovi i oprema <https://www.politika.rs/scc/clanak/807748/hitnoj-pomoci-nedostaju-lekovi-i-oprema> tags=[]
+- Poslanici u Kvebeku bez zakletve kralju <https://www.politika.rs/scc/clanak/807743/poslanici-u-kvebeku-bez-zakletve-kralju> tags=[]
 
 ### RTS
-Categories: {"politika":5,"drustvo":6,"hronika":6,"svet":2,"ostalo":1}
-Uncategorized sample:
-- "Improvizacija stare dragačevske svadbe" - očuvanje tradicije i narodnih običaja <https://www.rts.rs/vesti/srbija-danas/6092162/improvizacija-stare-dragacevske-svadbe---ocuvanje-tradicije-i-narodnih-obicaja.html> tags=["Srbija danas"]
+Categories: {"svet":2,"hronika":3,"zivot":2,"drustvo":5,"ekonomija":1,"politika":5,"region":2}
