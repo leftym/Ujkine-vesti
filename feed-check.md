@@ -1,90 +1,91 @@
 # Feed check
 
-Run: 2026-11-30T14:04:02.873Z
+Run: 2026-12-01T06:34:21.814Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 44 | https://n1info.rs/feed/ | 44 | 0 |
+| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 1 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +74) | 77 | 2 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +81) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"svet":4,"kultura":3,"politika":9,"zivot":6,"ekonomija":6,"hronika":6,"drustvo":5,"region":1,"ostalo":4}
-- [svet] Devet regiona ostalo bez struje nakon ruskih napada na ukrajinsku energetsku infrastrukturu
-- [kultura] Film „Oče naš” od 3. decembra u više od 30 bioskopa širom Srbije
-- [politika] Poslanici oko SNS podneli Skupštini Srbije predlog zaključka o zaštiti slobode medija
-- [zivot] Laboratorijski nalazi kao osnova kliničkih odluka: SERBIS obeležava deset godina
-- [ekonomija] Zaposleni u Zavodu za biocide tri meseca bez plate i pet meseci bez naknade za prevoz
-- [ekonomija] Rast spoljnotrgovinske razmene u prvih 10 meseci: Izvoz veći za 9,1 odsto, a uvoz za 5,5 odsto u odnosu na isti period 2025.
+Categories: {"ekonomija":5,"hronika":1,"region":3,"zivot":6,"svet":14,"kultura":5,"drustvo":2,"ostalo":5,"politika":6}
+- [ekonomija] Penzije u Srbiji od danas veće za 7,5 odsto
+- [hronika] Hitna pomoć: U dve saobraćajne nezgode u Beogradu dvoje povređeno
+- [region] Druga aukcija akcija Alta banke Bitolj danas na Makedonskoj berzi
+- [zivot] U Srbiji danas veoma hladno, jutarnja temperatura do -13 stepeni
+- [ekonomija] Bura u Smederevskoj Palanci zbog rekonstrukcije parka: Građani protiv radova, predsednik opštine odustao od izjave za N1
+- [svet] "Više glasanje protiv vlade, nego za desnicu": Kako je stambena kriza dovela do poraza Sančeza na izborima u Španiji
+  - flagged (self): Global fokus: Španija ide udesno https://n1info.rs/najave-emisija/global-fokus-spanija-ide-udesno/
 
 Uncategorized sample (for tuning):
-- Do 11. januara konkurs za regionalnu novinarsku nagradu Gordana Suša | https://n1info.rs/vesti/do-11-januara-konkurs-za-regionalnu-novinarsku-nagradu-gordana-susa/ | tags: ["Vesti","nuns","gordana suša","novinarstvo","nagrada","novinari"]
-- UNS: Večernje novosti raskidaju ugovore sa honorarcima, od sutra jedno izdanje | https://n1info.rs/vesti/uns-vecernje-novosti-raskidaju-ugovore-sa-honorarcima-od-sutra-jedno-izdanje/ | tags: ["Vesti","honorarci","otpuštanja","dopisnici","novosti"]
-- Zimska idila na Povlenu | https://n1info.rs/foto/zimska-idila-na-povlenu/ | tags: ["Foto","sneg","povlen","planina"]
-- Nestorović: Počelo prikupljanje potpisa za predsedničku trku, pokušaću da uđem u drugi krug | https://n1info.rs/vesti/nestorovic-pocelo-prikupljanje-potpisa-za-predsednicku-trku-pokusacu-da-udjem-u-drugi-krug/ | tags: ["Vesti","predsednički izbori 2026","branimir nestorović","kandidatura","izbori 2026","potpisi"]
+- Utisak nedelje: Gosti Jovo Bakić, Miodrag Surla i Milan Zvezdanović (29.11.2026) | https://n1info.rs/video/utisak-nedelje-gosti-jovo-bakic-miodrag-surla-i-milan-zvezdanovic-29112026/ | tags: ["Video","miodrag surla","video","utisak nedelje","utisak video","emisija"]
+- Može li postojeći elektroenergetski sistem da izdrži predstojeću zimu: "Neophodne sistemske promene" | https://n1info.rs/vesti/moze-li-postojeci-elektroenergetski-sistem-da-izdrzi-predstojecu-zimu-neophodne-sistemske-promene/ | tags: ["Vesti","tent","rudarski basen kolubara","elektroenergetska mreža","bez struje","sneg"]
+- Idemo dalje: Srđan Popović, Miloš Vlalukin i International Belgrade Singers | https://n1info.rs/video/idemo-dalje/idemo-dalje-srdjan-popovic-milos-vlalukin-i-international-belgrade-singers/ | tags: ["Idemo dalje","video","international belgrade singers","miloš vlalukin","emisija","srđan popović"]
+- Novi optimizam obeležava 22 godine postojanja: Irena Joveva dobitnica nagrade "Veliko hvala" | https://n1info.rs/vesti/novi-optimizam-obelezava-22-godine-postojanja-irena-joveva-dobitnica-nagrade-veliko-hvala/ | tags: ["Vesti","irena joveva","novi optimizam","željko bodrožić","nagrade","godišnjica"]
+- Fabrici dečije obuće u Beloj Palanci sutra zaplenjuju vozila, vlasnik tvrdi da je žrtva odlazeće vlasti | https://n1info.rs/vesti/fabrici-decije-obuce-u-beloj-palanci-sutra-zaplenjuju-vozila-vlasnik-tvrdi-da-je-zrtva-odlazece-vlasti/ | tags: ["Vesti","obuća","zaplena imovine","bela palanka","pavle","fabrika obuće"]
 
 ## Nova.rs
-Categories: {"svet":6,"sport":6,"politika":10,"zivot":5,"zabava":8,"hronika":7,"drustvo":4,"kultura":3,"ekonomija":1}
-- [svet] Sarkozi izgubio na sudu: Preti mu povratak u zatvor zbog afere sa Gadafijem, a njega i Karlu Bruni čeka novo suđenje
-- [sport] "Ovo boli, neću da lažem": Alkaraz utučen posle poraza u finalu Dejvis kupa, poraz mu je baš teško pao
-- [politika] Poslanici oko SNS podneli Skupštini Srbije predlog zaključka o zaštiti slobode medija
-- [zivot] Mađarski odgovor na sarmu: Pravi se od gotovo istih sastojaka, ali brže
-- [zabava] Vojaž prvi put pokazao devojku sa kojom je dobio dete FOTO
-- [sport] "Zgaze te pred tvojim navijačima, nije mi jasno šta se događa u Zvezdi": Miličić bez zadrške o crveno-belima, objasnio zašto ne gleda NBA
+Categories: {"sport":14,"ekonomija":5,"zabava":11,"zivot":2,"svet":5,"politika":5,"drustvo":5,"ostalo":1,"hronika":2}
+- [sport] "Orlići" srušili šampione Azije i Južne Amerike, sad kreće novo poglavlje sna o svetskoj tituli
+- [ekonomija] Izračunali smo kolika će vam biti penzija u januaru 2027. nakon povećanja
+- [zabava] "Dvadeset godina vi mene gađate, sad ćete mi platiti za sve": Kako je Đorđe Balašević "uzvratio" publici zbog belih zečeva VIDEO
+- [sport] "Stotka" Hrvatske kao proslava prolaska na Svetsko prvenstvo
+- [zivot] U Srbiji danas sunčano i veoma hladno
+- [sport] Tri produžetka i rezultat kakav se retko viđa u Evropi: Nestvaran meč u kvalifikacijama za Mundobasket
+
+Uncategorized sample (for tuning):
+- Dnevnik - Cela emisija - 29.11.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-29112026/ | tags: ["Emisije","dnevnik cela emisija"]
 
 ## B92
-Categories: {"sport":11,"drustvo":3,"svet":10,"zivot":17,"hronika":3,"ekonomija":11,"zabava":6,"politika":8,"ostalo":3,"kultura":3,"zdravlje":3,"tehnologija":2}
-- [sport] Matić: "Drago mi je da smo vratili veru u srpski fudbal"
-- [drustvo] Hladni radijatori širom Beograda: Zbog kvarova bez grejanja i čitavi blokovi zgrada
-- [svet] Zelenski otkrio gde je najkritičnije; Ruse potiskuju; Javio se "Azov" FOTO/VIDEO
-- [zivot] Drama na poznatom evropskom aerodromu: Hitno obustavljeni svi letovi
-- [hronika] Incident na Novom Beogradu: Vozač autobusa povređen u sukobu sa putnikom
-- [ekonomija] Koliko sati dnevno rade direktori najvećih američkih kompanija? Odgovori će vas iznenaditi
-  - flagged (promo): Black Friday je prošao, ali digitalna groznica ne prestaje: Šta nam donosi Cyber Monday? https://www.b92.net/zivot/aktuelno/289323/black-friday-je-prosao-u-mocartbet-donosi-cyber-monday/vest
-  - flagged (sponsored): Međunarodna naučna konferencija u Pirotu: Saradnja institucija i privrede ključna protiv nelegalne trgovine https://www.b92.net/biz/promo/promo/289284/medjunarodna-naucna-konferencija-u-pirotu-saradnja-institucija-i-privrede-kljucna-protiv-nelegalne-trgovine/vest
+Categories: {"drustvo":6,"zdravlje":3,"hronika":2,"zivot":17,"ostalo":1,"sport":14,"svet":12,"ekonomija":12,"politika":5,"tehnologija":2,"zabava":4,"kultura":2}
+- [drustvo] Ledeni talas iz Rusije okovao Srbiju – zemlja je u debelom minusu; Evo kakvo će vreme biti do Nove godine
+- [zdravlje] Svetski dan borbe protiv AIDS-a: Kasno otkrivanje HIV infekcije i dalje veliki izazov
+- [hronika] Hitna pomoć: Dve osobe povređene u dva udesa u Beogradu
+- [zivot] Jedna zemlja reklamira javne toalete i pokazuje da čak i običan WC može biti turistička atrakcija FOTO/VIDEO
+- [ostalo] Na današnji dan, 1. decembar
+- [sport] Srpska zastava prvi put na NFL terenu – nije zaboravio svoje korene
 
 Uncategorized sample (for tuning):
-- Sneg oborio 75 trafostanica kod Gornjeg Milanovca: Oko 100 potrošača i dalje bez struje | https://www.b92.net/lokal/cacak/servisne-informacije/289358/sneg-oborio-75-trafostanica-kod-gornjeg-milanovca-oko-100-potrosaca-i-dalje-bez-struje/vest | tags: []
-- Operateri menjaju raspored kanala – TV Prva i B92 od 1. decembra na novim pozicijama | https://www.b92.net/info/razno/289347/operateri-menjaju-raspored-kanala-tv-prva-i-b92-od-1-decembra-na-novim-pozicijama/vest | tags: ["Info"]
-- Ovako Skandinavke osvežavaju jorgane bez pranja: Dovoljno je samo jednu stvar da uradite | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/289330/kako-da-osvezite-jorgane-bez-pranja-probajte-nordijski-trik/vest | tags: []
+- Na današnji dan, 1. decembar | https://www.b92.net/info/razno/289527/na-danasnji-dan-1-decembar/vest | tags: ["Najnovije"]
 
 ## Blic
-Categories: {"politika":9,"kultura":5,"drustvo":5,"svet":8,"zabava":12,"zivot":6,"ekonomija":17,"hronika":6,"zdravlje":1,"ostalo":1}
-- [politika] Vučić se sastao sa predstavnicima delegacije EU u Srbiji
-- [kultura] Mjuzikl "Evita" prvi put izveden u Srbiji: Irina i Marko oduševili maestralnim izvedbama (Foto)
-- [drustvo] "Beogradske pijace" objavile oglas za zakup tezgi: Evo ko i do kada može da se prijavi
-- [politika] Evo ko je Dejan Pavlović, šef kabineta Aleksandra Čupića
-- [svet] Smrt Kristijana Periša: Evo koliko bi uhapšeni za teško ubistvo hrvatskog sportiste mogli da ostanu u istražnom pritvoru
-- [zabava] "Kome da se pravdam?" Dečko Dare Bubamare uživao na Jahorini bez nje, ona poručila: Evo šta ga čeka kad se vrati (Video)
+Categories: {"tehnologija":6,"zabava":18,"svet":10,"ekonomija":8,"hronika":5,"drustvo":5,"zivot":9,"politika":6,"ostalo":1,"zdravlje":2}
+- [tehnologija] WhatsApp vam puni memoriju telefona? Promenite ova podešavanja i rešite se nepotrebnih fajlova
+- [zabava] "UDARILI SU ME POSRED GLAVE" Emina Jahović otkrila zastrašujuće detalje: "Meni su PREPREČILI PUT", o traumatičnom iskustvu je samo jednom pričala
+- [svet] Opsadno stanje u Pekingu, mere bezbednosti na najvišem nivou! Kim Džong Un stigao u Kinu: Ovo je njegova prva državna poseta moćnom susedu
+- [ekonomija] Srbija krije blago vredno hiljade evra! Ksenija krenula u potragu za "crnim dijamantima", pa otkrila šta se krije pod zemljom: "Sramota me je što nisam znala" (VIDEO)
+- [zabava] VODITELJKA SE NAKON RASKIDA NIJE UDALA, A ON JE OŽENIO OVU LEPOTICU Žika Todorović godinama voleo TV lice, a onda je upoznao fatalnu studentkinju Anu (Foto)
+- [svet] Razoran zemljotres pogodio američku državu, usledio još jedan žestok udar! Tlo se ne smiruje, izdato upozorenje na cunami
 
 Uncategorized sample (for tuning):
-- Pagani Huayra 70 Anima u Las Vegasu: Dijamanti, platina i lična priča | https://www.blic.rs/good-life/automobili-i-jahte/pagani-redefinise-luksuz-premijera-modela-anima-sa-unikatnim-dizajnom/jygldxn | tags: []
+- Naslovna strana za 1.12. | https://www.blic.rs/print/naslovna-strana-za-112/ynbk8hg | tags: []
 
 ## Politika
-Categories: {"svet":7,"politika":2,"hronika":2,"ekonomija":2,"zdravlje":1,"sport":1,"ostalo":3,"kultura":1,"drustvo":1}
-- [svet] Zelenski: Energetska situacija je najteža u Dnjepropetrovskoj oblasti
-- [politika] Kristerson ponovo premijer Švedske, posle 77 dana pregovora formirana manjinska vlada
-- [hronika] Tužilaštvo u Bijeljini: nije pronađeno oružje u slučaju pretnji učenika
-- [svet] Rubio u Briselu na sastanku šefova diplomatija NATO-a
-- [svet] Sarkozi oslobođen optužbi za korupciju, ali proglašen krivim za kriminalno udruživanje
-- [ekonomija] Košarac glasao protiv zabrane uvoza ruskog gasa u BiH
+Categories: {"svet":5,"ostalo":6,"politika":3,"hronika":3,"sport":3}
+- [svet] Sarkoziju pet godina zatvora, ali ima pravo žalbe
+- [ostalo] Danas se obeležava Svetski dan borbe protiv HIV-a, kasno otkrivanje i dalje veliki problem
+- [ostalo] Robotizovani psi u borbi protiv bandi na Haitiju
+- [politika] Krajnja desnica opet u španskoj vladi
+- [politika] Kim Džong Un specijalnim vozom krenuo u prvu državnu posetu Kini
+- [svet] Iranci proterani iz BiH zbog navodne špijunaže
 
 Uncategorized sample (for tuning):
-- Mirković: Sloboda medija ne sme biti privilegija istomišljenika | https://www.politika.rs/scc/clanak/807572/mirkovic-sloboda-medija-ne-sme-biti-privilegija-istomisljenika | tags: []
-- Salvador poslao u borbu protiv bandi robotske pse naoružane puškama | https://www.politika.rs/scc/clanak/807568/salvador-poslao-u-borbu-protiv-bandi-robotske-pse-naoruzane-puskama | tags: []
-- Na Krit za četiri dana stiglo više od 3.200 migranata | https://www.politika.rs/scc/clanak/807563/na-krit-za-cetiri-dana-stiglo-vise-od-3-200-migranata | tags: []
+- Danas se obeležava Svetski dan borbe protiv HIV-a, kasno otkrivanje i dalje veliki problem | https://www.politika.rs/scc/clanak/807762/danas-se-obelezava-svetski-dan-borbe-protiv-hiv-a-kasno-otkrivanje-i-dalje-veliki-problem | tags: []
+- Robotizovani psi u borbi protiv bandi na Haitiju | https://www.politika.rs/scc/clanak/807728/robotizovani-psi-u-borbi-protiv-bandi-na-haitiju | tags: []
+- Otežan saobraćaj u Srbiji zbog snega, na snazi zabrane za teretna vozila | https://www.politika.rs/scc/clanak/807759/otezan-saobracaj-u-srbiji-zbog-snega-na-snazi-zabrane-za-teretna-vozila | tags: []
+- Veoma hladno, temperature od minus 13 do nula stepeni | https://www.politika.rs/scc/clanak/807757/veoma-hladno-temperature-od-minus-13-do-nula-stepeni | tags: []
+- Hitnoj pomoći nedostaju lekovi i oprema | https://www.politika.rs/scc/clanak/807748/hitnoj-pomoci-nedostaju-lekovi-i-oprema | tags: []
+- Poslanici u Kvebeku bez zakletve kralju | https://www.politika.rs/scc/clanak/807743/poslanici-u-kvebeku-bez-zakletve-kralju | tags: []
 
 ## RTS
-Categories: {"politika":5,"drustvo":6,"hronika":6,"svet":2,"ostalo":1}
-- [politika] Aleksić: Ispitati transfere miliona evra porodica Veselinovića i Radoičića iz Poštanske štedionice u Alta banku
-- [politika] Poslanička grupa "Srbija pobeđuje" podnela Predlog zaključka o zaštiti slobode medija
-- [politika] Studentski pokret: Vlada u tehničkom mandatu da izmiri obaveze za 2026. i ne opterećuje budžet za 2027. godinu
-- [politika] Hrvatski istoričar za RTS: Nove generacije prilika za iskorak u odnosima Beograda i Zagreba
-- [drustvo] Direktor škole u Čačku: Preduzete mere zbog slučaja zastrašivanja učenika
-- [drustvo] "Krov nad glavom": Odloženo iseljenje porodice Peruničić
-
-Uncategorized sample (for tuning):
-- "Improvizacija stare dragačevske svadbe" - očuvanje tradicije i narodnih običaja | https://www.rts.rs/vesti/srbija-danas/6092162/improvizacija-stare-dragacevske-svadbe---ocuvanje-tradicije-i-narodnih-obicaja.html | tags: ["Srbija danas"]
+Categories: {"svet":2,"hronika":3,"zivot":2,"drustvo":5,"ekonomija":1,"politika":5,"region":2}
+- [svet] Mediji: Kim Džong Un prešao granicu sa Kinom, očekuje se sastanak sa Sijem
+- [hronika] Automobil udario u tramvajsko stalalište - povređena žena, intervenisali i vatrogasci
+- [zivot] Ledeni dan u Srbiji, temperatura do minus 13 stepeni – upozorenje na mraz i poledicu
+- [svet] Meloni: Rat u Ukrajini mogao bi da se proširi na Mediteran; Kremlj: Diplomatski kontakti sa Estonijom svedeni na nulu
+- [drustvo] Dvoje dece sa invaliditetom, naknada samo za jedno - nedostaci Zakona o roditeljima negovateljima
+- [drustvo] Zapaljeni lokali i automobili, pretnje vlasnicima – tužilaštvo upozorava na porast broja iznuda
