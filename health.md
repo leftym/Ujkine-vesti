@@ -1,104 +1,104 @@
 # Vesti health report
 
-Run: 2026-12-01T21:40:11.001Z  |  items: 282  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-02T13:41:10.041Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: vukovara(1), albanske(1), zastave(1), poletarcu(1), troje(1), luganske(1), narodne(1), republike(1). Add section names / keyword stems in lib/classify.js.
-2. **LOW** [B92] Possible ads NOT flagged: "EDS: Evo kako do popusta na račune za struju"
-3. **LOW** [Blic] Possible ads NOT flagged: "Rasprodaja novogodišnjih putovanja do 8.12. - omiljene destinacije već od 199€! Pariz, Rim, Madrid, Valensija, Benidorm, Bari-Pulja i Kipar"
+1. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: trazi(2), bajatovic(1), srbijagas(1), finansijske(1), mehanizme(1), dodje(1), poskupljenja(1), politika(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [Nova.rs] Possible ads NOT flagged: ""Dobila 700.000 dinara od Ministarstva kulture da u Kini promoviše gastronomske knjige": Sindikat BGB "Nezavisnost" izneo niz tvrdnji o nesavesnom postupanju Ninkov"
+3. **LOW** [B92] Possible ads NOT flagged: "Crna Gora popustila? Hrvatskoj je poslata poruka"
+4. **LOW** [Blic] Possible ads NOT flagged: "Gde se najviše isplati da kupite šarana? Razlike u ceni idu i do nekoliko stotina dinara po kilogramu"
+5. **LOW** [RTS] Possible ads NOT flagged: "Decembar u debelom minusu – Nedeljko Todorović otkriva kada će popustiti jutarnji mrazevi"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 42 | 0.0h | 100% | 17% | 2 |
-| Nova.rs | yes | 50 | 0.1h | 100% | 4% | 0 |
-| B92 | yes | 80 | 0.0h | 95% | 4% | 1 |
-| Blic | yes | 70 | 0.0h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 35% | 0 |
-| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
+| N1 | yes | 47 | 0.0h | 100% | 13% | 2 |
+| Nova.rs | yes | 50 | 0.0h | 100% | 0% | 0 |
+| B92 | yes | 80 | 0.1h | 95% | 3% | 0 |
+| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.1h | 100% | 30% | 0 |
+| RTS | yes | 20 | 0.1h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 58] "Neka igre počnu!" Saičić posle predaje potpisa za predsedničku kandidaturu viđen na neočekivanom mestu: "Sada možemo da se igramo" (VIDEO)
-   - also (b92): Novine: "Radomir Saičić predao predsedničku kandidaturu"; "Macutova vlada nije dužna da kroji budžet"
-   - also (rts): "Studenti ponovo pobeđuju" predali RIK-u kandidaturu Radomira Saičića za predsednika Srbije
-   - also (b92): Studentska lista predala RIK-u kandidaturu Saičića za predsednika; Prikupljeno više od 62.000 potpisa FOTO
-   - also (nova): FOTO Saičić nakon predaje potpisa za predsedničku kandidaturu: „Nadam se da za nekoliko godina niko neće znati moje ime“
-   - also (nova): FOTO Poslanici Studentske liste nose potpise za kandidaturu Saičića
-   - also (n1): Predsednički kandidat Saičić: Nadam se da za par godina niko neće znati moje ime
-   - also (blic): "Nadam se da za nekoliko godina niko neće znati moje ime!" Predati potpisi za kandidaturu Radomira Saičića za predsednika, evo šta je poručio okupljenima ispred RIK-a (Foto, Video)
-2. [multi, 5 outlets, score 57.9] GAK Višegradska između rekonstrukcije i iseljenja - šta je uzrok pukotina na zgradi
-   - also (rts): Direktor GAK-a Stefanović: Sve bebe su na sigurnom, većina GAK-a u Višegradskoj biće preseljena u novu zgradu UKCS-a
-   - also (b92): Građevinska inspekcija naložila obustavu radova na klinici u Višegradskoj
-   - also (b92): Stefanović: "Sve bebe su na sigurnom, veći deo klinike biće preseljen u novu zgradu UKCS"
-   - also (nova): Trudnice, porodilje i bebe iseljeni iz GAK-a u Višegradskoj zbog pukotina na zidovima: Oglasio se direktor
-   - also (blic): Od dozvola za radove do uzroka pukotina u GAK Višegradska: Koje odgovore traži tužilaštvo - pacijentkinje i bebe hitno izmeštene, evo šta je do sada poznato
-   - also (n1): Direktor GAK u Višegradskoj: Zaposleni me obavestili da su primetili pukotine, bez rizika po bezbednost
-   - also (blic): "Uočena pukotina na zgradi GAK u Višegradskoj koja se širi od prizemlja ka vrhu!" Inspekcija naložila hitnu obustavu radova i preduzimanje mera (VIDEO)
-   - also (blic): (Foto, Video) "Bebe na sigurnom, preostali pacijenti i zaposleni biće sutra izmešteni iz zgrade" Oglasio se direktor GAK u Višegradskoj: "Odmah izvršen pregled pukotina"
-3. [multi, 4 outlets, score 49] Ivica Dačić kandidat SPS-a za predsedničke izbore
-   - also (n1): Ivica Dačić kandidat SPS-a na predsedničkim izborima
-   - also (nova): Ivica Dačić kandidat SPS-a na izborima za predsednika Srbije
-   - also (blic): Blic saznaje: SPS izlazi na predsedničke izbore, kandidat Ivica Dačić
-4. [multi, 4 outlets, score 49] Poljska: "Ako Rusija napadne..."
-   - also (politika): Kina testirala svemirsko oružje, SAD zabrinute
-   - also (b92): Testirali su tajno oružje u svemiru; Pentagon u panici
-   - also (n1): Američki izvori: Kina testirala novo svemirsko oružje u orbiti u oktobru
-   - also (blic): "Mogu da napadnu zemlju bez upozorenja!" Kina testirala novo svemirsko oružje: Amerika i Rusija u strahu
-5. [multi, 3 outlets, score 36.9] Tužilac za RTS o dva slučaja – kada je Vladimir Mandić napustio Srbiju i ko će svedočiti na suđenju Dragani Sotirovski
-   - also (nova): "Nije se vratio": Tužilac Radosavljević otkrio kada je Mandić napustio Srbiju i otišao u Bosnu i Hercegovinu
-   - also (blic): "Prešao je granicu Srbije u 17.24" Tužilac otkrio kada je Vladimir Mandić napustio Srbiju: "Automobilom ušao u ovu državu"
-6. [multi, 2 outlets, score 29] Jelica Minić: EU jedini spoljni saveznik Srbije za vladavinu prava, htela to nova vlast ili ne
-   - also (n1): Jelica Minić: EU jedini spoljni saveznik Srbije za unapređenje vladavine prava, htela to nova vlast ili ne
-7. [multi, 2 outlets, score 27] Srbija ulazi u ledeni talas – temperature idu u debeli minus
-   - also (blic): (Mape) Stiže ledeni talas, temperatura pada do -20 stepeni, sneg i u Beogradu: Oglasio se i "Batut", izdao smernice: "Obezbedite zalihe hrane i lekova"
-8. [multi, 2 outlets, score 25.8] SNS traži razrešenje Sare Valentik sa mesta potpredsednice Skupštine
-   - also (n1): SNS traži da se razreši potpredsednica Skupštine Sara Valentik
-9. [multi, 2 outlets, score 25.4] Policija u Pančevu pronašla preko 1.200 litara nafte bez markera u pretresu stanova dve osobe
-   - also (politika): Policija u Pančevu pronašla 1.230 litara nafte bez markera
-10. [multi, 2 outlets, score 23.7] Šoškić: Domaće investicije pokretač razvoja, rast produktivnosti, a ne slabljenje dinara
-   - also (n1): Šoškić: Domaće privatne investicije su pokretač razvoja, rast konkurentnosti preko produktivnosti, a ne slabljenja dinara
+1. [multi, 6 outlets, score 69] "TRAŽILI SMO OBRAZLOŽENJE ZA SMENU USKOKOVIĆA" Saopštenje kolegijuma Informativnog programa RTS-a o smeni urednika
+   - also (rts): Saopštenje Kolegijuma Informativnog programa RTS-a
+   - also (b92): Smenjen v.d. glavnog i odgovornog urednika RTS Borivoje Uskoković
+   - also (politika): „Politika” saznaje: Uskoković sam napisao saopštenje o podršci kolegijuma RTS-a
+   - also (blic): SMENJEN BORIVOJE USKOKOVIĆ Nova urednica Informativnog programa RTS-a je Slavica Kovačević
+   - also (nova): Smenjen v.d. glavnog urednika Informativnog programa RTS-a posle mesec dana: Poznato ko dolazi na njegovo mesto
+   - also (n1): UNS: Smenjen v.d. glavnog urednika Informativnog programa RTS-a Borivoje Uskoković
+2. [multi, 6 outlets, score 67.8] Nemanja Šarović se povlači iz trke za predsednika Srbije
+   - also (b92): Nemanja Šarović odustao od kandidature za predsednika Srbije
+   - also (politika): Nemanja Šarović odustaje od predsedničke kandidature
+   - also (n1): Šarović se povlači iz trke za predsednika: Očigledno je da i bivša i buduća vlast ne žele da ja budem kandidat
+   - also (nova): Nemanja Šarović se povlači iz trke za predsednika Srbije
+   - also (blic): Šarović odustao od kandidature za predsednika: "Koliko je među nama ljudi koji se ne razlikuju od onih protiv kojih smo se do juče zajednički borili" (video)
+3. [multi, 4 outlets, score 49] Dejan Šoškić izabran za predsednika skupštinskog Odbora za finansije
+   - also (n1): Zlatko Kokanović izabran za predsednika Odbora za poljoprivredu, šumarstvo i vodoprivredu
+   - also (nova): Dejan Šoškić izabran za predsednika Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava
+   - also (b92): Prve sednice skupštinskih odbora; Izabrani predsednici i potpredsednici: Šoškić, Kokanović, Kamberi...
+   - also (blic): Izabrano više predsednika skupštinskih odbora: Kokanović na čelu Odbora za poljoprivredu, Fric u Odboru za prostorno planiranje (Foto)
+   - also (nova): Odbor Skupštine Srbije za poljoprivredu za predsednika izabrao Zlatka Kokanovića
+   - also (n1): Odbor Skupštine Srbije za prostorno planiranje za predsednika izabrao Aleksandra Milojkovića
+4. [multi, 4 outlets, score 46.4] Počelo suđenje Dragani Sotirovski, negirala krivicu i odlučila da se brani ćutanjem
+   - also (b92): Počelo suđenje Dragani Sotirovski; Negirala krivicu i odlučila da se brani ćutanjem
+   - also (n1): Bivša gradonačelnica Niša negira krivicu, na suđenju će se braniti ćutanjem
+   - also (blic): Bivša gradonačelnica Niša progovorila pred sudom! Ovako se branila Dragana Sotirovski: Optužena za zloupotrebu položaja tešku 197,4 miliona
+5. [multi, 4 outlets, score 44.4] EPS će "biti u mogućnosti" da odloži predlog o poskupljenju struje ako Vlada obezbedi 15 milijardi dinara iz tekuće budžetske rezerve
+   - also (rts): EPS podneo zahtev za poskupljenje struje, povećanje cena traže i snabdevači gasom
+   - also (b92): EPS o poskupljenju struje: Evo pod kojim uslovima će povući zahtev za povećanje cena
+   - also (blic): Koliko će biti veći računi za struju u Srbiji ako poskupi za 22 odsto? Detaljna računica po zonama potrošnje (tabela)
+   - also (n1): Devet snabdevača podnelo zahtev za poskupljenje gasa, među njima nije Srbijagas
+   - also (b92): EPS traži poskupljenje struje od 21,8 odsto
+6. [multi, 3 outlets, score 36.4] Bajatović: „Srbijagas” traži finansijske mehanizme da ne dođe do poskupljenja gasa
+   - also (b92): Srbijagas nije tražio poskupljenje gasa: Oglasio se Bajatović
+   - also (blic): Srbijagas nije tražio poskupljenje gasa! Bajatović za "Blic Biznis": Tražimo mehanizme da toga ne dođe
+7. [multi, 3 outlets, score 34.4] DS: Vlada da zaustavi prevremenu otplatu milijardu dolara duga; Ministarstvo: Sredstva raspoloživa u okviru budžetskog i finansijskog okvira za ovu godinu
+   - also (nova): DS traži da Vlada Srbije zaustavi prevremenu otplatu 1,02 milijarde dolara Fondu iz Abu Dabija: Pre nekoliko meseci tražili produženje roka, a sad bi da plate godinu dana ranije
+   - also (n1): DS: Vlada Srbije da zaustavi prevremenu otplatu 1,02 milijarde dolara Fondu iz Abu Dabija
+8. [multi, 3 outlets, score 33.7] Preminuo američki investitor Voren Bafet
+   - also (blic): Jedan od najboljih poteza Vorena Bafeta u karijeri: Uložio više od 15 milijardi dolara kada niko nije hteo i zaradio skoro 20 milijardi, evo u šta je investirao
+   - also (b92): Ko je bio Voren Bafet: Od dečaka koji je prodavao novine do milijardera i legende
+9. [multi, 2 outlets, score 29] Dva vozila potpuno slupana, teška nesreća na auto-putu Ruma - Šabac: Ekipe Hitne i policije na terenu VIDEO
+   - also (blic): Teška nesreća na putu Loznica-Šabac: Ima povređenih, ekipe Hitne pomoći i policije na terenu (Video)
+10. [multi, 2 outlets, score 28.5] Obeležena dvogodišnjica blokade na Filozofskom fakultetu u Novom Sadu
+   - also (n1): Obeležena dvogodišnjica blokade na Filozofskom fakultetu u Novom Sadu
 
 ## Details
 ### N1
-Categories: {"ostalo":7,"drustvo":3,"region":7,"svet":6,"kultura":1,"hronika":3,"zdravlje":3,"politika":3,"sport":1,"zivot":5,"ekonomija":3}
+Categories: {"politika":14,"ostalo":6,"sport":1,"region":3,"drustvo":1,"ekonomija":8,"zdravlje":3,"hronika":3,"zivot":5,"svet":2,"kultura":1}
 Flagged:
-- (self) Bez granica sa Andrejem, utorak od 23.30h: U ekspediciji kroz najekstremniji predeo na zemlji <https://n1info.rs/najave-emisija/bez-granica-sa-andrejem-utorak-od-2330h-u-ekspediciji-kroz-najekstremniji-predeo-na-zemlji/>
-- (self) Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
+- (self) Novi dan: (Ne)opravdan zahtev za poskupljenje struje? <https://n1info.rs/najave-emisija/novi-dan-neopravdan-zahtev-za-poskupljenje-struje/>
+- (self) N1 Studio Live: Evakuacija iz Višegradske <https://n1info.rs/najave-emisija/studio-live-evakuacija-iz-visegradske/>
 Uncategorized sample:
-- Manifestacija "Zemunska bajka" do 3. januara 2027. <https://n1info.rs/vesti/manifestacija-zemunska-bajka-do-3-januara-2027/> tags=["Vesti","nova 2027.","nova godina","zemun","zemunska bajka"]
-- Bez granica sa Andrejem, utorak od 23.30h: U ekspediciji kroz najekstremniji predeo na zemlji <https://n1info.rs/najave-emisija/bez-granica-sa-andrejem-utorak-od-2330h-u-ekspediciji-kroz-najekstremniji-predeo-na-zemlji/> tags=["Najave emisija","bez granica sa andrejem"]
-- Putevi Srbije savetovali vozače da budu oprezni i da bez zimske opreme na polaze na put <https://n1info.rs/vesti/putevi-srbije-savetovali-vozace-da-budu-oprezni-i-da-bez-zimske-opreme-na-polaze-na-put/> tags=["Vesti","sneg","oprema","stanje na putevima","auto oprema","putevi srbije"]
-- Dnevnik u 19 (30.11.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-30112026/> tags=["Dnevnik","video","dnevnik u 19","vesti","dnevnik"]
-- Zbog kvara bunarske pumpe, Čenta do srede bez vode <https://n1info.rs/vesti/zbog-kvara-bunarske-pumpe-centa-do-srede-bez-vode/> tags=["Vesti","voda","zrenjanin","nema vode","bez vode","pumpa"]
-- Press: Branko Čečen (01.12.2026) <https://n1info.rs/video/novi-dan/press-branko-cecen-01122026/> tags=["Novi dan","video","branko čečen","novi dan","press"]
+- EU zabranjuje olovnu sačmu, zaštitnici ptica pozivaju Srbiju da sledi taj primer <https://n1info.rs/zeleni-kutak/eu-zabranjuje-olovnu-sacmu-zastitnici-ptica-pozivaju-srbiju-da-sledi-taj-primer/> tags=["Zeleni kutak","olovo","društvo za zaštitu i proučavanje ptica","olovna sačma","sačmarica"]
+- UNS: Smenjen v.d. glavnog urednika Informativnog programa RTS-a Borivoje Uskoković <https://n1info.rs/vesti/uns-smenjen-vd-glavnog-urednika-informativnog-programa-rts-a-borivoje-uskokovic/> tags=["Vesti","borivoje uskoković","slađana zarić","slavica kovačević","rts"]
+- N1 Studio live (1.12.2026) <https://n1info.rs/video/n1-studio-live/n1-studio-live-1122026-1/> tags=["N1 Studio Live","n1 studio live","emisija","video"]
+- Novi dan: (Ne)opravdan zahtev za poskupljenje struje? <https://n1info.rs/najave-emisija/novi-dan-neopravdan-zahtev-za-poskupljenje-struje/> tags=["Najave emisija","novi dan"]
+- Transparentnost Srbija: Ukinuti odluku o osnivanju državnog preduzeća "Sava properties" <https://n1info.rs/vesti/ukinuti-odluku-o-osnivanju-drzavnog-preduzeca-sava-properties/> tags=["Vesti","beogradski sajam","transparentnost srbija","beograd na vodi","sava properties"]
+- N1 Studio Live: Evakuacija iz Višegradske <https://n1info.rs/najave-emisija/studio-live-evakuacija-iz-visegradske/> tags=["Najave emisija","studio live","najave emisija"]
 
 ### Nova.rs
-Categories: {"politika":13,"zabava":9,"svet":2,"zivot":1,"sport":9,"drustvo":7,"ekonomija":3,"hronika":3,"ostalo":2,"kultura":1}
-Uncategorized sample:
-- Dnevnik - Cela emisija - 30.11.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-30112026/> tags=["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 30.11.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-30112026/> tags=["Emisije","među nama cela emisija"]
+Categories: {"hronika":6,"drustvo":5,"politika":10,"sport":8,"zivot":5,"svet":5,"zabava":5,"ekonomija":4,"kultura":2}
 
 ### B92
-Categories: {"sport":11,"svet":11,"zivot":17,"ekonomija":9,"ostalo":3,"tehnologija":3,"zdravlje":4,"kultura":5,"drustvo":5,"zabava":4,"politika":5,"hronika":2,"region":1}
-Flagged:
-- (sponsored) Carlsberg Western Balkans proširuje poslovanje na Severnu Makedoniju <https://www.b92.net/biz/promo/promo/289690/carlsberg-western-balkans-prosiruje-poslovanje-na-severnu-makedoniju/vest>
+Categories: {"svet":12,"sport":12,"drustvo":5,"ekonomija":12,"zabava":4,"politika":4,"zdravlje":4,"zivot":16,"ostalo":2,"kultura":2,"tehnologija":2,"hronika":4,"region":1}
 Uncategorized sample:
-- Čenta ostala bez vode, normalizacija vodosnabdevanja očekuje se sutra <https://www.b92.net/lokal/zrenjanin/servisne-informacije/289833/centa-ostala-bez-vode-normalizacija-vodosnabdevanja-ocekuje-se-sutra/vest> tags=[]
-- Tri vrste večere idealne za mršavljenje: Uvek ste siti, a kilogrami se gube <https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/289781/tri-vrste-vecere-idealne-za-mrsavljenje/vest> tags=[]
-- Objavljena boja 2027. godine: Veliko iznenađenje koje mami osmeh na lice <https://superzena.b92.net/dom-i-porodica/uredjenje-doma/289758/ovo-je-pantone-boja-2027-godine/vest> tags=[]
+- First meetings of seven parliamentary Committees held; Chairs and Deputy Chairs elected <https://www.b92.net/english/politics/290010/first-committee-meetings-held-in-parliament-chairs-and-deputy-chairs-elected/vest> tags=["Najnovije"]
+- Ćerka Kim Besindžer i Aleka Boldvina rodila drugo dete FOTO <https://superzena.b92.net/dom-i-porodica/roditeljstvo/289998/cerka-kim-besindzer-i-aleka-boldvina-rodila-drugo-dete/vest> tags=[]
 
 ### Blic
-Categories: {"zivot":10,"politika":14,"zabava":24,"svet":7,"drustvo":4,"hronika":5,"ekonomija":3,"zdravlje":3}
+Categories: {"zabava":12,"ekonomija":15,"svet":7,"zivot":8,"kultura":5,"hronika":9,"politika":5,"tehnologija":3,"drustvo":5,"zdravlje":1}
 
 ### Politika
-Categories: {"svet":5,"politika":4,"ostalo":7,"kultura":1,"region":1,"hronika":2}
+Categories: {"sport":3,"svet":5,"ostalo":6,"region":2,"politika":1,"ekonomija":1,"hronika":1,"zdravlje":1}
 Uncategorized sample:
-- RT, od Vukovara do albanske zastave na Poletarcu <https://www.politika.rs/scc/clanak/808021/rt-od-vukovara-do-albanske-zastave-na-poletarcu> tags=[]
-- Troje dece iz Luganske Narodne Republike na spisku „Mirotvorca” <https://www.politika.rs/scc/clanak/808015/troje-dece-iz-luganske-narodne-republike-na-spisku-mirotvorca> tags=[]
-- Broj stradalih u prevrtanju broda kod Mauritanije porastao na 224 <https://www.politika.rs/scc/clanak/808014/broj-stradalih-u-prevrtanju-broda-kod-mauritanije-porastao-na-224> tags=[]
-- Gasprom njeft ograničio prodaju benzina <https://www.politika.rs/scc/clanak/808012/gasprom-njeft-ogranicio-prodaju-benzina> tags=[]
-- „Gete festˮ u Beogradu, Nišu i Novom Sadu <https://www.politika.rs/scc/clanak/807997/gete-fest%CB%AE-u-beogradu-nisu-i-novom-sadu> tags=[]
-- Američke akcije u „zelenomˮ, nastavljen rast „Envidijeˮ na berzi <https://www.politika.rs/scc/clanak/807993/americke-akcije-u-zelenom%CB%AE-nastavljen-rast-envidije%CB%AE-na-berzi> tags=[]
+- Bajatović: „Srbijagas” traži finansijske mehanizme da ne dođe do poskupljenja gasa <https://www.politika.rs/scc/clanak/808197/bajatovic-srbijagas-trazi-finansijske-mehanizme-da-ne-dode-do-poskupljenja-gasa> tags=[]
+- „Politika” saznaje: Uskoković sam napisao saopštenje o podršci kolegijuma RTS-a <https://www.politika.rs/scc/clanak/808198/politika-saznaje-uskokovic-sam-napisao-saopstenje-o-podrsci-kolegijuma-rts-a> tags=[]
+- Despotovac, Niš, Ćuprija i Čačak unapređuju plaćanje taksi platnim karticama na svojim šalterima <https://www.politika.rs/scc/clanak/808194/despotovac-nis-cuprija-i-cacak-unapreduju-placanje-taksi-platnim-karticama-na-svojim-salterima> tags=[]
+- VJT u Beogradu traži izuzeće Zagorke Dolovac u predmetima koji se tiču Stefanovića <https://www.politika.rs/scc/clanak/808192/vjt-u-beogradu-trazi-izuzece-zagorke-dolovac-u-predmetima-koji-se-ticu-stefanovica> tags=[]
+- Prenatrpanost zatvora izaziva nerede, ali ograničava samoubistva zbog međusobne kontrole <https://www.politika.rs/scc/clanak/808186/prenatrpanost-zatvora-izaziva-nerede-ali-ogranicava-samoubistva-zbog-medusobne-kontrole> tags=[]
+- Nemanja Šarović odustaje od predsedničke kandidature <https://www.politika.rs/scc/clanak/808184/nemanja-sarovic-odustaje-od-predsednicke-kandidature> tags=[]
 
 ### RTS
-Categories: {"politika":5,"drustvo":5,"hronika":7,"ekonomija":1,"svet":1,"zivot":1}
+Categories: {"drustvo":2,"politika":7,"hronika":4,"svet":2,"ekonomija":4,"zivot":1}
