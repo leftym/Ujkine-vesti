@@ -1,96 +1,88 @@
 # Feed check
 
-Run: 2026-12-01T21:39:38.066Z
+Run: 2026-12-02T13:40:32.028Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 42 | https://n1info.rs/feed/ | 42 | 2 |
+| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 2 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +68) | 76 | 1 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +79) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"ostalo":7,"drustvo":3,"region":7,"svet":6,"kultura":1,"hronika":3,"zdravlje":3,"politika":3,"sport":1,"zivot":5,"ekonomija":3}
-- [ostalo] Manifestacija "Zemunska bajka" do 3. januara 2027.
-- [drustvo] Pojedini građani Ljiga plaćaju i 8.500 dinara mesečno, a sede u hladnom: "Gde je nestao novac za grejanje?"
-- [region] Mickoski: Izjave Rame demantuju kampanju opozicione partije DUI o navodnom ugrožavanju prava Albanaca
-- [svet] Nemačka vlada angažovala heroja Svetskog prvenstva Filipa Lama da podučava mlade finansijskoj pismenosti
-- [svet] Pet mrtvih i 58 povređenih u ruskim napadima na Kijev
-- [kultura] Otkazi, pretnje i crne liste: Kako su se umetnici u Srbiji odupirali represiji vlasti
-  - flagged (self): Bez granica sa Andrejem, utorak od 23.30h: U ekspediciji kroz najekstremniji predeo na zemlji https://n1info.rs/najave-emisija/bez-granica-sa-andrejem-utorak-od-2330h-u-ekspediciji-kroz-najekstremniji-predeo-na-zemlji/
-  - flagged (self): Gledajte Dnevnik u 19h https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/
+Categories: {"politika":14,"ostalo":6,"sport":1,"region":3,"drustvo":1,"ekonomija":8,"zdravlje":3,"hronika":3,"zivot":5,"svet":2,"kultura":1}
+- [politika] Dejan Šoškić izabran za predsednika skupštinskog Odbora za finansije
+- [politika] Zlatko Kokanović izabran za predsednika Odbora za poljoprivredu, šumarstvo i vodoprivredu
+- [ostalo] EU zabranjuje olovnu sačmu, zaštitnici ptica pozivaju Srbiju da sledi taj primer
+- [sport] Vremenska kapsula sportskog prijateljstva Srbije i SAD: Među predmetima i dres sa potpisom Nikole Jokića
+- [region] Analiza RSE: Milioni iz Srbije za Republiku Srpsku - kako se trošio novac
+- [drustvo] Obeležena dvogodišnjica blokade na Filozofskom fakultetu u Novom Sadu
+  - flagged (self): Novi dan: (Ne)opravdan zahtev za poskupljenje struje? https://n1info.rs/najave-emisija/novi-dan-neopravdan-zahtev-za-poskupljenje-struje/
+  - flagged (self): N1 Studio Live: Evakuacija iz Višegradske https://n1info.rs/najave-emisija/studio-live-evakuacija-iz-visegradske/
 
 Uncategorized sample (for tuning):
-- Manifestacija "Zemunska bajka" do 3. januara 2027. | https://n1info.rs/vesti/manifestacija-zemunska-bajka-do-3-januara-2027/ | tags: ["Vesti","nova 2027.","nova godina","zemun","zemunska bajka"]
-- Bez granica sa Andrejem, utorak od 23.30h: U ekspediciji kroz najekstremniji predeo na zemlji | https://n1info.rs/najave-emisija/bez-granica-sa-andrejem-utorak-od-2330h-u-ekspediciji-kroz-najekstremniji-predeo-na-zemlji/ | tags: ["Najave emisija","bez granica sa andrejem"]
-- Putevi Srbije savetovali vozače da budu oprezni i da bez zimske opreme na polaze na put | https://n1info.rs/vesti/putevi-srbije-savetovali-vozace-da-budu-oprezni-i-da-bez-zimske-opreme-na-polaze-na-put/ | tags: ["Vesti","sneg","oprema","stanje na putevima","auto oprema","putevi srbije"]
-- Dnevnik u 19 (30.11.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-30112026/ | tags: ["Dnevnik","video","dnevnik u 19","vesti","dnevnik"]
-- Zbog kvara bunarske pumpe, Čenta do srede bez vode | https://n1info.rs/vesti/zbog-kvara-bunarske-pumpe-centa-do-srede-bez-vode/ | tags: ["Vesti","voda","zrenjanin","nema vode","bez vode","pumpa"]
-- Press: Branko Čečen (01.12.2026) | https://n1info.rs/video/novi-dan/press-branko-cecen-01122026/ | tags: ["Novi dan","video","branko čečen","novi dan","press"]
-- Gledajte Dnevnik u 19h | https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/ | tags: ["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
+- EU zabranjuje olovnu sačmu, zaštitnici ptica pozivaju Srbiju da sledi taj primer | https://n1info.rs/zeleni-kutak/eu-zabranjuje-olovnu-sacmu-zastitnici-ptica-pozivaju-srbiju-da-sledi-taj-primer/ | tags: ["Zeleni kutak","olovo","društvo za zaštitu i proučavanje ptica","olovna sačma","sačmarica"]
+- UNS: Smenjen v.d. glavnog urednika Informativnog programa RTS-a Borivoje Uskoković | https://n1info.rs/vesti/uns-smenjen-vd-glavnog-urednika-informativnog-programa-rts-a-borivoje-uskokovic/ | tags: ["Vesti","borivoje uskoković","slađana zarić","slavica kovačević","rts"]
+- N1 Studio live (1.12.2026) | https://n1info.rs/video/n1-studio-live/n1-studio-live-1122026-1/ | tags: ["N1 Studio Live","n1 studio live","emisija","video"]
+- Novi dan: (Ne)opravdan zahtev za poskupljenje struje? | https://n1info.rs/najave-emisija/novi-dan-neopravdan-zahtev-za-poskupljenje-struje/ | tags: ["Najave emisija","novi dan"]
+- Transparentnost Srbija: Ukinuti odluku o osnivanju državnog preduzeća "Sava properties" | https://n1info.rs/vesti/ukinuti-odluku-o-osnivanju-drzavnog-preduzeca-sava-properties/ | tags: ["Vesti","beogradski sajam","transparentnost srbija","beograd na vodi","sava properties"]
+- N1 Studio Live: Evakuacija iz Višegradske | https://n1info.rs/najave-emisija/studio-live-evakuacija-iz-visegradske/ | tags: ["Najave emisija","studio live","najave emisija"]
 
 ## Nova.rs
-Categories: {"politika":13,"zabava":9,"svet":2,"zivot":1,"sport":9,"drustvo":7,"ekonomija":3,"hronika":3,"ostalo":2,"kultura":1}
-- [politika] Jelica Minić: EU jedini spoljni saveznik Srbije za vladavinu prava, htela to nova vlast ili ne
-- [zabava] "Kruna sada pripada tebi": Sandra Bulok se dirljivom objavom oprostila od Majkla Kejna
-- [svet] Šta se krije iza prijateljstva Orbana i Dodika? Novi dokumentarac prati trag novca od Budimpešte do Banjaluke
-- [zivot] BIA na svom sajtu objavila tekst o Dušku Popovu: Evo kako agencija opisuje srpskog špijuna po kom je nastao Džems Bond
-- [zabava] "Dok je Marinko umirao, osećao sam neopisivu radost": Nikola Rokvić o smrti oca - otkrio i koje velike stvari je uradio na samrti
-- [sport] Novi detalji smrti sportiste koja je šokirala svet, poznato čega je preminuo
-
-Uncategorized sample (for tuning):
-- Dnevnik - Cela emisija - 30.11.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-30112026/ | tags: ["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 30.11.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-30112026/ | tags: ["Emisije","među nama cela emisija"]
+Categories: {"hronika":6,"drustvo":5,"politika":10,"sport":8,"zivot":5,"svet":5,"zabava":5,"ekonomija":4,"kultura":2}
+- [hronika] Dva vozila potpuno slupana, teška nesreća na auto-putu Ruma - Šabac: Ekipe Hitne i policije na terenu VIDEO
+- [drustvo] Obeležena dvogodišnjica blokade na Filozofskom fakultetu u Novom Sadu
+- [politika] Dejan Šoškić izabran za predsednika Odbora za finansije, republički budžet i kontrolu trošenja javnih sredstava
+- [sport] "Imamo određenih problema sa Krisom Džonsom": Navaro analizirao Fenerbahče, pa istakao šta predstavlja najveći izazov za Zvezdu sada
+- [zivot] Tajna bosanskih domaćica za savršenu sarmu: Umesto pirinča, dodaju ovaj sastojak
+- [sport] Kakav šok za Zvezdu, trećeligaš zatresao mrežu crveno-belih
 
 ## B92
-Categories: {"svet":11,"zivot":18,"sport":10,"ekonomija":9,"ostalo":3,"tehnologija":3,"zdravlje":5,"drustvo":5,"zabava":4,"politika":5,"hronika":2,"kultura":4,"region":1}
-- [svet] Uništeno vojno skladište – dronovi se sručili na njega; Odjekuju eksplozije; "Pretnja je hitna" FOTO/VIDEO
-- [zivot] De Niro otkrio kakav je Novak Đoković kad se ugase kamere: "Bolji je od mene" VIDEO
-- [sport] Embid izbegava Jokića?; Trener File demantuje
-- [svet] Spremaju li napad?; "Pretnja je hitna"
-- [zivot] Avio-kompanija ukida letove za Beograd
-- [zivot] Avion Etihada vanredno sleteo u Beograd; Evo šta je razlog
-  - flagged (sponsored): Carlsberg Western Balkans proširuje poslovanje na Severnu Makedoniju https://www.b92.net/biz/promo/promo/289690/carlsberg-western-balkans-prosiruje-poslovanje-na-severnu-makedoniju/vest
+Categories: {"svet":12,"sport":13,"drustvo":5,"ekonomija":12,"zabava":4,"politika":4,"zdravlje":4,"zivot":15,"ostalo":2,"kultura":2,"tehnologija":2,"hronika":4,"region":1}
+- [svet] "Dave se pred celim svetom, uživo u etru" FOTO/VIDEO
+- [sport] Olimpijakos ponovo gleda ka NBA – stiže novi šuter
+- [sport] Abu Fani se vratio – Zvezda vodi protiv trećeligaša VIDEO
+- [drustvo] Smenjen v.d. glavnog i odgovornog urednika RTS Borivoje Uskoković
+- [ekonomija] Stopiran tender za kupovinu 85 tramvaja u Beogradu: Švajcarski Stadler dobio spor
+- [zabava] Sidni Svini dobila konkurenciju: Manekenka pozirala u tangama, zasenila i glumicu FOTO
 
 Uncategorized sample (for tuning):
-- Čenta ostala bez vode, normalizacija vodosnabdevanja očekuje se sutra | https://www.b92.net/lokal/zrenjanin/servisne-informacije/289833/centa-ostala-bez-vode-normalizacija-vodosnabdevanja-ocekuje-se-sutra/vest | tags: []
-- Tri vrste večere idealne za mršavljenje: Uvek ste siti, a kilogrami se gube | https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/289781/tri-vrste-vecere-idealne-za-mrsavljenje/vest | tags: []
-- Objavljena boja 2027. godine: Veliko iznenađenje koje mami osmeh na lice | https://superzena.b92.net/dom-i-porodica/uredjenje-doma/289758/ovo-je-pantone-boja-2027-godine/vest | tags: []
+- First meetings of seven parliamentary Committees held; Chairs and Deputy Chairs elected | https://www.b92.net/english/politics/290010/first-committee-meetings-held-in-parliament-chairs-and-deputy-chairs-elected/vest | tags: ["Najnovije"]
+- Ćerka Kim Besindžer i Aleka Boldvina rodila drugo dete FOTO | https://superzena.b92.net/dom-i-porodica/roditeljstvo/289998/cerka-kim-besindzer-i-aleka-boldvina-rodila-drugo-dete/vest | tags: []
 
 ## Blic
-Categories: {"svet":7,"politika":12,"zabava":24,"zivot":11,"drustvo":4,"hronika":5,"ekonomija":3,"zdravlje":3,"kultura":1}
-- [svet] "Pomoći ćemo istočnim zemljama u slučaju ruske agresije i bez NATO!" Odjeknula poruka iz evropske zemlje, odmah se oglasio i premijer susedne države
-- [politika] "Priča se da je nezadovoljan što nije predsednički kandidat" Nestorović o ostavci Bodiroge: "Ima nekoliko struja, neko mu je obećao!" (Video)
-- [zabava] Gastozova bivša opasno provocira za svoj 41. rođendan! Mini haljina i ubitačan dekolte Zorice Dukić: Pobednica Parova opalila selfi i muškarcima nije dobro (FOTO)
-- [politika] "Čupić mora da napusti porodično imanje u Sopotu!" Stručnjaci za bezbednost o čuvanju novog predsednika Skupštine: "On će to sigurno razumeti"
-- [zabava] "NE ŽELIM DA RAĐAM SEBI DETE" Pevačica mlada ostala udovica, odrekla se potomstva: "Pomirila sam se sa tim, ne žalim"
-- [zivot] Rasprodaja novogodišnjih putovanja do 8.12. - omiljene destinacije već od 199€! Pariz, Rim, Madrid, Valensija, Benidorm, Bari-Pulja i Kipar
+Categories: {"zabava":12,"ekonomija":15,"svet":7,"zivot":8,"kultura":5,"hronika":9,"politika":5,"tehnologija":3,"drustvo":5,"zdravlje":1}
+- [zabava] "TRAŽILI SMO OBRAZLOŽENJE ZA SMENU USKOKOVIĆA" Saopštenje kolegijuma Informativnog programa RTS-a o smeni urednika
+- [ekonomija] Gde se najviše isplati da kupite šarana? Razlike u ceni idu i do nekoliko stotina dinara po kilogramu
+- [svet] Upravo je otkriveno kako Ukrajinci godinama "love" Ruse po Africi
+- [zivot] Dušan i Ivana se iz Kine vratili u Srbiji i otišli da žive u šumu: Dve godine su proveli u kamp-prikolici bez vode i kupatila - a onda su ostvarili svoj veliki san (VIDEO)
+- [kultura] Mind Against za kraj godine u Beogradu: Italijanski elektronski duo u Hangaru
+- [hronika] Teška nesreća na putu Loznica-Šabac: Ima povređenih, ekipe Hitne pomoći i policije na terenu (Video)
 
 ## Politika
-Categories: {"svet":5,"politika":4,"ostalo":7,"kultura":1,"region":1,"hronika":2}
-- [svet] Stotine kamiona zarobljene na granici Rusije i Letonije
-- [svet] Kina testirala svemirsko oružje, SAD zabrinute
-- [politika] Plenumi stavili veto na Šoškićevu kandidaturu za premijera
-- [politika] Netanjahu: Vlada uz podršku Arapa ugrozila bi opstanak jevrejske države
-- [ostalo] RT, od Vukovara do albanske zastave na Poletarcu
-- [ostalo] Troje dece iz Luganske Narodne Republike na spisku „Mirotvorca”
+Categories: {"sport":3,"svet":5,"ostalo":6,"region":2,"politika":1,"ekonomija":1,"hronika":1,"zdravlje":1}
+- [sport] Kris Kolman novi selektor fudbalera Litvanije
+- [svet] Gaza: poplavljeno 20.000 šatora, lekari ne mogu da dođu do bolesnika
+- [svet] Norveška ne zatvara granice sa Rusijom uprkos novim merama suseda
+- [svet] Teheran zapretio recipročnim merama nakon proterivanja četvorice Iranaca iz BiH
+- [sport] Sutra počinje EP u rukometu za žene: Srbija cilja plasman u drugu fazu
+- [ostalo] Bajatović: „Srbijagas” traži finansijske mehanizme da ne dođe do poskupljenja gasa
 
 Uncategorized sample (for tuning):
-- RT, od Vukovara do albanske zastave na Poletarcu | https://www.politika.rs/scc/clanak/808021/rt-od-vukovara-do-albanske-zastave-na-poletarcu | tags: []
-- Troje dece iz Luganske Narodne Republike na spisku „Mirotvorca” | https://www.politika.rs/scc/clanak/808015/troje-dece-iz-luganske-narodne-republike-na-spisku-mirotvorca | tags: []
-- Broj stradalih u prevrtanju broda kod Mauritanije porastao na 224 | https://www.politika.rs/scc/clanak/808014/broj-stradalih-u-prevrtanju-broda-kod-mauritanije-porastao-na-224 | tags: []
-- Gasprom njeft ograničio prodaju benzina | https://www.politika.rs/scc/clanak/808012/gasprom-njeft-ogranicio-prodaju-benzina | tags: []
-- „Gete festˮ u Beogradu, Nišu i Novom Sadu | https://www.politika.rs/scc/clanak/807997/gete-fest%CB%AE-u-beogradu-nisu-i-novom-sadu | tags: []
-- Američke akcije u „zelenomˮ, nastavljen rast „Envidijeˮ na berzi | https://www.politika.rs/scc/clanak/807993/americke-akcije-u-zelenom%CB%AE-nastavljen-rast-envidije%CB%AE-na-berzi | tags: []
-- Nemci sve manje prate medije | https://www.politika.rs/scc/clanak/807988/nemci-sve-manje-prate-medije | tags: []
+- Bajatović: „Srbijagas” traži finansijske mehanizme da ne dođe do poskupljenja gasa | https://www.politika.rs/scc/clanak/808197/bajatovic-srbijagas-trazi-finansijske-mehanizme-da-ne-dode-do-poskupljenja-gasa | tags: []
+- „Politika” saznaje: Uskoković sam napisao saopštenje o podršci kolegijuma RTS-a | https://www.politika.rs/scc/clanak/808198/politika-saznaje-uskokovic-sam-napisao-saopstenje-o-podrsci-kolegijuma-rts-a | tags: []
+- Despotovac, Niš, Ćuprija i Čačak unapređuju plaćanje taksi platnim karticama na svojim šalterima | https://www.politika.rs/scc/clanak/808194/despotovac-nis-cuprija-i-cacak-unapreduju-placanje-taksi-platnim-karticama-na-svojim-salterima | tags: []
+- VJT u Beogradu traži izuzeće Zagorke Dolovac u predmetima koji se tiču Stefanovića | https://www.politika.rs/scc/clanak/808192/vjt-u-beogradu-trazi-izuzece-zagorke-dolovac-u-predmetima-koji-se-ticu-stefanovica | tags: []
+- Prenatrpanost zatvora izaziva nerede, ali ograničava samoubistva zbog međusobne kontrole | https://www.politika.rs/scc/clanak/808186/prenatrpanost-zatvora-izaziva-nerede-ali-ogranicava-samoubistva-zbog-medusobne-kontrole | tags: []
+- Nemanja Šarović odustaje od predsedničke kandidature | https://www.politika.rs/scc/clanak/808184/nemanja-sarovic-odustaje-od-predsednicke-kandidature | tags: []
 
 ## RTS
-Categories: {"politika":5,"drustvo":5,"hronika":7,"ekonomija":1,"svet":1,"zivot":1}
-- [politika] Ivica Dačić kandidat SPS-a za predsedničke izbore
-- [drustvo] Direktor GAK-a Stefanović: Sve bebe su na sigurnom, većina GAK-a u Višegradskoj biće preseljena u novu zgradu UKCS-a
-- [drustvo] Snabdevanje strujom stabilno – zašto elektroenergetski sistem puca s prvim snegom
-- [hronika] Tužilac za RTS o dva slučaja – kada je Vladimir Mandić napustio Srbiju i ko će svedočiti na suđenju Dragani Sotirovski
-- [drustvo] GAK Višegradska između rekonstrukcije i iseljenja - šta je uzrok pukotina na zgradi
-- [ekonomija] Šoškić: Stvoriti ambijent za dolazak investitora koji nude bolje plaćena radna mesta
+Categories: {"drustvo":2,"politika":7,"hronika":4,"svet":2,"ekonomija":4,"zivot":1}
+- [drustvo] Nakon Zaječara, i Knjaževac ostao bez gradskog i prigradskog prevoza
+- [politika] Formirano još 13 skupštinskih odbora
+- [politika] DS: Vlada da zaustavi prevremenu otplatu milijardu dolara duga; Ministarstvo: Sredstva raspoloživa u okviru budžetskog i finansijskog okvira za ovu godinu
+- [drustvo] Saopštenje Kolegijuma Informativnog programa RTS-a
+- [politika] Nemanja Šarović se povlači iz trke za predsednika Srbije
+- [politika] Čupić: Dalji razvoj strateškog partnerstva sa Kinom; Srbija neće uvoditi sankcije Rusiji
