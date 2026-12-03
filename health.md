@@ -1,88 +1,104 @@
 # Vesti health report
 
-Run: 2026-12-03T02:46:10.773Z  |  items: 284  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-03T17:56:45.896Z  |  items: 286  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: veoma(1), hladno(1), jutro(1), lokalnu(1), poledicu(1), tokom(1), suncano(1), nikada(1). Add section names / keyword stems in lib/classify.js.
-2. **LOW** [Blic] Possible ads NOT flagged: "Dom zdravlja Novi Sad organizuje besplatne onlajn konsultacije o neplodnosti i vantelesnoj oplodnji"
+1. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: kultura(1), brise(1), razlike(1), vozac(1), kamiona(1), dozvole(1), alkoholisanom(1), stanju(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [N1] Possible ads NOT flagged: "Urednik Žig info: Informacija od javnog značaja nema cenu - ali sve nas to košta, a ljudi navikli da je sve besplatno"
+3. **LOW** [B92] Possible ads NOT flagged: "Srebrna planina spremna za turiste: Prvo besplatno, a onda po poznatim cenama VIDEO"
+4. **LOW** [Blic] Possible ads NOT flagged: "Ko ima pravo na besplatno dopunsko osiguranje? Do kraja godine možete da ga izgubite ako ne proverite ove podatke"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 44 | 3.8h | 100% | 9% | 1 |
-| Nova.rs | yes | 50 | 3.5h | 100% | 4% | 0 |
-| B92 | yes | 80 | 3.7h | 95% | 1% | 0 |
-| Blic | yes | 70 | 2.8h | 100% | 1% | 0 |
-| Politika | yes | 20 | 1.6h | 100% | 30% | 0 |
-| RTS | yes | 20 | 5.1h | 100% | 0% | 0 |
+| N1 | yes | 46 | 0.0h | 100% | 22% | 3 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 0% | 2 |
+| B92 | yes | 80 | 0.1h | 95% | 1% | 0 |
+| Blic | yes | 70 | 0.2h | 100% | 1% | 1 |
+| Politika | yes | 20 | 0.2h | 100% | 35% | 0 |
+| RTS | yes | 20 | 0.1h | 100% | 10% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 57.2] Novosadski "Dnevnik" posle 84 godine privremeno prestaje da izlazi
-   - also (b92): Posle 84 godine izlazi poslednji broj: "Dnevnik" prestaje da se štampa
-   - also (n1): UNS: Novosadski dnevni list Dnevnik privremeno neće biti štampan, iz finansijskih razloga
-   - also (nova): Novosadski „Dnevnik“ pred gašenjem: Zbog dugova i blokade računa privremeno obustavlja izlaženje
-   - also (blic): UNS: "Dnevnik" privremeno prestaje sa izlaženjem
-2. [multi, 4 outlets, score 43.1] Biševac: Dačić ozbiljniji predsednički kandidat od Mihajlović
-   - also (rts): RIK prihvatila kandidaturu Radomira Saičića za predsedničke izbore
-   - also (b92): Radomir Saičić proglašen za kandidata za predsednika Srbije
-   - also (n1): Biševac: Dačić ozbiljniji predsednički kandidat od Mihajlović, ne dopada mi se Saičić
-3. [multi, 3 outlets, score 38.1] Nastavlja se katastrofa Junajteda i sve dublji ponor, Arsenal u seriji mečeva bez pobede
-   - also (politika): Njukasl pobedio Mančester junajted, remi Brentforda i Arsenala
-   - also (b92): Junajted tone sve dublje – Arsenalu bod protiv Brentforda
-4. [multi, 3 outlets, score 37.6] Smanjena isporuka toplotne energije u Požarevcu zbog problema u TE "Kostolac A"
-   - also (n1): Smanjeno grejanje u Požarevcu zbog problema u TE "Kostolac A"
-   - also (blic): Smanjena isporuka toplotne energije u Požarevcu zbog problema u TE "Kostolac A"
-5. [multi, 3 outlets, score 37.5] Fico: "Nikad neću poslati slovačke vojnike da se bore u tuđem sukobu"
-   - also (politika): Fico: Nikada neću poslati slovačke vojnike da se bore u tuđem sukobu
-   - also (blic): "Rat je strašna stvar!" Fico: "Nikada neću poslati slovačke vojnike da se bore u tuđem sukobu"
-6. [multi, 3 outlets, score 33.6] Preminula Vesna Tešić – voditeljka, novinarka i urednica u Radio Beogradu 202
-   - also (nova): Preminula Vesna Tešić, voditeljka, novinarka i urednica u Radio Beogradu 202
-   - also (n1): Preminula Vesna Tešić – voditeljka, novinarka i urednica u Radio Beogradu 202
-7. [multi, 2 outlets, score 28.1] Slučaj Epstin – sud odobrio nagodbu od 35 miliona dolara za žrtve, Senat traži objavu još dosijea
-   - also (b92): Američki sud odobrio nagodbu od 35 miliona dolara za žrtve Džefrija Epstajna
-8. [multi, 2 outlets, score 26.9] Objavljen trejler za poslednju sezonu serije "Emili u Parizu": Poznat i datum premijere VIDEO
-   - also (n1): Bliži se kraj serije "Emily in Paris": Objavljen trejler za poslednju sezonu
-9. [multi, 2 outlets, score 26.4] Tramp pozvao Kongres da odobri vojni budžet SAD u iznosu od 1,5 biliona dolara
-   - also (politika): Pred Kongresom vojni budžet SAD od 1,5 biliona dolara
-10. [multi, 2 outlets, score 24.1] Čupić dobio još jednu funkciju: Na čelu i Odbora za prava deteta
-   - also (blic): Aleksandar Čupić dobio još jednu funkciju: Izabrana i njegova zamenica
+1. [multi, 5 outlets, score 59] SNS usvojio Vučićev predlog da ne učestvuju na predsedničkim izborima
+   - also (blic): (Video) SNS donela odluku o učešću na predsedničkim izborima: Svi članovi na sednici Glavnog odbora bili protiv, Vučić: "Moj predlog će biti da ne podržimo nijednog kandidata"
+   - also (nova): Vučić: Mislim da nema nikakvog smisla da idemo na predsedničke izbore
+   - also (politika): Vučić na sednici GO SNS: Moj poziv svima vama je da ne učestvujemo na predsedničkim izborima
+   - also (n1): Vučić na sednici Glavnog odbora SNS: Mislim da nema nikakvog smisla da idemo na predsedničke izbore
+   - also (b92): SNS donosi odluku o učešću na predsedničkim izborima – zakazana sednica Glavnog odbora
+2. [multi, 4 outlets, score 43.6] Milan Srdić imenovan na funkciju v.d. glavnog urednika Informativnog programa RTS-a
+   - also (b92): Milan Srdić imenovan za v.d. glavnog urednika Informativnog programa RTS-a
+   - also (n1): Milan Srdić postavljen za v. d. glavnog urednika Informativnog programa RTS-a
+   - also (blic): Milan Srdić imenovan na funkciju v.d. glavnog urednika Informativnog programa RTS-a
+3. [multi, 3 outlets, score 38] Glavni odbor SNS jednoglasno odlučio da ova stranka neće učestvovati na predsedničkim izborima
+   - also (b92): Jednoglasno doneta odluka: SNS neće učestvovati na predsedničkim izborima FOTO/VIDEO
+   - also (rts): Glavni odbor SNS-a odlučio da stranka ne učestvuje na predsedničkim izborima
+4. [multi, 3 outlets, score 33.9] Naljutio Trampa i Izrael, pa smenjen; Odlazi prvi čovek komiteta za Nolebovu nagradu za mir
+   - also (n1): Šef Komiteta za Nobelovu nagradu za mir ostaje bez drugog mandata, 10 dana pre dodele
+   - also (nova): Prvi put u istoriji smenjen predsednik Nobelovog komiteta: Drama uoči dodele Nobelove nagrade za mir
+5. [multi, 3 outlets, score 33.8] VJT u Novom Sadu će se žaliti na ukidanje pritvora Patriku Dridu i Nebojši Maksimoviću
+   - also (blic): Više javno tužilaštvo u Novom Sadu ulaže žalbu na ukidanje pritvora Dridu
+   - also (n1): Više javno tužilaštvo u Novom Sadu ulaže žalbu na ukidanje pritvora Dridu
+   - also (n1): Patriku Dridu ukinut pritvor
+6. [multi, 3 outlets, score 33.7] "Spremam se za ablaciju srca": Rale se oglasio pred operaciju, otkrio i u kakvim je odnosima sa Anom Nikolić
+   - also (b92): Goran Ratković Rale primljen u bolnicu
+   - also (blic): "Spremam se za ablaciju srca" Oglasio se Goran Ratković Rale pred operaciju: "U najboljim sam rukama"
+   - also (nova): Goran Ratković Rale primljen u bolnicu: Čeka ga treća operacija
+   - also (blic): Goran Ratković Rale primljen u bolnicu: Sprema se za tešku operaciju
+7. [multi, 3 outlets, score 33.7] Neuspeo i četvrti pokušaj prodaje Alta banke Bitolj, ostaju još dva
+   - also (n1): Ostaju još dva: Neuspeo i četvrti pokušaj prodaje Alta banke Bitolj
+   - also (b92): Neuspešna i četvrta aukcija za prodaju Alta banke Bitolj
+8. [multi, 2 outlets, score 29] Kraj pauze – Zvezda igra!
+   - also (nova): Oslabljena Zvezda igra za novu veliku pobedu na teškom gostovanju
+9. [multi, 2 outlets, score 28.9] Filipče: Ministar Ivan Stoilković povezan sa obaveštajnom službom Srbije
+   - also (n1): Filipče: Ministar Ivan Stoilković povezan sa obaveštajnom službom Srbije BIA
+10. [multi, 2 outlets, score 27.5] Optužnica za trojicu Britanaca zbog pokušaja da uđu u vojnu fabriku
+   - also (n1): Tri Britanca optužena za pokušaj ulaska u vojnu fabriku koja proizvodi delove oružja za Ukrajinu
 
 ## Details
 ### N1
-Categories: {"svet":9,"zivot":9,"region":1,"ostalo":4,"hronika":1,"ekonomija":10,"zdravlje":2,"drustvo":2,"kultura":1,"politika":5}
+Categories: {"ostalo":10,"politika":7,"hronika":10,"svet":5,"ekonomija":7,"zivot":2,"region":3,"drustvo":2}
 Flagged:
-- (self) Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
+- (self) Gledajte UŽIVO Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
+- (self) Dan uživo: Tajno lečenje ranjenika iz Banjske <https://n1info.rs/najave-emisija/dan-uzivo-cetvrtak-od-1630-tajno-lecenje-ranjenika-iz-banjske/>
+- (self) N1 Studio Live: Izborna ponuda <https://n1info.rs/najave-emisija/n1-studio-live-izborna-ponuda/>
 Uncategorized sample:
-- Preminula Vesna Tešić – voditeljka, novinarka i urednica u Radio Beogradu 202 <https://n1info.rs/vesti/preminula-vesna-tesic-voditeljka-novinarka-i-urednica-u-radio-beogradu-202/> tags=["Vesti","in memoriam","vesna tešić","radio beograd","preminula"]
-- Dnevnik u 19 (1.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-01122026/> tags=["Dnevnik","dnevnik","video","vesti","dnevnik u 19"]
-- Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/> tags=["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
-- Putevi Srbije: Putevi vlažni u niskim predelima, snega ima u raskvašenom stanju <https://n1info.rs/vesti/putevi-srbije-putevi-vlazni-u-niskim-predelima-snega-ima-u-raskvasenom-stanju/> tags=["Vesti","putevi","putevi srbije","kolovoz","sneg"]
+- Gledajte UŽIVO Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/> tags=["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
+- Tema jutra: (Ne)opravdan zahtev za poskupljenje struje? <https://n1info.rs/video/novi-dan/tema-jutra-neopravdan-zahtev-za-poskupljenje-struje/> tags=["Novi dan","video","novi dan","dušan vasiljević","tema jutra"]
+- Vozač kamiona pod dejstvom alhohola i bez dozvole napravio više prekršaja na Gradini <https://n1info.rs/vesti/vozac-kamiona-pod-dejstvom-alhohola-i-bez-dozvole-napravio-vise-prekrsaja-na-gradini/> tags=["Vesti","policija","gradina","prekršaji"]
+- Urednik Žig info: Informacija od javnog značaja nema cenu - ali sve nas to košta, a ljudi navikli da je sve besplatno <https://n1info.rs/vesti/zeljko-matorcevic-zig-info-informacija-od-javnog-znacaja-nema-cenu/> tags=["Vesti","mediji","žig info","željko matorčević","milan jovanović","novinari"]
+- Gradski štab za vanredne situacije: Iz Smedereva od 25. novembra odneto 650 tona smeća <https://n1info.rs/vesti/gradski-stab-za-vanredne-situacije-iz-smedereva-od-25-novembra-odneto-650-tona-smeca/> tags=["Vesti","smeće","smederevo","deponija"]
+- Maletić: TOK ima sve podatke o fondu Vista Rica, VJT je sve vreme tu da štiti sistem <https://n1info.rs/vesti/maletic-tok-ima-sve-podatke-o-fondu-vista-rica-vjt-je-sve-vreme-tu-da-stiti-sistem/> tags=["Vesti","danijela maletić","tatjana vukić","uprava za sprečavanje pranja novca","nenad stefanović","vista rica"]
 
 ### Nova.rs
-Categories: {"zivot":2,"sport":14,"zabava":11,"politika":3,"drustvo":7,"svet":3,"ekonomija":6,"hronika":2,"ostalo":2}
-Uncategorized sample:
-- Dnevnik - Cela emisija - 1.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-1-122026/> tags=["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 1.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-1-122026/> tags=["Emisije","među nama cela emisija"]
+Categories: {"politika":3,"sport":12,"zabava":6,"hronika":8,"kultura":5,"drustvo":8,"ekonomija":2,"svet":6}
+Flagged:
+- (promo) Završena raspodela vaučera za decu predškolskim ustanovama, osnovnim i srednjim školama u Beogradu <https://nova.rs/vesti/drustvo/zavrsena-raspodela-vaucera-za-decu-u-vrticima-i-skolama/>
+- (sponsored) AikBank banka godine u Srbiji u 2026. godini <https://nova.rs/vesti/biznis/aikbank-banka-godine-u-srbiji-u-2026-godini/>
 
 ### B92
-Categories: {"ostalo":1,"svet":16,"zivot":18,"sport":14,"drustvo":3,"ekonomija":9,"politika":5,"zabava":5,"tehnologija":3,"kultura":3,"zdravlje":2,"region":1}
+Categories: {"ekonomija":10,"zivot":22,"svet":14,"sport":12,"politika":6,"region":3,"kultura":2,"zabava":2,"ostalo":1,"zdravlje":2,"drustvo":3,"hronika":1,"tehnologija":2}
 Uncategorized sample:
-- Na današnji dan, 3. decembar <https://www.b92.net/info/razno/290139/na-danasnji-dan-3-decembar/vest> tags=["Najnovije"]
+- Orhideje u decembru traže posebnu pažnju: Pratite ovih pet pravila za njihovu negu <https://superzena.b92.net/dom-i-porodica/uredjenje-doma/290351/5-pravila-za-negu-orhideja-tokom-decembra-meseca/vest> tags=[]
 
 ### Blic
-Categories: {"ekonomija":10,"svet":10,"ostalo":1,"zabava":21,"drustvo":6,"hronika":7,"zivot":8,"politika":5,"tehnologija":1,"zdravlje":1}
+Categories: {"ekonomija":13,"zabava":14,"politika":7,"zivot":9,"hronika":8,"drustvo":3,"svet":6,"kultura":6,"tehnologija":3,"ostalo":1}
+Flagged:
+- (promo) Grad završio podelu vaučera od 10.000 dinara: Evo gde i do kada možete da ih iskoristite <https://www.blic.rs/vesti/beograd/grad-zavrsio-podelu-vaucera-od-10000-dinara-evo-gde-i-do-kada-mozete-da-ih/jx6r6b5>
 Uncategorized sample:
-- Naslovna strana za 3.12. <https://www.blic.rs/print/naslovna-strana-za-312/2y71swt> tags=[]
+- Električni 718 Boxster: Da li Porsche može zadržati svoj legendarni karakter? <https://www.blic.rs/good-life/automobili-i-jahte/porsche-718-boxster-stize-2027-prvi-potpuno-elektricni-sportski-model/34zdhep> tags=[]
 
 ### Politika
-Categories: {"ostalo":6,"svet":8,"sport":2,"politika":1,"kultura":1,"drustvo":1,"ekonomija":1}
+Categories: {"svet":7,"ostalo":7,"region":2,"politika":2,"sport":1,"hronika":1}
 Uncategorized sample:
-- Veoma hladno jutro uz mraz i lokalnu poledicu, tokom dana sunčano <https://www.politika.rs/scc/clanak/808393/veoma-hladno-jutro-uz-mraz-i-lokalnu-poledicu-tokom-dana-suncano> tags=[]
-- Fico: Nikada neću poslati slovačke vojnike da se bore u tuđem sukobu <https://www.politika.rs/scc/clanak/808385/fico-nikada-necu-poslati-slovacke-vojnike-da-se-bore-u-tudem-sukobu> tags=[]
-- Pred Kongresom vojni budžet SAD od 1,5 biliona dolara <https://www.politika.rs/scc/clanak/808372/pred-kongresom-vojni-budzet-sad-od-1-5-biliona-dolara> tags=[]
-- Sirijska zastava ponovo se vijori u Ankari posle 15 godina <https://www.politika.rs/scc/clanak/808368/sirijska-zastava-ponovo-se-vijori-u-ankari-posle-15-godina> tags=[]
-- Kopaonik otvara skijašku sezonu <https://www.politika.rs/scc/clanak/808364/kopaonik-otvara-skijasku-sezonu> tags=[]
-- Sančez pod sumnjom da je učestvovao u mreži za ometanje sudskih istraga <https://www.politika.rs/scc/clanak/808363/sancez-pod-sumnjom-da-je-ucestvovao-u-mrezi-za-ometanje-sudskih-istraga> tags=[]
+- Kultura briše razlike <https://www.politika.rs/scc/clanak/808339/kultura-brise-razlike> tags=[]
+- Vozač kamiona bez dozvole i u alkoholisanom stanju napravio više prekršaja na Gradini <https://www.politika.rs/scc/clanak/808621/vozac-kamiona-bez-dozvole-i-u-alkoholisanom-stanju-napravio-vise-prekrsaja-na-gradini> tags=[]
+- Kokan Mladenović režira „Mefista” u JDP-u <https://www.politika.rs/scc/clanak/808337/kokan-mladenovic-rezira-mefista-u-jdp-u> tags=[]
+- Na putevima ima raskvašenog snega, savetuje se opreznost <https://www.politika.rs/scc/clanak/808617/na-putevima-ima-raskvasenog-snega-savetuje-se-opreznost> tags=[]
+- Pirotski ćilimi na listi svetske baštine <https://www.politika.rs/scc/clanak/808344/pirotski-cilimi-na-listi-svetske-bastine> tags=[]
+- Laku noć, prinče Mejna, kralju Nove Engleske <https://www.politika.rs/scc/clanak/808345/laku-noc-prince-mejna-kralju-nove-engleske> tags=[]
 
 ### RTS
-Categories: {"drustvo":7,"ekonomija":3,"hronika":2,"svet":1,"politika":6,"zivot":1}
+Categories: {"politika":5,"zivot":1,"region":1,"drustvo":6,"svet":2,"hronika":2,"ostalo":2,"ekonomija":1}
+Uncategorized sample:
+- Doživeti stotu: Priča Milosava Pantovića iz Mataruške Banje <https://www.rts.rs/vesti/srbija-danas/6098364/doziveti-stotu-prica-milosava-pantovica-iz-mataruske-banje.html> tags=["Srbija danas"]
+- Da li će upis pirotskog ćilima na Uneskovu listu učiniti ćilimarstvo isplativim zanatom? <https://www.rts.rs/vesti/srbija-danas/6098381/da-li-ce-upis-pirotskog-cilima-na-uneskovu-listu-uciniti-cilimarstvo-isplativim-zanatom-.html> tags=["Srbija danas"]
