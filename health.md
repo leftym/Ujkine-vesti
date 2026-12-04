@@ -1,97 +1,98 @@
 # Vesti health report
 
-Run: 2026-12-04T04:37:49.621Z  |  items: 286  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-04T23:02:42.648Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [B92] Feed links point to another website: 6 links to other websites dropped. The outlet may have moved domains (lib/sources.js).
-2. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: ujutru(1), minus(1), stepeni(1), tokom(1), oblacno(1), hladno(1), zaustavljene(1), bande(1). Add section names / keyword stems in lib/classify.js.
-3. **LOW** [B92] Possible ads NOT flagged: "Srebrna planina spremna za turiste: Prvo besplatno, a onda po poznatim cenama VIDEO"
+1. **MED** [B92] Feed links point to another website: 7 links to other websites dropped. The outlet may have moved domains (lib/sources.js).
+2. **MED** [Politika] 45% of stories are uncategorized ("Ostalo"). Common words in them: nafta(1), pojeftinila(1), odsto(1), vozaci(1), oprez(1), posebno(1), opasan(1), iznad(1). Add section names / keyword stems in lib/classify.js.
+3. **LOW** [B92] Possible ads NOT flagged: "EXPO 2027 na Zimskoj bajci: Besplatna školica klizanja, muzika i praznična zabava za celu porodicu"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 46 | 5.6h | 100% | 11% | 0 |
-| Nova.rs | yes | 50 | 5.1h | 100% | 4% | 0 |
-| B92 | yes | 80 | 5.6h | 95% | 1% | 0 |
+| N1 | yes | 47 | 0.0h | 100% | 13% | 3 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 4% | 0 |
+| B92 | yes | 80 | 0.1h | 95% | 1% | 0 |
 | Blic | yes | 70 | 0.1h | 100% | 1% | 0 |
-| Politika | yes | 20 | 3.2h | 100% | 30% | 0 |
-| RTS | yes | 20 | 6.1h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.8h | 100% | 45% | 0 |
+| RTS | yes | 20 | 1.9h | 100% | 10% | 0 |
 
 ## Front page right now
-1. [multi, 4 outlets, score 48.2] Penjaroja nakon velike pobede Partizana: "Kad je Virtus preokrenuo..."
-   - also (b92): Partizan preživeo dramu u Bolonji; Karlik čovek odluke; povreda Vildose; "Ne želim da budem mnogo srećan"
-   - also (b92): Partizan se kockao, pa srušio žilavi Virtus – svi strepe zbog Vildose VIDEO
-   - also (n1): Partizan pobedio Virtus u Bolonji
-   - also (nova): Velika pobeda Partizana u Bolonji: Crno-beli sjajnim trijumfom zatvorili kultnu dvoranu i lansirali se ka plej-ofu
-   - also (politika): Partizan trijumfovao u Bolonji
-   - also (nova): Emocije na vrhuncu: Danilović u kući slavnih, Bolonja se poklonila i sadašnjoj zvezdi Partizana FOTO
-2. [multi, 4 outlets, score 47.3] Šoškić: Odbor za finansije traži da Vlada skine s dnevnog reda prevremenu otplatu kredita UAE
-   - also (nova): Šoškić: Odbor za finansije uputio zahtev Macutu da se tačka o prevremenom vraćanju kreditu Emiratima skloni sa dnevnog reda
-   - also (n1): Šoškić: Odbor za finansije traži da Vlada skine s dnevnog reda prevremenu otplatu kredita UAE
-   - also (blic): Odbor za finansije traži da Vlada skine s dnevnog reda prevremenu otplatu kredita UAE: Šoškić pozvao Malog i Tabaković na sednicu
-3. [multi, 4 outlets, score 42.6] Rajfajzen banka upozorava klijente: U toku pokušaj prevare
-   - also (n1): Rajfajzen banka upozorava na SMS prevare
-   - also (blic): "U toku je pokušaj prevare!" Hitno upozorenje ove banke u Srbiji
-   - also (b92): Upozorenje BPŠ: Evo kako pokušavaju da vas prevare
-4. [multi, 3 outlets, score 36.9] Studentski pokret pozvao na privremenu obustavu zapošljavanja u javnom sektoru
-   - also (n1): Studentski pokret pozvao Komisiju Vlade Srbije: Obustaviti davanje saglasnosti do konstituisanja nove vlade
-   - also (blic): Studentski pokret traži obustavu novog zapošljavanja u državnim institucijama do formiranja nove Vlade Srbije
-5. [multi, 3 outlets, score 36.5] Vučić: "Doveli su nas u situaciju da ne učestvujemo na izborima"
-   - also (b92): Jednoglasno doneta odluka: SNS neće učestvovati na predsedničkim izborima FOTO/VIDEO
-   - also (rts): Glavni odbor SNS-a odlučio da stranka ne učestvuje na predsedničkim izborima
-   - also (b92): SNS donosi odluku o učešću na predsedničkim izborima – zakazana sednica Glavnog odbora
-   - also (nova): SNS usvojio Vučićev predlog da ne učestvuju na predsedničkim izborima
-6. [multi, 3 outlets, score 33.8] Dobrićev lakat i uzaludno Džeredovo veče – Fener prekinuo niz Zvezde; Šta je sa Monekeom?
-   - also (nova): Karter i Nvora tragičari, Zvezda doživela bolan poraz u Istanbulu
-   - also (n1): Zvezda izgubila u Istanbulu od Fenerbahčea
-7. [multi, 3 outlets, score 33.2] Mađarska spremna da obustavi uvoz ruskog gasa
-   - also (b92): Mađarska obustavlja uvoz ruskog gasa?
-   - also (n1): Mađarska planira da do novembra 2027. godine okonča uvoz ruskog gasa
-8. [multi, 3 outlets, score 32.7] Izborni štab Ivice Dačića: Potreban nam je mir u kući
-   - also (b92): Dačić: "Potreban nam je mir u kući da bismo bili jaki napolju"
-   - also (blic): Izborni štab Dačića: Potreban nam je mir u kući da bismo bili jaki napolju (Video)
-9. [multi, 3 outlets, score 32.6] Poslanici Studentske liste apelovali na studente da promene modalitet izbora premijera: Ovo je njihov predlog
-   - also (blic): Zvanično potvrđeno pisanje Blica: Traži se modalitet izbora premijera i ministara, predložen amandman da se uključe poslanici Studentske liste
-   - also (n1): Kuzmanović (Studentska lista): Traži se modalitet izbora ministara i premijera
-10. [multi, 3 outlets, score 32.4] EPS: Poskupljenje struje neophodno isključivo zbog rasta realnih i opravdanih troškova
-   - also (nova): Još jedno objašnjenje EPS-a: Poskupljenje struje traženo isključivo zbog rasta realnih troškova
-   - also (blic): Ponovo se glasio se EPS o poskupljenju struje: Evo šta traže od Vlade Srbije
+1. [multi, 4 outlets, score 49] Užice dobilo novu gradonačelnicu
+   - also (nova): Užice dobilo novu gradonačelnicu Vesnu Đurišić: Bivša odbojkašica izabrana iz drugog puta
+   - also (blic): Užice dobilo novu gradonačelnicu: Gradsko veće čini devet članova
+   - also (n1): Dok Srbija čeka novu Vladu, Topola dobila novu skupštinsku većinu i novog predsednika Skupštine opštine
+2. [multi, 4 outlets, score 47.6] EPS apeluje na štednju – potrošnja struje blizu rekordne
+   - also (politika): Upozorenje na prekomernu potrošnju struje
+   - also (nova): Važan apel EPS-a svima u Srbiji: Smanjite potrošnju struje
+   - also (n1): EPS uputio hitan apel: Zbog izuzetno povećane potrošnje, struju koristite odgovorno i racionalno
+3. [multi, 4 outlets, score 43.5] Stefančuk objavio da je s Čupićem razgovarao o evropskom partnerstvu
+   - also (nova): Čupić sa šefom Misije Saveta Evrope: Veoma smo posvećeni vrednosima demokratije, ljudskih prava i sloboda, kao i vladavini prava
+   - also (n1): Čupić sa šefom Misije Saveta Evrope u Beogradu o mogućnostima buduće saradnje
+   - also (blic): Čupić se sastao sa šefom misije Saveta Evrope, razgovarali o podršci reformskim procesima u Srbiji (VIDEO)
+4. [multi, 3 outlets, score 39] "Zatvoren deo auto-puta, policija preusmerava saobraćaj!" Haos zbog opasne pojave u smeru ka Beogradu, došlo do više udesa
+   - also (rts): Više udesa zbog poledice na auto-putu Beograd–Zagreb, kilometarske kolone ka Šidu
+   - also (nova): VIDEO Kolaps zbog leda na auto-putu, više saobraćajnih nesreća: Građani se klizaju po kolovozu, kolone na sve strane
+5. [multi, 3 outlets, score 38.5] Dačić predaje kandidaturu
+   - also (n1): Ko ima šanse da skupi potpise za predsedničku kandidaturu?
+   - also (nova): Ivica Dačić sutra predaje potpise za kandidaturu na predstojećim predsedničkim izborima
+   - also (n1): Ističe rok za kandidovanje za predsedničke izbore, a u žrebu za dodelu rednog broja trenutno - samo jedno ime
+6. [multi, 3 outlets, score 37.4] Srbija ispustila pobedu protiv Slovačke
+   - also (b92): Srbija ispustila pobedu, a selektorka ponosna
+   - also (nova): Srbija ispustila pobedu, ovo će boleti: Loše poluvreme presudilo meč
+7. [multi, 3 outlets, score 34.8] Poštanska štedionica pozdravila odluku Vlade o dokapitalizaciji
+   - also (rts): Poštanska štedionica: Dokapitalizacijom do jačanja finansijske stabilnosti i razvojnih kapaciteta
+   - also (b92): Vlada donela odluku o dokapitalizaciji Poštanske štedionice; Banka se oglasila tim povodom
+8. [multi, 2 outlets, score 28.7] Zemljotres pogodio Crnu Goru; Tlo se zatreslo kod Nikšića MAPA
+   - also (blic): Zemljotres pogodio Crnu Goru! Treslo se u blizini ovog grada
+9. [multi, 2 outlets, score 27.9] Prve reči selektorke Srbije posle remija na Evropskom prvenstvu
+   - also (b92): Srbiji samo bod na startu Evropskog prvenstva
+10. [multi, 2 outlets, score 27.4] Švajcarska policija traži pomoć javnosti u identifikaciji mumije alpiniste nađene u glečeru
+   - also (nova): Švajcarska policija traži pomoć javnosti u identifikaciji mumije alpiniste nađene u glečeru
 
 ## Details
 ### N1
-Categories: {"svet":9,"region":4,"zivot":5,"sport":5,"drustvo":1,"politika":5,"ostalo":5,"hronika":1,"kultura":3,"ekonomija":7,"zdravlje":1}
+Categories: {"drustvo":3,"svet":9,"zivot":4,"politika":9,"ostalo":6,"ekonomija":4,"sport":2,"region":3,"zdravlje":2,"kultura":1,"hronika":4}
+Flagged:
+- (self) "Pick and roll" sa Mićom Berićem na N1 <https://n1info.rs/najave-emisija/pick-and-roll-sa-micom-bericem-na-n1/>
+- (self) Crvena linija o građevinskoj bezbednosti javnih objekata u zemljama regiona <https://n1info.rs/najave-emisija/crvena-linija-o-gradjevinskoj-bezbednosti-javnih-objekata-u-zemljama-regiona/>
+- (self) Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
 Uncategorized sample:
-- Radnici RTS: Obavešteni smo da neće biti "Dnevnika 3", Uskoković se nije zaključao u kancelariji <https://n1info.rs/vesti/radnici-rts-obavesteni-smo-da-nece-biti-dnevnika-3-uskokovic-se-nije-zakljucao-u-kancelariji/> tags=["Vesti","javni servis","radio-televizija srbije","rts","borivoje uskoković"]
-- Spor u RTS-u: Pravnici javnog servisa dovode u pitanje ovlašćenja Jovanovića da smenjuje i postavlja v.d. glavnog urednika <https://n1info.rs/vesti/spor-u-rts-u-pravnici-javnog-servisa-dovode-u-pitanje-ovlascenja-jovanovica-da-smenjuje-i-postavlja-vd-glavnog-urednika/> tags=["Vesti","radio televizija srbije","dejan jovanović","rts","javni servis","milan srdić"]
-- Goreo kiosk brze hrane na Novom Beogradu <https://n1info.rs/vesti/goreo-kiosk-brze-hrane-na-novom-beogradu/> tags=["Vesti","požari","požar","novi beograd","brza hrana"]
-- Dnevnik u 19 (2.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-2122026/> tags=["Dnevnik","dnevnik","vesti","video","dnevnik u 19"]
-- Novinari N1 Sara Sekulić i Miloš Zekić dobitnici pohvale na konkursu za Godišnju nagradu "Marina Kovačev" <https://n1info.rs/vesti/novinari-n1-sara-sekulic-i-milos-zekic-dobitnici-pohvale-na-konkursu-za-godisnju-nagradu-marina-kovacev/> tags=["Vesti","miloš zekić","marina kovačev","sara sekulić","pohvala","nagrada"]
+- Bačen Molotovljev koktel, izgorele prostorije Radnika iz Surdulice <https://n1info.rs/vesti/bacen-molotovljev-koktel-izgorele-prostorije-radnika-iz-surdulice/> tags=["Vesti","molotovljev koktel"]
+- Advokat RTS-a: Odluka o imenovanju Srdića za v. d. glavnog urednika obavezujuća za zaposlene <https://n1info.rs/vesti/advokat-rts-a-odluka-o-imenovanju-srdica-za-v-d-glavnog-urednika-obavezujuca-za-zaposlene/> tags=["Vesti","borivoje uskoković","milan srdić","rts","radio-televizija srbije"]
+- Više od 400 radnika Elektrodistribucije Srbije ostalo bez posla: Radili "na lizing" 10 godina <https://n1info.rs/vesti/elektrodistribucija-cacak-eds-ugovori/> tags=["Vesti","zapošljavanje","milena lazić","čačak","ugovori","eds"]
+- Crvena linija o građevinskoj bezbednosti javnih objekata u zemljama regiona <https://n1info.rs/najave-emisija/crvena-linija-o-gradjevinskoj-bezbednosti-javnih-objekata-u-zemljama-regiona/> tags=["Najave emisija","crvena linija"]
+- Dnevnik u 19 (3.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-3122026/> tags=["Dnevnik","dnevnik u 19","vesti","dnevnik","video"]
+- Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/> tags=["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
 
 ### Nova.rs
-Categories: {"sport":15,"zivot":2,"zabava":11,"politika":8,"svet":2,"drustvo":5,"hronika":3,"ostalo":2,"ekonomija":2}
+Categories: {"zabava":9,"hronika":4,"sport":15,"drustvo":7,"zivot":2,"politika":5,"ekonomija":1,"svet":4,"ostalo":2,"kultura":1}
 Uncategorized sample:
-- Dnevnik - Cela emisija - 2.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-2-122026/> tags=["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 2.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-2122026/> tags=["Emisije","među nama cela emisija"]
+- Dnevnik - Cela emisija - 3.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-3122026/> tags=["Emisije","dnevnik cela emisija"]
+- Među nama - Cela emisija - 3.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-3122026/> tags=["Emisije","među nama cela emisija"]
 
 ### B92
-Categories: {"ostalo":1,"sport":16,"svet":14,"zivot":15,"politika":8,"ekonomija":12,"zabava":5,"kultura":3,"zdravlje":3,"drustvo":2,"tehnologija":1}
+Categories: {"sport":15,"politika":4,"svet":13,"zivot":15,"drustvo":3,"ekonomija":10,"zabava":4,"region":2,"ostalo":1,"zdravlje":4,"hronika":4,"kultura":3,"tehnologija":2}
 Uncategorized sample:
-- Na današnji dan, 4. decembar <https://www.b92.net/info/razno/290468/na-danasnji-dan-4-decembar/vest> tags=["Najnovije"]
+- Novine: "Minimalna zarada biće veća od 1. januara"; "Četiri imena u trci za mandatara" <https://www.b92.net/info/razno/290768/novine-minimalna-zarada-bice-veca-od-1-januara-cetiri-imena-u-trci-za-mandatara/vest> tags=["Info"]
 
 ### Blic
-Categories: {"politika":12,"zivot":10,"svet":9,"ekonomija":11,"drustvo":3,"hronika":7,"zabava":16,"ostalo":1,"zdravlje":1}
+Categories: {"hronika":4,"zivot":6,"zabava":24,"svet":8,"ekonomija":4,"drustvo":10,"politika":12,"zdravlje":1,"ostalo":1}
 Uncategorized sample:
-- Osvanula čitulja za Bafeta u Srbiji: "Nek ti je laka zemlja, čika Vorene" <https://www.blic.rs/vesti/citulja-za-vorena-bafeta-u-srbiji-nek-ti-je-laka-zemlja/18n67x2> tags=[]
+- Najskuplje božićne jelke na svetu. Dve su bile ukrašene nakitom i dijamantima, cena treće se menjala svakog dana <https://www.blic.rs/good-life/enterijer-i-dizajn/najskuplja-bozicna-jelka-sveta-luksuz-iz-abu-dabija-i-marbelle/k8ernc1> tags=[]
 
 ### Politika
-Categories: {"ostalo":6,"svet":9,"politika":2,"sport":2,"hronika":1}
+Categories: {"svet":4,"ostalo":9,"sport":2,"politika":3,"hronika":2}
 Uncategorized sample:
-- Ujutru i do minus 14 stepeni, tokom dana oblačno i hladno <https://www.politika.rs/scc/clanak/808708/ujutru-i-do-minus-14-stepeni-tokom-dana-oblacno-i-hladno> tags=[]
-- Zaustavljene bande na Haitiju <https://www.politika.rs/scc/clanak/808704/zaustavljene-bande-na-haitiju> tags=[]
-- Dmitrijev: Privođenje ruskog novinara u SAD je provokacija <https://www.politika.rs/scc/clanak/808696/dmitrijev-privodenje-ruskog-novinara-u-sad-je-provokacija> tags=[]
-- Haos na RTS-u, otkazan Dnevnik 3 <https://www.politika.rs/scc/clanak/808683/haos-na-rts-u-otkazan-dnevnik-3> tags=[]
-- Hipersonični avion na vodonik trebalo bi da dostigne blizu 15.000 kilometara na čas <https://www.politika.rs/scc/clanak/808676/hipersonicni-avion-na-vodonik-trebalo-bi-da-dostigne-blizu-15-000-kilometara-na-cas> tags=[]
-- Gvatemala: otkriće kraljevske grobnice civilizacije Maja <https://www.politika.rs/scc/clanak/808678/gvatemala-otkrice-kraljevske-grobnice-civilizacije-maja> tags=[]
+- Nafta pojeftinila više od dva odsto <https://www.politika.rs/scc/clanak/808980/nafta-pojeftinila-vise-od-dva-odsto> tags=[]
+- Vozači, oprez – posebno opasan crni led <https://www.politika.rs/scc/clanak/808972/vozaci-oprez-posebno-opasan-crni-led> tags=[]
+- Iznad Havane bacani antivladini leci <https://www.politika.rs/scc/clanak/808964/iznad-havane-bacani-antivladini-leci> tags=[]
+- Vatrena stihija opustošila FK Radnik <https://www.politika.rs/scc/clanak/808958/vatrena-stihija-opustosila-fk-radnik> tags=[]
+- Upozorenje na prekomernu potrošnju struje <https://www.politika.rs/scc/clanak/808954/upozorenje-na-prekomernu-potrosnju-struje> tags=[]
+- Potonuo čamac sa migrantima kod obale Tunisa <https://www.politika.rs/scc/clanak/808953/potonuo-camac-sa-migrantima-kod-obale-tunisa> tags=[]
 
 ### RTS
-Categories: {"drustvo":9,"politika":6,"ekonomija":2,"zivot":1,"region":1,"svet":1}
+Categories: {"drustvo":5,"hronika":4,"ekonomija":6,"politika":2,"zivot":1,"ostalo":2}
+Uncategorized sample:
+- Radomir Saičić počeo predsedničku kampanju iz Zrenjanina <https://www.rts.rs/vesti/predsednicki-izbori-2026/6099451/saicic-predsednicka-kampanja-zrenjanin.html> tags=["Predsednički izbori 2026"]
+- Kako se ovih dana živi na Pešterskoj visoravni gde su temperature i niže od minus dvadeset stepeni? <https://www.rts.rs/vesti/srbija-danas/6099349/kako-se-ovih-dana-zivi-na-pesterskoj-visoravni-gde-su-temperature-i-nize-od-minus-dvadeset-stepeni.html> tags=["Srbija danas"]
