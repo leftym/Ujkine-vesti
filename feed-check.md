@@ -1,101 +1,91 @@
 # Feed check
 
-Run: 2026-12-03T17:56:13.951Z
+Run: 2026-12-04T04:37:22.529Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 46 | https://n1info.rs/feed/ | 46 | 3 |
-| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 2 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +74) | 76 | 0 |
-| Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 1 |
+| N1 | yes | 46 | https://n1info.rs/feed/ | 46 | 0 |
+| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +82) | 76 | 0 |
+| Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"ostalo":10,"politika":7,"hronika":10,"svet":5,"ekonomija":7,"zivot":2,"region":3,"drustvo":2}
-- [ostalo / AD:self] Gledajte UŽIVO Dnevnik u 19h
-- [ostalo] Tema jutra: (Ne)opravdan zahtev za poskupljenje struje?
-- [politika] Glavni odbor SNS jednoglasno odlučio da ova stranka neće učestvovati na predsedničkim izborima
-- [politika] Press: Dragan Delić (3.12.2026)
-- [hronika] Cvijić otkriva kako su Lončar i Radoičić tajno lečili ranjenika iz Banjske 2023. u UKCS
-- [svet] Tri Britanca optužena za pokušaj ulaska u vojnu fabriku koja proizvodi delove oružja za Ukrajinu
-  - flagged (self): Gledajte UŽIVO Dnevnik u 19h https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/
-  - flagged (self): Dan uživo: Tajno lečenje ranjenika iz Banjske https://n1info.rs/najave-emisija/dan-uzivo-cetvrtak-od-1630-tajno-lecenje-ranjenika-iz-banjske/
-  - flagged (self): N1 Studio Live: Izborna ponuda https://n1info.rs/najave-emisija/n1-studio-live-izborna-ponuda/
+Categories: {"svet":9,"region":4,"zivot":5,"sport":5,"drustvo":1,"politika":5,"ostalo":5,"hronika":1,"kultura":3,"ekonomija":7,"zdravlje":1}
+- [svet] Ukrajinske vlasti: Unapređenja ruskih sistema za navigaciju dronova olakšavaju napade na Kijev
+- [region] Ujedinjene nacije duboko zabrinute što je Kosovo dva člana osoblja UN proglasilo nepoželjnim
+- [zivot] Nik Kejv otkrio zašto je odbio da učestvuje na albumu posvećenom Šejnu Mekgovanu
+- [svet] Ukrajinska policija: Rusija vrbuje tinejdžerke da truju ukrajinske vojnike
+- [sport] Partizan pobedio Virtus u Bolonji
+- [drustvo] Studentski pokret pozvao Komisiju Vlade Srbije: Obustaviti davanje saglasnosti do konstituisanja nove vlade
 
 Uncategorized sample (for tuning):
-- Gledajte UŽIVO Dnevnik u 19h | https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/ | tags: ["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
-- Tema jutra: (Ne)opravdan zahtev za poskupljenje struje? | https://n1info.rs/video/novi-dan/tema-jutra-neopravdan-zahtev-za-poskupljenje-struje/ | tags: ["Novi dan","video","novi dan","dušan vasiljević","tema jutra"]
-- Vozač kamiona pod dejstvom alhohola i bez dozvole napravio više prekršaja na Gradini | https://n1info.rs/vesti/vozac-kamiona-pod-dejstvom-alhohola-i-bez-dozvole-napravio-vise-prekrsaja-na-gradini/ | tags: ["Vesti","policija","gradina","prekršaji"]
-- Urednik Žig info: Informacija od javnog značaja nema cenu - ali sve nas to košta, a ljudi navikli da je sve besplatno | https://n1info.rs/vesti/zeljko-matorcevic-zig-info-informacija-od-javnog-znacaja-nema-cenu/ | tags: ["Vesti","mediji","žig info","željko matorčević","milan jovanović","novinari"]
-- Gradski štab za vanredne situacije: Iz Smedereva od 25. novembra odneto 650 tona smeća | https://n1info.rs/vesti/gradski-stab-za-vanredne-situacije-iz-smedereva-od-25-novembra-odneto-650-tona-smeca/ | tags: ["Vesti","smeće","smederevo","deponija"]
-- Maletić: TOK ima sve podatke o fondu Vista Rica, VJT je sve vreme tu da štiti sistem | https://n1info.rs/vesti/maletic-tok-ima-sve-podatke-o-fondu-vista-rica-vjt-je-sve-vreme-tu-da-stiti-sistem/ | tags: ["Vesti","danijela maletić","tatjana vukić","uprava za sprečavanje pranja novca","nenad stefanović","vista rica"]
-- Dan uživo (2.12.2026) | https://n1info.rs/video/dan-uzivo/dan-uzivo-2122026/ | tags: ["Dan uživo","emisija","dan uživo","video"]
-- Crta tužila izdavača Informera zbog korišćenja naziva emisije Da se ne lažemo | https://n1info.rs/vesti/crta-tuzila-izdavaca-informera-zbog-koriscenja-naziva-emisije-da-se-ne-lazemo/ | tags: ["Vesti","informer","crta","tužba","emisija"]
+- Radnici RTS: Obavešteni smo da neće biti "Dnevnika 3", Uskoković se nije zaključao u kancelariji | https://n1info.rs/vesti/radnici-rts-obavesteni-smo-da-nece-biti-dnevnika-3-uskokovic-se-nije-zakljucao-u-kancelariji/ | tags: ["Vesti","javni servis","radio-televizija srbije","rts","borivoje uskoković"]
+- Spor u RTS-u: Pravnici javnog servisa dovode u pitanje ovlašćenja Jovanovića da smenjuje i postavlja v.d. glavnog urednika | https://n1info.rs/vesti/spor-u-rts-u-pravnici-javnog-servisa-dovode-u-pitanje-ovlascenja-jovanovica-da-smenjuje-i-postavlja-vd-glavnog-urednika/ | tags: ["Vesti","radio televizija srbije","dejan jovanović","rts","javni servis","milan srdić"]
+- Goreo kiosk brze hrane na Novom Beogradu | https://n1info.rs/vesti/goreo-kiosk-brze-hrane-na-novom-beogradu/ | tags: ["Vesti","požari","požar","novi beograd","brza hrana"]
+- Dnevnik u 19 (2.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-2122026/ | tags: ["Dnevnik","dnevnik","vesti","video","dnevnik u 19"]
+- Novinari N1 Sara Sekulić i Miloš Zekić dobitnici pohvale na konkursu za Godišnju nagradu "Marina Kovačev" | https://n1info.rs/vesti/novinari-n1-sara-sekulic-i-milos-zekic-dobitnici-pohvale-na-konkursu-za-godisnju-nagradu-marina-kovacev/ | tags: ["Vesti","miloš zekić","marina kovačev","sara sekulić","pohvala","nagrada"]
 
 ## Nova.rs
-Categories: {"politika":3,"sport":12,"zabava":6,"hronika":8,"kultura":5,"drustvo":8,"ekonomija":2,"svet":6}
-- [politika] SNS usvojio Vučićev predlog da ne učestvuju na predsedničkim izborima
-- [sport] Oslabljena Zvezda igra za novu veliku pobedu na teškom gostovanju
-- [zabava] Malo ko zna koje je pravo ime Ilde Šaulić: Dobila ga je po Šabanovoj majci
-- [politika] Vučić: Mislim da nema nikakvog smisla da idemo na predsedničke izbore
-- [hronika] Više javno tužilaštvo u Beogradu ponovo koči istrage koje ne odgovaraju bivšem režimu: Tražili hitno izjašnjenje, a kada su dobili 67 mejlova, poručili da je - radno vreme završeno
-- [kultura] Bogat decembarski i januarski program u Cetinjskoj 15
-  - flagged (promo): Završena raspodela vaučera za decu predškolskim ustanovama, osnovnim i srednjim školama u Beogradu https://nova.rs/vesti/drustvo/zavrsena-raspodela-vaucera-za-decu-u-vrticima-i-skolama/
-  - flagged (sponsored): AikBank banka godine u Srbiji u 2026. godini https://nova.rs/vesti/biznis/aikbank-banka-godine-u-srbiji-u-2026-godini/
+Categories: {"sport":15,"zivot":2,"zabava":11,"politika":8,"svet":2,"drustvo":5,"hronika":3,"ostalo":2,"ekonomija":2}
+- [sport] Penjaroja nakon velike pobede Partizana: "Kad je Virtus preokrenuo..."
+- [zivot] Hladno jutro, magla u pojedinim delovima Srbije, najviša temperatura do dva stepena
+- [sport] Navaro posle poraza od Fenerbahčea: "Da smo donosili bolje odluke..."
+- [zabava] "Mislila sam da sam ja kriva za njihov rastanak": Otac Eve Ras je porodicu napustio zbog muškarca
+- [sport] Real bolji od Barselone u evroligaškom spektaklu
+- [zabava] "Spavala sam u parku i u šest ujutru otišla na posao": Džodi Foster o početku karijere i starenju
+
+Uncategorized sample (for tuning):
+- Dnevnik - Cela emisija - 2.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-2-122026/ | tags: ["Emisije","dnevnik cela emisija"]
+- Među nama - Cela emisija - 2.12.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-2122026/ | tags: ["Emisije","među nama cela emisija"]
 
 ## B92
-Categories: {"ekonomija":10,"zivot":22,"svet":14,"sport":12,"politika":6,"region":3,"kultura":2,"zabava":2,"ostalo":1,"zdravlje":2,"drustvo":3,"hronika":1,"tehnologija":2}
-- [ekonomija] Da li AI otima ljudima poslove? Jedna grupa radnika posebno ugrožena
-- [zivot] U srpskom Sibiru izmereno više od minus 20: Meštani otkrivaju kako izgleda život u najhladnijem mestu u Srbiji
-- [zivot] Srebrna planina spremna za turiste: Prvo besplatno, a onda po poznatim cenama VIDEO
-- [svet] Šire se snimci strašnog napada Kijev; Sve više mrtvih; Moskva besna na Berlin FOTO/VIDEO
-- [sport] Kraj pauze – Zvezda igra!
-- [sport] Saigrač pohvalio, pa kritikovao Stankovića: "Mora da bude brži"
+Categories: {"ostalo":1,"sport":16,"svet":14,"zivot":15,"politika":8,"ekonomija":12,"zabava":5,"kultura":3,"zdravlje":3,"drustvo":2,"tehnologija":1}
+- [ostalo] Na današnji dan, 4. decembar
+- [sport] Partizan preživeo dramu u Bolonji; Karlik čovek odluke; povreda Vildose; "Ne želim da budem mnogo srećan"
+- [svet] Rat – dan 1.743: Rusi napali tržni centar u Kijevu; Tenzije na relaciji Moskva – Berlin FOTO/VIDEO
+- [zivot] Kopaonik otvara zimsku sezonu: Evo koje staze i žičare rade
+- [sport] Savić pred Novi Pazar: "Možda im je lakše da igraju na strani"
+- [svet] Kim je napustio Kinu
 
 Uncategorized sample (for tuning):
-- Orhideje u decembru traže posebnu pažnju: Pratite ovih pet pravila za njihovu negu | https://superzena.b92.net/dom-i-porodica/uredjenje-doma/290351/5-pravila-za-negu-orhideja-tokom-decembra-meseca/vest | tags: []
+- Na današnji dan, 4. decembar | https://www.b92.net/info/razno/290468/na-danasnji-dan-4-decembar/vest | tags: ["Najnovije"]
 
 ## Blic
-Categories: {"ekonomija":13,"zabava":14,"politika":7,"zivot":9,"hronika":8,"drustvo":3,"svet":6,"kultura":6,"tehnologija":3,"ostalo":1}
-- [ekonomija] Ugovorna privredna taksi komora Srbije: "Svima nama je zajednički interes da se taksi delatnost definitivno uredi"
-- [zabava] "LEPA, PRIRODNA I NE FOLIRA SE" Sloba Radanović javno priznao koja pevačica je za njega prava lepotica - izdvojio nju i poznatu glumicu
-- [politika] (Video) SNS donela odluku o učešću na predsedničkim izborima: Svi članovi na sednici Glavnog odbora bili protiv, Vučić: "Moj predlog će biti da ne podržimo nijednog kandidata"
-- [zivot] Ćutljivi ljudi u društvu imaju jednu moćnu osobinu: Psihologija otkriva da njihov mozak radi potpuno drugačije
-- [hronika] Bačena bomba na restoran: Popucali prozori, ispred vrata rupa, nema povređenih (Foto)
-- [hronika] Ako ga vidite ne prilazite mu, ali odmah zovite policiju; za informacije o njemu sledi nagrada od 20.000 evra! Evropol izdao hitno saopštenje o Zviceru: Opasan je i naoružan
-  - flagged (promo): Grad završio podelu vaučera od 10.000 dinara: Evo gde i do kada možete da ih iskoristite https://www.blic.rs/vesti/beograd/grad-zavrsio-podelu-vaucera-od-10000-dinara-evo-gde-i-do-kada-mozete-da-ih/jx6r6b5
+Categories: {"zivot":10,"svet":9,"ekonomija":11,"drustvo":3,"hronika":7,"politika":12,"zabava":16,"ostalo":1,"zdravlje":1}
+- [zivot] Temperatura do daljeg ne prelazi nulu! Prva polovina decembra u debelom minusu, ledeni dani stežu li stežu, a Ristić upozorava i na novi sneg za vikend
+- [svet] Uzbuna na istočnom krilu NATO, evropska zemlja ŠALJE VOJSKU na granicu! Svet je upravo postao OPASNIJE MESTO
+- [ekonomija] Doček Nove godine 2027. na Zlatiboru: Koliko koštaju hoteli, apartmani, svečane večere i gde je najpovoljnije
+- [drustvo] Vozačima u delu Srbije se zaledio dizel, kako da znate da se to desilo: Auto će imati ova 4 simptoma, evo šta nikako ne treba da radite
+- [zivot] Srbi masovno idu u Beč na doček Nove godine, a ovo je detaljna prognoza za praznične dane: Da li će 31. decembar biti najhladniji dan u godini?
+- [ekonomija] Talog od kafe zamena za grejanje: Evo kako od otpada iz šoljice nastaju pelet i briketi
 
 Uncategorized sample (for tuning):
-- Električni 718 Boxster: Da li Porsche može zadržati svoj legendarni karakter? | https://www.blic.rs/good-life/automobili-i-jahte/porsche-718-boxster-stize-2027-prvi-potpuno-elektricni-sportski-model/34zdhep | tags: []
+- Osvanula čitulja za Bafeta u Srbiji: "Nek ti je laka zemlja, čika Vorene" | https://www.blic.rs/vesti/citulja-za-vorena-bafeta-u-srbiji-nek-ti-je-laka-zemlja/18n67x2 | tags: []
 
 ## Politika
-Categories: {"svet":7,"ostalo":7,"region":2,"politika":2,"sport":1,"hronika":1}
-- [svet] Tramp tvrdi da je zbog političkog uticaja Norveške ostao bez Nobelove nagrade za mir
-- [ostalo] Kultura briše razlike
-- [svet] Kina predstavila novu izvoznu verziju lovca „Čengdu J-10“
-- [svet] Optužnica za trojicu Britanaca zbog pokušaja da uđu u vojnu fabriku
-- [region] Hrvatska neće morati da prima migrante iz drugih članica EU
-- [politika] Vučić na sednici GO SNS: Moj poziv svima vama je da ne učestvujemo na predsedničkim izborima
+Categories: {"ostalo":6,"svet":9,"politika":2,"sport":2,"hronika":1}
+- [ostalo] Ujutru i do minus 14 stepeni, tokom dana oblačno i hladno
+- [ostalo] Zaustavljene bande na Haitiju
+- [svet] Međunarodne stabilizacione snage u Gazi
+- [svet] Nemačka ubrzava isporuke raketa Ukrajini nakon što su ruski dronovi oštetili ambasadu
+- [ostalo] Dmitrijev: Privođenje ruskog novinara u SAD je provokacija
+- [politika] Ajzenkotov Jašar se dogovorio o budućoj vladi
 
 Uncategorized sample (for tuning):
-- Kultura briše razlike | https://www.politika.rs/scc/clanak/808339/kultura-brise-razlike | tags: []
-- Vozač kamiona bez dozvole i u alkoholisanom stanju napravio više prekršaja na Gradini | https://www.politika.rs/scc/clanak/808621/vozac-kamiona-bez-dozvole-i-u-alkoholisanom-stanju-napravio-vise-prekrsaja-na-gradini | tags: []
-- Kokan Mladenović režira „Mefista” u JDP-u | https://www.politika.rs/scc/clanak/808337/kokan-mladenovic-rezira-mefista-u-jdp-u | tags: []
-- Na putevima ima raskvašenog snega, savetuje se opreznost | https://www.politika.rs/scc/clanak/808617/na-putevima-ima-raskvasenog-snega-savetuje-se-opreznost | tags: []
-- Pirotski ćilimi na listi svetske baštine | https://www.politika.rs/scc/clanak/808344/pirotski-cilimi-na-listi-svetske-bastine | tags: []
-- Laku noć, prinče Mejna, kralju Nove Engleske | https://www.politika.rs/scc/clanak/808345/laku-noc-prince-mejna-kralju-nove-engleske | tags: []
-- Kušner podneo tužbu zbog optužbi da je nezakonito raspolagao sa dve milijarde dolara na tajnim računima | https://www.politika.rs/scc/clanak/808612/kusner-podneo-tuzbu-zbog-optuzbi-da-je-nezakonito-raspolagao-sa-dve-milijarde-dolara-na-tajnim-racunima | tags: []
+- Ujutru i do minus 14 stepeni, tokom dana oblačno i hladno | https://www.politika.rs/scc/clanak/808708/ujutru-i-do-minus-14-stepeni-tokom-dana-oblacno-i-hladno | tags: []
+- Zaustavljene bande na Haitiju | https://www.politika.rs/scc/clanak/808704/zaustavljene-bande-na-haitiju | tags: []
+- Dmitrijev: Privođenje ruskog novinara u SAD je provokacija | https://www.politika.rs/scc/clanak/808696/dmitrijev-privodenje-ruskog-novinara-u-sad-je-provokacija | tags: []
+- Haos na RTS-u, otkazan Dnevnik 3 | https://www.politika.rs/scc/clanak/808683/haos-na-rts-u-otkazan-dnevnik-3 | tags: []
+- Hipersonični avion na vodonik trebalo bi da dostigne blizu 15.000 kilometara na čas | https://www.politika.rs/scc/clanak/808676/hipersonicni-avion-na-vodonik-trebalo-bi-da-dostigne-blizu-15-000-kilometara-na-cas | tags: []
+- Gvatemala: otkriće kraljevske grobnice civilizacije Maja | https://www.politika.rs/scc/clanak/808678/gvatemala-otkrice-kraljevske-grobnice-civilizacije-maja | tags: []
 
 ## RTS
-Categories: {"politika":5,"zivot":1,"region":1,"drustvo":6,"svet":2,"hronika":2,"ostalo":2,"ekonomija":1}
-- [politika] Glavni odbor SNS-a odlučio da stranka ne učestvuje na predsedničkim izborima
-- [zivot] Vremenska prognoza 4. decembar 2026.
-- [politika] Izborni štab Ivice Dačića: Potreban nam je mir u kući
-- [region] Filipče: Ministar Ivan Stoilković povezan sa obaveštajnom službom Srbije
-- [drustvo] Pukla vodovodna cev u Vitanovačkoj ulici u Beogradu – ogromna rupa na kolovozu, poplavljeni podrumi
-- [drustvo] Beoeko: Vazduh u Beogradu danas popodne zagađen
-
-Uncategorized sample (for tuning):
-- Doživeti stotu: Priča Milosava Pantovića iz Mataruške Banje | https://www.rts.rs/vesti/srbija-danas/6098364/doziveti-stotu-prica-milosava-pantovica-iz-mataruske-banje.html | tags: ["Srbija danas"]
-- Da li će upis pirotskog ćilima na Uneskovu listu učiniti ćilimarstvo isplativim zanatom? | https://www.rts.rs/vesti/srbija-danas/6098381/da-li-ce-upis-pirotskog-cilima-na-uneskovu-listu-uciniti-cilimarstvo-isplativim-zanatom-.html | tags: ["Srbija danas"]
+Categories: {"drustvo":9,"politika":6,"ekonomija":2,"zivot":1,"region":1,"svet":1}
+- [drustvo] Kad naplata duga ugrozi jedini dom – mogu li izvršitelji da odlože iseljenje i šta bi Studentska lista promenila
+- [politika] Šoškić: Odbor za finansije traži da Vlada skine s dnevnog reda prevremenu otplatu kredita UAE
+- [politika] Studentski pokret pozvao na privremenu obustavu zapošljavanja u javnom sektoru
+- [drustvo] Saopštenje ekipe Dnevnika 3 i v. d. glavnog urednika Borivoja Uskokovića
+- [politika] Konstituisan Savet bunjevačke nacionalne manjine
+- [drustvo] Prava na papiru, prepreke u svakodnevici – sa kojim se problemima suočavaju osobe s invaliditetom
