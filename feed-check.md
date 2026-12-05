@@ -1,101 +1,104 @@
 # Feed check
 
-Run: 2026-12-04T23:02:14.985Z
+Run: 2026-12-05T12:18:14.494Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 3 |
-| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +82) | 76 | 0 |
+| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 1 |
+| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 1 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +76) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"drustvo":3,"svet":9,"zivot":4,"politika":9,"ostalo":6,"ekonomija":4,"sport":2,"region":3,"zdravlje":2,"kultura":1,"hronika":4}
-- [drustvo] Studenti i za vikend obilaze Srbiju, predsednički izbori su na pomolu
-- [svet] Penzionisani izraelski generali štite Palestince na Zapadnoj obali: "Kad me unuk bude pitao gde sam bio, hoću da ga gledam u oči"
-- [zivot] Tvorac Dosijea X potvrdio da radi na povratku kultne serije Milenijum
-- [svet] Švajcarska policija traži pomoć javnosti u identifikaciji mumije alpiniste nađene u glečeru
-- [politika] Ko ima šanse da skupi potpise za predsedničku kandidaturu?
-- [ostalo] Bačen Molotovljev koktel, izgorele prostorije Radnika iz Surdulice
-  - flagged (self): "Pick and roll" sa Mićom Berićem na N1 https://n1info.rs/najave-emisija/pick-and-roll-sa-micom-bericem-na-n1/
-  - flagged (self): Crvena linija o građevinskoj bezbednosti javnih objekata u zemljama regiona https://n1info.rs/najave-emisija/crvena-linija-o-gradjevinskoj-bezbednosti-javnih-objekata-u-zemljama-regiona/
-  - flagged (self): Gledajte Dnevnik u 19h https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/
+Categories: {"politika":10,"svet":11,"ostalo":12,"zivot":4,"drustvo":3,"kultura":1,"hronika":5,"ekonomija":1}
+- [politika] Ivica Dačić predaje RIK-u potpise za kandidaturu na predsedničkim izborima
+- [svet] Separatisti u Pakistanu napali rudare, ima mrtvih i otetih
+- [politika] Krstić za N1: Bot centar u vojnom objektu postoji, ispitaćemo šta su radile BIA i VBA
+- [politika] Kritike zbog stanja u gradu: "Beograd okovan ledom zbog totalnog kolapsa i nemara Šapićeve gradske uprave"
+- [ostalo] Bjelica: Fiksacija pacijenata samo kada postoji opasnost, bez dovoljno obučenih zaposlenih procedure su prazna priča
+- [politika] Đukanović: SNS izbore ne bojkotuje, nego ignoriše - voleo bih da budu potpuno delegitimisani
+  - flagged (self): Novi dan: Kontrola službi bezbednosti https://n1info.rs/najave-emisija/novi-dan-kontrola-sluzbi-bezbednosti/
 
 Uncategorized sample (for tuning):
-- Bačen Molotovljev koktel, izgorele prostorije Radnika iz Surdulice | https://n1info.rs/vesti/bacen-molotovljev-koktel-izgorele-prostorije-radnika-iz-surdulice/ | tags: ["Vesti","molotovljev koktel"]
-- Advokat RTS-a: Odluka o imenovanju Srdića za v. d. glavnog urednika obavezujuća za zaposlene | https://n1info.rs/vesti/advokat-rts-a-odluka-o-imenovanju-srdica-za-v-d-glavnog-urednika-obavezujuca-za-zaposlene/ | tags: ["Vesti","borivoje uskoković","milan srdić","rts","radio-televizija srbije"]
-- Više od 400 radnika Elektrodistribucije Srbije ostalo bez posla: Radili "na lizing" 10 godina | https://n1info.rs/vesti/elektrodistribucija-cacak-eds-ugovori/ | tags: ["Vesti","zapošljavanje","milena lazić","čačak","ugovori","eds"]
-- Crvena linija o građevinskoj bezbednosti javnih objekata u zemljama regiona | https://n1info.rs/najave-emisija/crvena-linija-o-gradjevinskoj-bezbednosti-javnih-objekata-u-zemljama-regiona/ | tags: ["Najave emisija","crvena linija"]
-- Dnevnik u 19 (3.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-3122026/ | tags: ["Dnevnik","dnevnik u 19","vesti","dnevnik","video"]
-- Gledajte Dnevnik u 19h | https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/ | tags: ["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
+- Bjelica: Fiksacija pacijenata samo kada postoji opasnost, bez dovoljno obučenih zaposlenih procedure su prazna priča | https://n1info.rs/vesti/bjelica-fiksacija-pacijenata-samo-kada-postoji-opasnost/ | tags: ["Vesti","nenad bjelica","vladislav ribnikar","lazar lazarević","ribnikar","posledice"]
+- Snimci sa ulica Beograda: Od jutros više od 120 poziva Hitnoj pomoći zbog padova, trotoari prekriveni ledom | https://n1info.rs/vesti/vise-od-120-poziva-hitnoj-pomoci-zbog-padova-trotoari-prekriveni-ledom/ | tags: ["Vesti","poledica","klizanje","loše vreme","povrede","hitna pomoć"]
+- Ramić: Ako je promena vlasti uslovila pokretanje postupaka, to nije vladavina prava | https://n1info.rs/vesti/ramic-ako-je-promena-vlasti-uslovila-pokretanje-postupaka-to-nije-vladavina-prava/ | tags: ["Vesti","zagorka dolovac","nenad stefanović","ivana ramić","pravosuđe","odbrana struke"]
+- Ekolozi upozoravaju da bi kanalizacija u Leliću mogla da ugrozi reku Gradac, traže proveru dozvola | https://n1info.rs/vesti/ekolozi-upozoravaju-da-bi-kanalizacija-u-lelicu-mogla-da-ugrozi-reku-gradac-traze-proveru-dozvola/ | tags: ["Vesti","kanalizaciona mreža","reka gradac","zaštićeno područje","ekolozi","valjevo"]
+- RHMZ upozorio na ledene padavine i poledicu, posebno u Beogradu | https://n1info.rs/vesti/rhmz-upozorio-na-ledene-padavine-i-poledicu-posebno-u-beogradu/ | tags: ["Vesti","sneg","rhmz","poledica","mraz","padavine"]
+- Posmrtni ostaci Blagoja Jovovića, atentatora na Pavelića, sutra u Beogradu | https://n1info.rs/vesti/posmrtni-ostaci-blagoja-jovovica-atentatora-na-pavelica-sutra-u-beogradu/ | tags: ["Vesti","ante pavelic","atentat","aleja zaslužnih građana","blagoje jovović"]
+- Elektrodistribucije Srbije negira tvrdnje da je više od 400 radnika ostalo bez posla: Radili "na lizing" 10 godina | https://n1info.rs/vesti/elektrodistribucija-cacak-eds-ugovori/ | tags: ["Vesti","zapošljavanje","milena lazić","čačak","ugovori","eds"]
+- Novi dan: Kontrola službi bezbednosti | https://n1info.rs/najave-emisija/novi-dan-kontrola-sluzbi-bezbednosti/ | tags: ["Najave emisija","novi dan"]
 
 ## Nova.rs
-Categories: {"zabava":9,"hronika":4,"sport":15,"drustvo":7,"zivot":2,"politika":5,"ekonomija":1,"svet":4,"ostalo":2,"kultura":1}
-- [zabava] Naša pevačica doživela moždani udar: Kolege uputile apel za pomoć
-- [hronika] Udruženje "Budi heroj" podnelo krivičnu prijavu protiv pokrajinskog sekretara
-- [sport] Prve reči selektorke Srbije posle remija na Evropskom prvenstvu
-- [zabava] Kevin Kostner je želeo da zaboravi da je snimio jedan film: Pokušao je da otkupi prava kako bi sprečio da se i dalje prikazuje
-- [sport] Izgorele prostorije superligaša: Zapaljene svlačionice, haos na jugu Srbije
-- [sport] Doktor Panatinaikosa spasao život košarkašu Bešiktaša: Brzom reakcijom postao heroj
+Categories: {"sport":15,"drustvo":4,"zivot":10,"zabava":8,"hronika":7,"politika":2,"ostalo":2,"ekonomija":2}
+- [sport] Kontroverzna zvezda Svetskog prvenstva dobila "rampu": "Ne ide on nigde"
+- [sport] Parker napustio konferenciju posle 11 sekundi, niko se nije ni pojavio
+- [drustvo] "Zima svake godine 'iznenadi' službe. Beograd je okovan ledom zbog totalnog kolapsa i nemara Šapićeve gradske uprave"
+- [zivot] Ljudi padaju po ulicama Beograda zbog leda koji je svuda: Snimci pokazuju da niko ne može da hoda, a o ovom videu svi pričaju
+- [zabava] Majkl Kejn zaljubio se u suprugu kada ju je video na televiziji, hteo da pređe pola sveta da bi je osvojio: Njihova ljubav trajala je 53 godine
+- [zivot] Izdato upzorenje za vozače u Srbiji zbog leda: "Ne krećite na put bez potrebe, a ovo morate obavezno da imate kod sebe"
+  - flagged (sponsored): Ljubivoje Ršumović: Najlepše lekcije o ljubavi učimo od dece https://nova.rs/vesti/drustvo/ljubivoje-rsumovic-najlepse-lekcije-o-ljubavi-ucimo-od-dece/
 
 Uncategorized sample (for tuning):
-- Dnevnik - Cela emisija - 3.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-3122026/ | tags: ["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 3.12.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-3122026/ | tags: ["Emisije","među nama cela emisija"]
+- Mentalno razgibavanje: Tovari me ko stigne | https://nova.rs/emisije/mentalno-razgibavanje-tovari-me-ko-stigne/ | tags: ["Emisije","mentalno razgibavanje cela emisija"]
+- Probudi se - Cela emisija - 4.12.2026. | https://nova.rs/emisije/probudi-se-cela-emisija-4122026/ | tags: ["Emisije","probudi se cela emisija"]
 
 ## B92
-Categories: {"sport":15,"politika":4,"svet":13,"zivot":15,"drustvo":3,"ekonomija":10,"zabava":4,"region":2,"ostalo":1,"zdravlje":4,"hronika":4,"kultura":3,"tehnologija":2}
-- [sport] Fets Rasel posle Efesa potpisao za Maksimu Romu
-- [politika] Užice dobilo novu gradonačelnicu
-- [politika] Dačić predaje kandidaturu
-- [sport] Ilirija spremna za Partizan – Okorn traži borbu "posed po posed"
-- [svet] Haos, panika u Kijevu; Stravični udari balističkim raketama; Odjekuju eksplozije FOTO/VIDEO
-- [svet] Zelenski: "Nastavićemo sa udarima na Rusiju, ali Sarov nije naš"
+Categories: {"drustvo":5,"zivot":20,"sport":12,"svet":13,"zdravlje":3,"politika":5,"ostalo":1,"ekonomija":10,"kultura":4,"tehnologija":2,"hronika":3,"zabava":2}
+- [drustvo] Crveni alarm u Srbiji; Građani upozoreni: Vreme je vrlo opasno
+- [zivot] Praznik svetlosti u srcu Berlina: Hanukija ponovo postavljena ispred čuvene kapije FOTO
+- [sport] Ronaldo: "Ne želim da mi to postane opsesija"
+- [svet] Primirje stupilo na snagu; Stravični ruski gubici: Više od milion i po mrtvih VIDEO
+- [sport] Alonso protiv "svojih" – da li će mu Liverpul "presuditi"?
+- [zdravlje] Milioni ovo koriste, a naučnici upozoravaju na moguću povezanost sa rakom
 
 Uncategorized sample (for tuning):
-- Novine: "Minimalna zarada biće veća od 1. januara"; "Četiri imena u trci za mandatara" | https://www.b92.net/info/razno/290768/novine-minimalna-zarada-bice-veca-od-1-januara-cetiri-imena-u-trci-za-mandatara/vest | tags: ["Info"]
+- Navike zbog kojih vam kosa izgleda prljavo već dan nakon pranja | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/290852/navike-zbog-kojih-se-kosa-masti-za-jedan-dan/vest | tags: ["Najnovije"]
 
 ## Blic
-Categories: {"hronika":4,"zivot":6,"zabava":24,"svet":8,"ekonomija":4,"drustvo":10,"politika":12,"zdravlje":1,"ostalo":1}
-- [hronika] "Zatvoren deo auto-puta, policija preusmerava saobraćaj!" Haos zbog opasne pojave u smeru ka Beogradu, došlo do više udesa
-- [zivot] Škorpion veličine psa vladao je Zemljom 415 miliona godina pre dinosaurusa?!
-- [zabava] Vladu Georgieva grli ćerka na koncertu u Beogradu! Izašla sa tatom na scenu, a emotivan trenutak raznežio sve: "Sve si mi ti"
-- [svet] Šta je prethodilo zločinu u zagrebačkoj klinici: Snimak otkrio kako se Kristian Periš ponašao u bolnici pre smrti
-- [hronika] Požar na Novom Beogradu: Vatrogasci na licu mesta
-- [zabava] Sin Bobana Rajovića smuvao poznatu influenserku! Objavili prvu fotografiju, sve pršti od ljubavi: Andrija atraktivnu plavušu čvrsto grli u noćnom provodu
+Categories: {"drustvo":8,"svet":8,"zabava":13,"kultura":5,"ekonomija":18,"hronika":5,"zivot":6,"politika":4,"ostalo":3}
+- [drustvo] (VIDEO) BEOGRAĐANI MASOVNO GRLE BANDERE I SEMAFORE Prestonica kao najveće besplatno klizalište u Evropi: Jedini problem? Niko nije poneo klizaljke!
+- [svet] "Njujork tajms": Hakeri povezani sa Kinom verovatno stoje iza upada u nekoliko agencija SAD
+- [zabava] CECU ZAUSTAVILE NA BEOGRADSKOM AERODROMU Krenula na koncert u Bern, a srpske vaterpolistkinje imale su jednu molbu
+- [drustvo] "Bezbednost prosvetnih radnika nije privilegija, već osnovno pravo!": Savez učitelja traži hitnu reakciju institucija nakon napada na nastavnika iz OŠ "Danilo Kiš"
+- [kultura] Al Paćino propustio kultni film iz 1973. zbog jednog neobičnog straha: "Pitao sam se da li ću se živ vratiti"
+- [zabava] KO JE MUŽ LIDIJE OCOKOLJIĆ Predrag i ona imaju četvoro dece, dve decenije su u braku - Cecin zet igrao za fudbalsku reprezentaciju
 
 Uncategorized sample (for tuning):
-- Najskuplje božićne jelke na svetu. Dve su bile ukrašene nakitom i dijamantima, cena treće se menjala svakog dana | https://www.blic.rs/good-life/enterijer-i-dizajn/najskuplja-bozicna-jelka-sveta-luksuz-iz-abu-dabija-i-marbelle/k8ernc1 | tags: []
+- Ko je Majk Volc, novi portparol Bele kuće | https://www.blic.rs/bbc/ko-je-majk-volc-novi-portparol-bele-kuce/f07y378 | tags: []
+- Montblanc i Zidan lansiraju kolekciju koja spaja luksuz i ličnu priču | https://www.blic.rs/good-life/lookbook/nova-kolekcija-montblanc-x-zidane-spaja-eleganciju-i-funkcionalnost/3cqc4dt | tags: []
+- Jedan od najvećih dijamanata na svetu biće isečen i ponuđen na aukciji | https://www.blic.rs/bbc/jedan-od-najvecih-dijamanata-na-svetu-bice-isecen-i-ponudjen-na-aukciji/kgb65st | tags: []
 
 ## Politika
-Categories: {"svet":4,"ostalo":9,"sport":2,"politika":3,"hronika":2}
-- [svet] Tramp pomilovao Bili Holidej 80 ​​godina od presude zbog droge
-- [ostalo] Nafta pojeftinila više od dva odsto
-- [sport] Odbojkaška šampionka na čelu Užica
-- [sport] Srbija ispustila pobedu protiv Slovačke
-- [ostalo] Vozači, oprez – posebno opasan crni led
-- [svet] Tramp: Ne očekujem Putina na samitu G20
+Categories: {"ostalo":8,"politika":3,"svet":6,"sport":2,"drustvo":1}
+- [ostalo] RHMZ izdao crveni meteoalarm za pet regiona Srbije zbog jake poledice
+- [ostalo] Stabilno snabdevanje strujom u Srbiji uprkos rekordnoj potrošnji zbog hladnog talasa
+- [ostalo] Linta: Zaštita prava srpskih boraca mora postati trajna obaveza države
+- [politika] Kanadski premijer Mark Karni dobitnik međunarodne nagrade „Karlo Veliki” za 2027.
+- [svet] Amerikanci oborili sopstveni F-16 u Ormuskom moreuzu
+- [svet] Katar: energetska kriza usred rata sa Iranom bez presedana
 
 Uncategorized sample (for tuning):
-- Nafta pojeftinila više od dva odsto | https://www.politika.rs/scc/clanak/808980/nafta-pojeftinila-vise-od-dva-odsto | tags: []
-- Vozači, oprez – posebno opasan crni led | https://www.politika.rs/scc/clanak/808972/vozaci-oprez-posebno-opasan-crni-led | tags: []
-- Iznad Havane bacani antivladini leci | https://www.politika.rs/scc/clanak/808964/iznad-havane-bacani-antivladini-leci | tags: []
-- Vatrena stihija opustošila FK Radnik | https://www.politika.rs/scc/clanak/808958/vatrena-stihija-opustosila-fk-radnik | tags: []
-- Upozorenje na prekomernu potrošnju struje | https://www.politika.rs/scc/clanak/808954/upozorenje-na-prekomernu-potrosnju-struje | tags: []
-- Potonuo čamac sa migrantima kod obale Tunisa | https://www.politika.rs/scc/clanak/808953/potonuo-camac-sa-migrantima-kod-obale-tunisa | tags: []
-- Voren Bafet sahranjen samo u prisustvu dece i sestre | https://www.politika.rs/scc/clanak/808949/voren-bafet-sahranjen-samo-u-prisustvu-dece-i-sestre | tags: []
-- Potrošački indeks raste u Americi pred praznike | https://www.politika.rs/scc/clanak/808946/potrosacki-indeks-raste-u-americi-pred-praznike | tags: []
+- RHMZ izdao crveni meteoalarm za pet regiona Srbije zbog jake poledice | https://www.politika.rs/scc/clanak/809068/rhmz-izdao-crveni-meteoalarm-za-pet-regiona-srbije-zbog-jake-poledice | tags: []
+- Stabilno snabdevanje strujom u Srbiji uprkos rekordnoj potrošnji zbog hladnog talasa | https://www.politika.rs/scc/clanak/809062/stabilno-snabdevanje-strujom-u-srbiji-uprkos-rekordnoj-potrosnji-zbog-hladnog-talasa | tags: []
+- Linta: Zaštita prava srpskih boraca mora postati trajna obaveza države | https://www.politika.rs/scc/clanak/809081/linta-zastita-prava-srpskih-boraca-mora-postati-trajna-obaveza-drzave | tags: []
+- U Loznici neprekidno dežurstvo zimske službe zbog poledice | https://www.politika.rs/scc/clanak/809077/u-loznici-neprekidno-dezurstvo-zimske-sluzbe-zbog-poledice | tags: []
+- Luiđi Manđone predložio saveznom sudu kaznu od najviše 25 godina zatvora | https://www.politika.rs/scc/clanak/809074/luidi-mandone-predlozio-saveznom-sudu-kaznu-od-najvise-25-godina-zatvora | tags: []
+- Maraton na 420 kilometara od Zemlje: astronaut trči 42 kilometra na svemirskoj stanici | https://www.politika.rs/scc/clanak/809071/maraton-na-420-kilometara-od-zemlje-astronaut-trci-42-kilometra-na-svemirskoj-stanici | tags: []
+- Borac preminuo posle borbe bez rukavica | https://www.politika.rs/scc/clanak/809069/borac-preminuo-posle-borbe-bez-rukavica | tags: []
+- Više blokova na Novom Beogradu i centar Zemuna od jutros bez grejanja | https://www.politika.rs/scc/clanak/809065/vise-blokova-na-novom-beogradu-i-centar-zemuna-od-jutros-bez-grejanja | tags: []
 
 ## RTS
-Categories: {"drustvo":5,"hronika":4,"ekonomija":6,"politika":2,"zivot":1,"ostalo":2}
-- [drustvo] Širenje rudnika na istoku Srbije – šta čeka meštane Krivelja, a šta brine Zaječarce
-- [drustvo] Večeras počinje Hanuka, jevrejski praznik svetlosti
-- [hronika] Više udesa zbog poledice na auto-putu Beograd–Zagreb, kilometarske kolone ka Šidu
-- [ekonomija] EPS apeluje na štednju – potrošnja struje blizu rekordne
-- [drustvo] Milan Srdić preuzeo rukovođenje Informativnim programom RTS-a – šta kaže pravni zastupnik javnog servisa
-- [drustvo] Ko je odgovoran za urušavanje javnih servisa - predložene komisije za ispitivanje rada i poslovanja
+Categories: {"ostalo":2,"svet":5,"hronika":2,"politika":2,"drustvo":7,"zivot":1,"ekonomija":1}
+- [ostalo] Deo Novog Beograda i Zemuna bez grejanja zbog kvara na toplovodu
+- [svet] Zelenski: Masovni ruski udar, ima poginulih; na snazi primirje u zoni nuklearke u Zaporožju
+- [svet] Zapalio se kamion u tunelu u Kini, poginulo 26 osoba
+- [svet] Dani gneva u Libanu – poslednji trzaj Hezbolaha, ili uvod u još jedan građanski rat
+- [hronika] Uhapšen osumnjičeni za napad na učitelja Osnovne škole "Danilo Kiš" u Beogradu
+- [politika] Vesna Čitaković Đurišić izabrana za novu gradonačelnicu Užica
 
 Uncategorized sample (for tuning):
-- Radomir Saičić počeo predsedničku kampanju iz Zrenjanina | https://www.rts.rs/vesti/predsednicki-izbori-2026/6099451/saicic-predsednicka-kampanja-zrenjanin.html | tags: ["Predsednički izbori 2026"]
-- Kako se ovih dana živi na Pešterskoj visoravni gde su temperature i niže od minus dvadeset stepeni? | https://www.rts.rs/vesti/srbija-danas/6099349/kako-se-ovih-dana-zivi-na-pesterskoj-visoravni-gde-su-temperature-i-nize-od-minus-dvadeset-stepeni.html | tags: ["Srbija danas"]
+- Deo Novog Beograda i Zemuna bez grejanja zbog kvara na toplovodu | https://www.rts.rs/vesti/servisne-informacije/6099796/grejanje-novi-beograd-zemun.html | tags: ["Servisne vesti"]
+- Danas ističe rok za podnošenje zahteva za glasanje iz inostranstva | https://www.rts.rs/vesti/predsednicki-izbori-2026/6099710/glasanje-izbori-2026-inostranstvo.html | tags: ["Predsednički izbori 2026"]
