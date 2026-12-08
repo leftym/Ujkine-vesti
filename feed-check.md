@@ -1,93 +1,92 @@
 # Feed check
 
-Run: 2026-12-08T04:51:44.488Z
+Run: 2026-12-08T14:42:30.301Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 43 | https://n1info.rs/feed/ | 43 | 1 |
+| N1 | yes | 45 | https://n1info.rs/feed/ | 45 | 0 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +85) | 76 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +79) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"kultura":1,"svet":14,"region":3,"hronika":3,"zivot":3,"ekonomija":5,"ostalo":5,"politika":4,"drustvo":5}
-- [kultura] Film Odiseja predvodi u trci za Zlatni globus sa devet nominacija
-- [svet] Tramp zapretio da će premestiti američke vojnike i obustaviti pomoć Ukrajini, ako demokrate blokiraju finansiranje vlade
-- [region] Gradonačelnik Zagreba: Sramota je što ubice porodice Zec nisu odgovarale
-- [hronika] Tužilaštvo u Pančevu razmatra krivičnu prijavu zbog sumnji na zloupotrebe oko izbora
-- [zivot] Lekar objašnjava neobičan razlog zbog kojeg bi jedenje dva kivija pre spavanja moglo da bude ključ dobrog sna
-- [ekonomija] Begović objašnjava zašto Evropa ekonomski zaostaje: Nije dovoljno inovativna
-  - flagged (self): Global fokus: Još jedna ratna zima https://n1info.rs/najave-emisija/global-fokus-jos-jedan-ratna-zima/
+Categories: {"zivot":6,"hronika":7,"ostalo":13,"zdravlje":2,"ekonomija":5,"svet":3,"drustvo":1,"politika":7,"region":1}
+- [zivot] Identifikovani posmrtni ostaci osam članova porodice pronađene kod Zubinog Potoka
+- [hronika] VJT istražuje ko je upao u elektronski dnevnik: Podneta krivična prijava
+- [ostalo] Putevi Srbije: Upozorenje na sneg i kišu koja će se lediti na tlu
+- [zdravlje] Direktor GAK Višegradska: Klinika nastavlja rad u novoj zgradi KCS, porodilište bi moglo u stari Urgentni centar
+- [ekonomija] Šoškić ukazuje da prevremena otplata kredita Emiratima "nije predviđena na način koji je Mali opisao"
+- [hronika] MUP: Uhapšena osoba koja se sumnjiči da je automobilom udarila maloletnika na pešačkom prelazu, zatim pobegla
 
 Uncategorized sample (for tuning):
-- Grupa zaposlenih RTS-a traži od REM-a da pokrene postupak razrešenja Predraga Azdejkovića | https://n1info.rs/vesti/grupa-zaposlenih-rts-a-trazi-od-rem-a-da-pokrene-postupak-razresenja-predraga-azdejkovica/ | tags: ["Vesti","upravni odbor rts","predrag azdejković","rts","javni servis"]
-- Bošković: Država mora da reaguje na Mitrovićevu najavu osnivanja „Akademije bezbednosti“ | https://n1info.rs/vesti/boskovic-drzava-mora-da-reaguje-na-mitrovicevu-najavu-osnivanja-akademije-bezbednosti/ | tags: ["Vesti","petar bošković","ćacilend","željko mitrović","akademija bezbednosti"]
-- Zaposleni TV Nova uputili zahtev UG i Alpak kapitalu: Nećemo više prihvatiti neizvesnost | https://n1info.rs/vesti/zaposleni-tv-nova-uputili-zahtev-ug-i-alpak-kapitalu-necemo-vise-prihvatiti-neizvesnost/ | tags: ["Vesti","alpak kapital","united grupa","tv nova"]
-- Global fokus: Još jedna ratna zima | https://n1info.rs/najave-emisija/global-fokus-jos-jedan-ratna-zima/ | tags: ["Najave emisija","global fokus"]
-- Dnevnik u 19 (6.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-6122026/ | tags: ["Dnevnik","vesti","dnevnik","dnevnik u 19","video"]
+- Putevi Srbije: Upozorenje na sneg i kišu koja će se lediti na tlu | https://n1info.rs/vesti/putevi-srbije-upozorenje-na-sneg-i-kisu-koja-ce-se-lediti-na-tlu/ | tags: ["Vesti","led","ledena kiša","poledica","sneg","putevi srbije"]
+- "Posle višednevnog smrzavanja grejanje smo imali samo 30 sati": U delu Zemunu ponovo hladni radijatori | https://n1info.rs/vesti/posle-visednevnog-smrzavanja-grejanje-smo-imali-samo-30-sati-u-delu-zemunu-ponovo-hladni-radijatori/ | tags: ["Vesti","beogradske elektrane","grejanje","kvar","zemun"]
+- DRI: Revizija RTS-a planirana po propisanom postupku, odluku donosi Savet, a ne pojedinac | https://n1info.rs/vesti/dri-revizija-rts-a-planirana-po-propisanom-postupku/ | tags: ["Vesti","državna revizorska institucija","beograd u pokretu","dri"]
+- Pašalić o opomeni Agencije zbog neprijavljenog oružja: Naknadno sam ga prijavio, ne razmišljam o ostavci | https://n1info.rs/vesti/pasalic-agencija-neprijavljeno-oruzje-ostavka/ | tags: ["Vesti","zoran pašalić","jelena jerinić","opomena","ostavka","agencija za sprečavanje korupcije"]
+- Tema jutra: Kakve "odlučne promene" u finansijama nam trebaju? | https://n1info.rs/video/novi-dan/tema-jutra-kakve-odlucne-promene-u-finansijama-nam-trebaju/ | tags: ["Novi dan","slobodan minić","tema jutra","video","novi dan"]
+- Građevinski fakultet o Višegradskoj: Neophodno hitno utvrditi uzroke oštećenja, spremni smo da pomognemo | https://n1info.rs/vesti/gradjevinski-fakultet-spreman-da-pomogne-u-resavanju-problema-u-visegradskoj-potreban-zahtev-nadleznih/ | tags: ["Vesti","ekspertiza","gak višegradska","radovi","oštećenje","građevinski fakultet u beogradu"]
+- N1 i Forbes Srbija solidarno uz nedeljnik Radar, TV Nova, portal Nova.rs, novine Nova | https://n1info.rs/vesti/n1-i-forbes-srbija-solidarno-uz-nedeljnik-radar-tv-nova-portal-novars-novine-nova/ | tags: ["Vesti","tv nova","nova.rs","podrška","novine nova","radar"]
+- N1 Studio live (7.12.2026) | https://n1info.rs/video/n1-studio-live/n1-studio-live-8122026/ | tags: ["N1 Studio Live","n1 studio live","emisija","video"]
 
 ## Nova.rs
-Categories: {"zivot":2,"zabava":9,"svet":6,"sport":11,"politika":8,"hronika":5,"drustvo":6,"ostalo":2,"ekonomija":1}
-- [zivot] Danas u Srbiji jutarnji mraz i poledica, uveče sneg i kiša: Temperatura do šest stepeni
-- [zabava] Ćerka Majkla Džeksona dobila sudski spor u borbi za nasledstvo: Biće joj isplaćeno više od milion dolara
-- [svet] Gradonačelnik Zagreba: Sramota je što ubice porodice Zec nisu odgovarale
-- [sport] Francuska u polufinalu Mundijalita, poznato ko će se sve boriti za finale
-- [sport] Oboren rekord, reprezentativka Španije se upisala u istoriju
-- [zabava] "Ne mogu da zamislim da ću ikada ponovo osetiti radost": Bolne reči Sindi Kraford dva meseca nakon smrti sina
-
-Uncategorized sample (for tuning):
-- Dnevnik - Cela emisija - 6.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-6122026/ | tags: ["Emisije","dnevnik cela emisija"]
-- Kuća sa 1000 vrata - gošća Aleksandra Milovanović, instruktorka skijanja | https://nova.rs/emisije/kuca-sa-1000-vrata-gosca-aleksandra-milovanovic-instruktorka-skijanja/ | tags: ["Emisije","kuća sa 1000 vrata cela emisija","skijanje","aleksandra milovanović"]
+Categories: {"drustvo":12,"kultura":3,"zivot":6,"zabava":5,"politika":4,"ekonomija":2,"sport":5,"hronika":9,"svet":4}
+- [drustvo] Direktor GAK Višegradska: "Klinika nastavlja rad u novoj zgradi KCS, porodilište bi moglo u stari Urgentni centar"
+- [kultura] "Đavo bi ga znao kako će proći premijera": Milenković na scenu Zvezdara teatra postavlja komad u kom igraju i Jovo Maksić i Stefan Vukić
+- [drustvo] Ministarstvo prosvete objavilo koliko je škola radilo normalno danas, a gde se izvodi nastava na daljinu
+- [drustvo] "Kosovom luta utvara u mantiji": Novinar Enver Robeli traži da se Nikola Džufka proglasi nepoželjnim
+- [drustvo] U delu Zemunu ponovo hladni radijatori: "Posle višednevnog smrzavanja grejanje smo imali samo 30 sati"
+- [zivot] Meteorolog RHMZ najavio novo jače zahlađenje i sneg, a otkrio i kakvo nam se vreme sprema za praznike
 
 ## B92
-Categories: {"ostalo":2,"sport":15,"svet":13,"zivot":15,"drustvo":2,"zabava":5,"ekonomija":7,"hronika":6,"kultura":7,"zdravlje":2,"tehnologija":2,"politika":4}
-- [ostalo] Na današnji dan, 8. decembar
-- [sport] "Crveno-bela krv" 37. put na Marakani
-- [svet] "Proterajte Ukrajince"
-- [svet] Rat – dan 1.747: Ruska raketa kod fabrike u Dnjepru; Eksplozije i u Zaporožju; Stižu britanske rakete FOTO
-- [sport] Milica će predstavljati Srbiju na EP u krosu: "Verujem u sebe"
-- [svet] Varšava želi trajnu američku vojnu bazu na svojoj teritoriji
+Categories: {"sport":11,"drustvo":3,"ekonomija":11,"zdravlje":4,"zivot":16,"svet":17,"zabava":5,"ostalo":1,"hronika":5,"kultura":3,"politika":3,"tehnologija":1}
+- [sport] Alkarasu stiglo ozbiljno upozorenje pred Australijan open
+- [drustvo] RHMZ izdao hitno upozorenje; Putari na nogama: "Spremni smo"
+- [ekonomija] Mali: "Deficit tri umesto 3,5 odsto; Znači biće najmanje 250-300 milijardi dinara na računu"
+- [zdravlje] Ovo su prvi znaci starenja
+- [zivot] Lufthansa povećava broj letova za Tivat iz Minhena i Frankfurta tokom letnje sezone
+- [svet] Nosati podneo ostavku
 
 Uncategorized sample (for tuning):
-- Na današnji dan, 8. decembar | https://www.b92.net/info/razno/291557/na-danasnji-dan-8-decembar/vest | tags: ["Najnovije"]
-- Dnevno unese 3.000 kalorija u organizam, a ima telo od kojeg "boli glava" FOTO | https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/291410/influenserka-koja-dnevno-unosi-3000-kalorija-odusevila-je-izgledom/vest | tags: []
+- Media: This candidate is currently leading the race for Prime Minister; "D-Day" revealed | https://www.b92.net/english/politics/291733/students-to-decide-on-prime-minister-designate-on-wednesday-december-9/vest | tags: ["Najnovije"]
 
 ## Blic
-Categories: {"hronika":9,"svet":16,"ekonomija":8,"drustvo":6,"politika":7,"ostalo":1,"zabava":17,"zivot":5,"zdravlje":1}
-- [hronika] Četvoro dece ostalo bez majke u sekundi! Potresna ispovest Stane čija je ćerka Ivana poginula zbog bahatog vozača: "Za tri i po godine samo jedno suđenje je održano!"
-- [svet] (UZNEMIRUJUĆE) Saša je u ratu izgubio oči, ruke i veći deo lica: Supruga Irina podelila je njegove slike sa svetom
-- [ekonomija] Svaki drugi vozač u anketi "Blic Biznisa" otkrio da im automobil nije upalio zbog zaleđenog dizela: Evo šta nikako ne smete da radite na minusu
-- [drustvo] Jelena daje besplatne časove studentima koji udome napuštene životinje, želi da pomogne i jednima i drugima, a u znak sećanja na jednu posebno dragu osobu: "Nadam se da je ponosan na mene"
-- [drustvo] "Sretala sam ljude koji su jeli vodu i brašno, lišće da bi preživeli!" Mlada Tamara sa 16 godina odlučila da pomaže drugima, danas je podigla 360 kuća
-- [svet] 300 miliona zvezda na jednom snimku: NASA objavila prve fotografije novog svemirskog teleskopa (FOTO)
-
-Uncategorized sample (for tuning):
-- Naslovna strana za 8.12. | https://www.blic.rs/print/naslovna-strana-za-812/cr75v8m | tags: []
+Categories: {"hronika":12,"zivot":13,"politika":4,"ekonomija":9,"zabava":11,"drustvo":6,"svet":9,"kultura":5,"zdravlje":1}
+- [hronika] Dolovac i šef Misije OEBS-a traže hitno uvođenje tužilačke policije: Poseban fokus na korupciji i organizovanom kriminalu
+- [zivot] Bella – Mesto na internetu gde se svaka žena oseća kao kod kuće
+- [politika] Dačić: Imam snage da vratim snagu i suverenitet Srbiji
+- [hronika] Zaplenjeno 213 kg kokaina! Velika međunarodna akcija policije: Droga skrivena u kafi iz Kolumbije, opsadno stanje u Sarajevu
+- [ekonomija] Kraj nemačkog sna: Zaposleni u Mercedesu rade duže bez dinara naknade da spasu fabrike od zatvaranja
+- [zabava] Ruška Jakić i Vanja Bulić otkrili istinu o VANBRAČNOM DETETU! Voditeljka u emisiji priznala šta se krije iza svega: "Zvala sam njegovu ženu"
 
 ## Politika
-Categories: {"svet":7,"hronika":2,"zdravlje":1,"ostalo":6,"politika":1,"drustvo":1,"region":1,"sport":1}
-- [svet] Poraslo poverenje u Trampovu ekonomsku politiku
-- [svet] Uzbuna u britanskoj vojnoj bazi
-- [hronika] Nepal proglasio mrtvima gotovo 4.000 nestalih
-- [svet] Kušner i Vitkof o navodnom razgovoru Makrona i Bernama
-- [zdravlje] Toronto proglasio epidemiju majmunskih boginja
-- [ostalo] Tanker sa LNG gasom, pogođen projektilom, se zapalio se kod Omana
+Categories: {"svet":5,"ostalo":8,"politika":5,"ekonomija":2}
+- [svet] Merc: Izbor Zigmunda je duboka prekretnica
+- [ostalo] Siniša Mali obrazložio odustajanje od otplate duga Emiratima
+- [svet] Ruski graničari odlaze iz Jermenije
+- [ostalo] Bitkoin porastao na 43.940 evra
+- [ostalo] Novo upozorenje za Srbiju: večeras ledena kiša, ujutru poledica
+- [politika] Zbog sumnji na korupciju u nabavkama ministar odbrane podneo ostavku
 
 Uncategorized sample (for tuning):
-- Tanker sa LNG gasom, pogođen projektilom, se zapalio se kod Omana | https://www.politika.rs/scc/clanak/809770/tanker-sa-lng-gasom-pogoden-projektilom-se-zapalio-se-kod-omana | tags: []
-- El Ninjo preti Balkanu, temperature i do minus 15 | https://www.politika.rs/scc/clanak/809765/el-ninjo-preti-balkanu-temperature-i-do-minus-15 | tags: []
-- Demokrate žele da reformišu Vrhovni sud SAD | https://www.politika.rs/scc/clanak/809762/demokrate-zele-da-reformisu-vrhovni-sud-sad | tags: []
-- Princ Hari očekuje pomirenje sa porodicom u budućnosti | https://www.politika.rs/scc/clanak/809761/princ-hari-ocekuje-pomirenje-sa-porodicom-u-buducnosti | tags: []
-- NASA objavile prve snimke novog teleskopa | https://www.politika.rs/scc/clanak/809752/nasa-objavile-prve-snimke-novog-teleskopa | tags: []
-- Pentagon ukida izraz „prijateljska vatra” i uvodi termin „pogrešno ciljanje” | https://www.politika.rs/scc/clanak/809748/pentagon-ukida-izraz-prijateljska-vatra-i-uvodi-termin-pogresno-ciljanje | tags: []
+- Siniša Mali obrazložio odustajanje od otplate duga Emiratima | https://www.politika.rs/scc/clanak/809913/sinisa-mali-obrazlozio-odustajanje-od-otplate-duga-emiratima | tags: []
+- Bitkoin porastao na 43.940 evra | https://www.politika.rs/scc/clanak/809932/bitkoin-porastao-na-43-940-evra | tags: []
+- Novo upozorenje za Srbiju: večeras ledena kiša, ujutru poledica | https://www.politika.rs/scc/clanak/809931/novo-upozorenje-za-srbiju-veceras-ledena-kisa-ujutru-poledica | tags: []
+- U četvrtak delovi Voždovca i Zemuna bez vode | https://www.politika.rs/scc/clanak/809929/u-cetvrtak-delovi-vozdovca-i-zemuna-bez-vode | tags: []
+- SZO upozorava na opasnost od širenja ebole u istočnom Kongu zbog izbijanja novih sukoba | https://www.politika.rs/scc/clanak/809927/szo-upozorava-na-opasnost-od-sirenja-ebole-u-istocnom-kongu-zbog-izbijanja-novih-sukoba | tags: []
+- Srbija od 1. februara 2027. u sistemu digitalnih ATA karneta | https://www.politika.rs/scc/clanak/809925/srbija-od-1-februara-2027-u-sistemu-digitalnih-ata-karneta | tags: []
+- Drugi mandat Antonija Košte zavisi od dogovora o budžetu EU | https://www.politika.rs/scc/clanak/809921/drugi-mandat-antonija-koste-zavisi-od-dogovora-o-budzetu-eu | tags: []
+- Posle povlačenja Šumera, Aleksandrija Okasio-Kortez ulazi u trku za Senat SAD | https://www.politika.rs/scc/clanak/809919/posle-povlacenja-sumera-aleksandrija-okasio-kortez-ulazi-u-trku-za-senat-sad | tags: []
 
 ## RTS
-Categories: {"svet":1,"region":1,"hronika":3,"ekonomija":4,"drustvo":5,"politika":5,"zivot":1}
-- [svet] Filmsko bekstvo iz "Harena" – Belgijanka osuđena za ubistvo supruga pobegla zamenivši odeću sa ćerkom
-- [region] Održana komemoracija porodici Zec, Pupovac osudio zloupotrebu tragedije
-- [hronika] Osmoro uhapšenih zbog sumnje na zloupotrebe u prodaji robe uvezene iz Turske
-- [ekonomija] Burna sednica Odbora za poljoprivredu; Glamočić: Nedostajaće vam oko 40 milijardi za agrarni budžet
-- [drustvo] Nasilnik bira žrtvu, a institucije često zakažu – 14 femicida i 14 pokušaja od početka godine
-- [politika] Čupić sa predstavnicima verskih zajednica: Vrata Narodne skupštine biće jednako otvorena za svakog od vas
+Categories: {"ekonomija":4,"ostalo":1,"hronika":5,"politika":4,"svet":2,"zivot":2,"drustvo":2}
+- [ekonomija] Sednica Odbora za finansije – Mali odgovara na pitanja o prevremenoj otplati kredita UAE
+- [ostalo] U vranjskom prihvatilištu za odrasla lica topli dom i sigurnost našlo 30 ljudi
+- [hronika] Slučaj smrti devojčice u Jagodini – izdat nalog za sprovođenje spoljnog stručnog nadzora
+- [politika] Jovanov: Sednice skupštinskih odbora igrokaz za zanimaciju građana jer Vlade i dalje nema
+- [svet] Rute: Kremlj se ne javlja na telefon; Zaharova: Laže, zahtevam evidenciju poziva
+- [politika] Nastavljeno suđenje petorici Srba iz okoline Gnjilana
+
+Uncategorized sample (for tuning):
+- U vranjskom prihvatilištu za odrasla lica topli dom i sigurnost našlo 30 ljudi | https://www.rts.rs/vesti/srbija-danas/6101824/u-vranjskom-prihvatilistu-za-odrasla-lica-topli-dom-i-sigurnost-naslo-30-ljudi.html | tags: ["Srbija danas"]
