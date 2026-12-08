@@ -1,92 +1,93 @@
 # Feed check
 
-Run: 2026-12-07T13:54:37.013Z
+Run: 2026-12-08T04:51:44.488Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 45 | https://n1info.rs/feed/ | 45 | 3 |
+| N1 | yes | 43 | https://n1info.rs/feed/ | 43 | 1 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +82) | 77 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +85) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"zivot":8,"drustvo":2,"politika":10,"hronika":3,"ostalo":6,"ekonomija":6,"svet":4,"region":5,"kultura":1}
-- [zivot] Bora Dugić na Kolarcu - koncertom "Zauvek i posle" vraća se na beogradsku scenu
-- [drustvo] U kragujevačkim školama u utorak bez redovne nastave, odlučuje se o prelasku na onlajn režim rada
-- [politika] Odbor za zaštitu životne sredine traži preispitivanje dozvola za rudarska istraživanja u Boru, Majdanpeku i Zaječaru
-- [hronika] Glavni poreski inspektor u penziji podneo krivičnu prijavu protiv Malog: Poreska na zahtev ministra kupila američki softver za skoro 50 miliona evra
-- [ostalo] Tema jutra: Trka za Andrićev venac
-- [zivot] "Nije metar snega - a totalni kolaps": Veliki broj povređenih zbog padova na ledu
-  - flagged (self): Novi dan: Kakve "odlučne promene" u finansijama nam trebaju? https://n1info.rs/najave-emisija/novi-dan-kakve-odlucne-promene-u-finansijama-nam-trebaju/
-  - flagged (sponsored): Koncert Električnog orgazma u znaku dva jubileja i promocije novog albuma https://n1info.rs/magazin/showbiz/elektricni-orgazam-ce-obeleziti-dva-jubileja-i-promociju-novog-albuma-koncertom-u-beogradu/
-  - flagged (self): N1 Studio Live: Ko ulazi u trku za predsednika https://n1info.rs/najave-emisija/n1-studio-live-ko-ulazi-u-trku-za-predsednika/
+Categories: {"kultura":1,"svet":14,"region":3,"hronika":3,"zivot":3,"ekonomija":5,"ostalo":5,"politika":4,"drustvo":5}
+- [kultura] Film Odiseja predvodi u trci za Zlatni globus sa devet nominacija
+- [svet] Tramp zapretio da će premestiti američke vojnike i obustaviti pomoć Ukrajini, ako demokrate blokiraju finansiranje vlade
+- [region] Gradonačelnik Zagreba: Sramota je što ubice porodice Zec nisu odgovarale
+- [hronika] Tužilaštvo u Pančevu razmatra krivičnu prijavu zbog sumnji na zloupotrebe oko izbora
+- [zivot] Lekar objašnjava neobičan razlog zbog kojeg bi jedenje dva kivija pre spavanja moglo da bude ključ dobrog sna
+- [ekonomija] Begović objašnjava zašto Evropa ekonomski zaostaje: Nije dovoljno inovativna
+  - flagged (self): Global fokus: Još jedna ratna zima https://n1info.rs/najave-emisija/global-fokus-jos-jedan-ratna-zima/
 
 Uncategorized sample (for tuning):
-- Tema jutra: Trka za Andrićev venac | https://n1info.rs/video/novi-dan/tema-jutra-trka-za-andricev-venac/ | tags: ["Novi dan","dušan milenković","video","novi dan","tema jutra"]
-- Novi dan: Kakve "odlučne promene" u finansijama nam trebaju? | https://n1info.rs/najave-emisija/novi-dan-kakve-odlucne-promene-u-finansijama-nam-trebaju/ | tags: ["Najave emisija","novi dan","najave emisija"]
-- Nacionalni konvent o EU: Srbija ispunila 17 od 47 reformskih koraka iz Reformske agende | https://n1info.rs/vesti/konvent-o-eu-srbija-ispunila-17-od-47-reformskih-koraka-iz-reformske-agende/ | tags: ["Vesti","reformska agenda","evropska unija","konvent"]
-- Sindikat "Opstanak": Radnicima Apoteka Beograd kasne tri zarade | https://n1info.rs/vesti/sindikat-opstanak-radnicima-apoteka-beograd-kasne-tri-zarade/ | tags: ["Vesti","sindikat opstanak","apoteka beograd","plate","apotekari"]
-- REM kaznio Pink zabranom oglašavanja, podneta i prekršajna prijava | https://n1info.rs/vesti/savet-rem-kazne-televizijama-11-sednica-7-decembar-2026/ | tags: ["Vesti","informer","željko mitrović","savet rem-a","pink","tv pink"]
-- UNS: U novembru 19 slučajeva ugrožavanja rada i bezbednosti novinara | https://n1info.rs/vesti/uns-novembar-19-slucajeva-ugrozavanje-rada-i-bezbednosti-novinara/ | tags: ["Vesti","novinari","uns","udruženje novinara srbije"]
+- Grupa zaposlenih RTS-a traži od REM-a da pokrene postupak razrešenja Predraga Azdejkovića | https://n1info.rs/vesti/grupa-zaposlenih-rts-a-trazi-od-rem-a-da-pokrene-postupak-razresenja-predraga-azdejkovica/ | tags: ["Vesti","upravni odbor rts","predrag azdejković","rts","javni servis"]
+- Bošković: Država mora da reaguje na Mitrovićevu najavu osnivanja „Akademije bezbednosti“ | https://n1info.rs/vesti/boskovic-drzava-mora-da-reaguje-na-mitrovicevu-najavu-osnivanja-akademije-bezbednosti/ | tags: ["Vesti","petar bošković","ćacilend","željko mitrović","akademija bezbednosti"]
+- Zaposleni TV Nova uputili zahtev UG i Alpak kapitalu: Nećemo više prihvatiti neizvesnost | https://n1info.rs/vesti/zaposleni-tv-nova-uputili-zahtev-ug-i-alpak-kapitalu-necemo-vise-prihvatiti-neizvesnost/ | tags: ["Vesti","alpak kapital","united grupa","tv nova"]
+- Global fokus: Još jedna ratna zima | https://n1info.rs/najave-emisija/global-fokus-jos-jedan-ratna-zima/ | tags: ["Najave emisija","global fokus"]
+- Dnevnik u 19 (6.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-6122026/ | tags: ["Dnevnik","vesti","dnevnik","dnevnik u 19","video"]
 
 ## Nova.rs
-Categories: {"politika":9,"svet":9,"kultura":2,"hronika":6,"zivot":5,"zabava":9,"sport":5,"drustvo":4,"ekonomija":1}
-- [politika] Predsednik opštine Inđija Marko Gašić podneo ostavku iz pritvora
-- [svet] Bil Gejts strahuje od budućnosti čovečanstva: „Postaćemo ono što su nama danas psi i mačke“
-- [kultura] "Bljak je toliko gadan da je postao sladak": Premijera prvog teksta za decu Kokanova u "Dušku Radoviću"
-- [hronika] Razbili kutije za donacije i ukrali novac: Uhapšena dvojica u Novom Pazaru
-- [zivot] Nekad su bile simbol prestiža, danas su horor u centru Beograda
-- [politika] Odbor traži da se preispitaju dozvole za rudarenje: Na sledeću sednicu pozvana ministarka Pavkov, spominje se i odgovornost Zorane Mihajlović
+Categories: {"zivot":2,"zabava":9,"svet":6,"sport":11,"politika":8,"hronika":5,"drustvo":6,"ostalo":2,"ekonomija":1}
+- [zivot] Danas u Srbiji jutarnji mraz i poledica, uveče sneg i kiša: Temperatura do šest stepeni
+- [zabava] Ćerka Majkla Džeksona dobila sudski spor u borbi za nasledstvo: Biće joj isplaćeno više od milion dolara
+- [svet] Gradonačelnik Zagreba: Sramota je što ubice porodice Zec nisu odgovarale
+- [sport] Francuska u polufinalu Mundijalita, poznato ko će se sve boriti za finale
+- [sport] Oboren rekord, reprezentativka Španije se upisala u istoriju
+- [zabava] "Ne mogu da zamislim da ću ikada ponovo osetiti radost": Bolne reči Sindi Kraford dva meseca nakon smrti sina
+
+Uncategorized sample (for tuning):
+- Dnevnik - Cela emisija - 6.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-6122026/ | tags: ["Emisije","dnevnik cela emisija"]
+- Kuća sa 1000 vrata - gošća Aleksandra Milovanović, instruktorka skijanja | https://nova.rs/emisije/kuca-sa-1000-vrata-gosca-aleksandra-milovanovic-instruktorka-skijanja/ | tags: ["Emisije","kuća sa 1000 vrata cela emisija","skijanje","aleksandra milovanović"]
 
 ## B92
-Categories: {"sport":13,"drustvo":6,"zivot":15,"politika":10,"svet":11,"ekonomija":8,"kultura":3,"region":2,"ostalo":2,"zdravlje":4,"tehnologija":2,"hronika":1,"zabava":3}
-- [sport] Oglasio ce Savez zbog Zvezde: "Pokušavaju da obmanu javnost"
-- [drustvo] Srbija pod ledom; RHMZ upozorava na nove padavine; Zdravstveni centri puni povređenih FOTO/VIDEO
-- [drustvo] Gradska čistoća pojačala rad: Danas do 13h posuto 69 t soli, ekipe rade u pojačanom kapacitetu
-- [zivot] Upozorenje vozačima: Stižu sneg i kiša koja se ledi
-- [politika] SNS: Vučić neće gostovati večeras u "Ćirilici" Milomira Marića iz zdravstvenih razloga
-- [svet] Šta se dešava? Amerika poslala u Evropu čudovište koje je letelo iznad Černobilja FOTO/VIDEO
+Categories: {"ostalo":2,"sport":15,"svet":13,"zivot":15,"drustvo":2,"zabava":5,"ekonomija":7,"hronika":6,"kultura":7,"zdravlje":2,"tehnologija":2,"politika":4}
+- [ostalo] Na današnji dan, 8. decembar
+- [sport] "Crveno-bela krv" 37. put na Marakani
+- [svet] "Proterajte Ukrajince"
+- [svet] Rat – dan 1.747: Ruska raketa kod fabrike u Dnjepru; Eksplozije i u Zaporožju; Stižu britanske rakete FOTO
+- [sport] Milica će predstavljati Srbiju na EP u krosu: "Verujem u sebe"
+- [svet] Varšava želi trajnu američku vojnu bazu na svojoj teritoriji
 
 Uncategorized sample (for tuning):
-- Jedina tačna mera kvasca za 1 kg brašna: Više nećete grešiti | https://superzena.b92.net/kuhinja/prakticni-saveti/291293/ovo-je-tacna-mera-kvasca-za-1-kg-brasna/vest | tags: []
-- Stari trik za hodanje po ledu: Ne košta ništa, izgleda glupo, ali deluje VIDEO | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/291313/stari-trik-za-hodanje-po-ledu-koji-ne-kosta-nista-a-deluje/vest | tags: []
+- Na današnji dan, 8. decembar | https://www.b92.net/info/razno/291557/na-danasnji-dan-8-decembar/vest | tags: ["Najnovije"]
+- Dnevno unese 3.000 kalorija u organizam, a ima telo od kojeg "boli glava" FOTO | https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/291410/influenserka-koja-dnevno-unosi-3000-kalorija-odusevila-je-izgledom/vest | tags: []
 
 ## Blic
-Categories: {"zabava":13,"svet":6,"zivot":7,"politika":13,"drustvo":10,"kultura":4,"hronika":6,"ekonomija":9,"sport":1,"zdravlje":1}
-- [zabava] "PEVAČI SU PRODANE DUŠE!" Slađa Delibašić bez dlake na jeziku o estradi: "Glume zvezde, a za 50 evra pevaju šta god im traže!"
-- [zabava] "Bog mi je dao dar da se bavim ovim poslom" Saša Matić spojio generacije u Varaždinu: "Nek vam domovi budu ispunjeni zdravljem"
-- [svet] "MRZE NAS" Zelenski: Rusi pokušavaju da uklone Britaniju i Francusku iz pregovora
-- [zivot] Imaju samo 55.000 stanovnika, a ispod Atlantika su probili četiri tunela i napravili prvi podmorski kružni tok na svetu (Video)
-- [zivot] Pevao princezi Dajani pred njenu smrt, imao vanvremenski hit, karijeru započeo sa 18 godina: Evo ko je bio Nedžad Salković koji je preminuo nakon teške bolesti
-- [politika] Vučićevo gostovanje u "Ćirilici" odloženo iz zdravstvenih razloga: Oglasili se iz SNS
+Categories: {"hronika":9,"svet":16,"ekonomija":8,"drustvo":6,"politika":7,"ostalo":1,"zabava":17,"zivot":5,"zdravlje":1}
+- [hronika] Četvoro dece ostalo bez majke u sekundi! Potresna ispovest Stane čija je ćerka Ivana poginula zbog bahatog vozača: "Za tri i po godine samo jedno suđenje je održano!"
+- [svet] (UZNEMIRUJUĆE) Saša je u ratu izgubio oči, ruke i veći deo lica: Supruga Irina podelila je njegove slike sa svetom
+- [ekonomija] Svaki drugi vozač u anketi "Blic Biznisa" otkrio da im automobil nije upalio zbog zaleđenog dizela: Evo šta nikako ne smete da radite na minusu
+- [drustvo] Jelena daje besplatne časove studentima koji udome napuštene životinje, želi da pomogne i jednima i drugima, a u znak sećanja na jednu posebno dragu osobu: "Nadam se da je ponosan na mene"
+- [drustvo] "Sretala sam ljude koji su jeli vodu i brašno, lišće da bi preživeli!" Mlada Tamara sa 16 godina odlučila da pomaže drugima, danas je podigla 360 kuća
+- [svet] 300 miliona zvezda na jednom snimku: NASA objavila prve fotografije novog svemirskog teleskopa (FOTO)
+
+Uncategorized sample (for tuning):
+- Naslovna strana za 8.12. | https://www.blic.rs/print/naslovna-strana-za-812/cr75v8m | tags: []
 
 ## Politika
-Categories: {"svet":4,"hronika":2,"sport":1,"ostalo":4,"region":3,"politika":4,"drustvo":2}
-- [svet] Kosačov: Posle Srbije i Rumunije, Brisel sprema mešanje u izbore širom Evrope
-- [svet] Pariz izdvaja 640 miliona evra za vodu: poskupljenje od sedam evra godišnje po korisniku
-- [hronika] Uhapšena dvojica osumnjičenih za krađu novca iz kutija za priloge
-- [sport] Dušan Vlahović na prinudnoj pauzi
-- [ostalo] „Rodni list” Zvornika sačuvan u Dubrovačkom arhivu
-- [region] Šaip Kamberi ukazom dobio državljanstvo tzv. Kosova iz političkih razloga
+Categories: {"svet":7,"hronika":2,"zdravlje":1,"ostalo":6,"politika":1,"drustvo":1,"region":1,"sport":1}
+- [svet] Poraslo poverenje u Trampovu ekonomsku politiku
+- [svet] Uzbuna u britanskoj vojnoj bazi
+- [hronika] Nepal proglasio mrtvima gotovo 4.000 nestalih
+- [svet] Kušner i Vitkof o navodnom razgovoru Makrona i Bernama
+- [zdravlje] Toronto proglasio epidemiju majmunskih boginja
+- [ostalo] Tanker sa LNG gasom, pogođen projektilom, se zapalio se kod Omana
 
 Uncategorized sample (for tuning):
-- „Rodni list” Zvornika sačuvan u Dubrovačkom arhivu | https://www.politika.rs/scc/clanak/809440/rodni-list-zvornika-sacuvan-u-dubrovackom-arhivu | tags: []
-- Beograd: komunalaci na terenu, posuto više od 220 tona soli | https://www.politika.rs/scc/clanak/809609/beograd-komunalaci-na-terenu-posuto-vise-od-220-tona-soli | tags: []
-- Odbor za zaštitu životne sredine o „Jadru”, „Rogozni” i rudarenju na istoku Srbije | https://www.politika.rs/scc/clanak/809606/odbor-za-zastitu-zivotne-sredine-o-jadru-rogozni-i-rudarenju-na-istoku-srbije | tags: []
-- Povećan broj pacijenata sa povredama na ledu u Čačku | https://www.politika.rs/scc/clanak/809603/povecan-broj-pacijenata-sa-povredama-na-ledu-u-cacku | tags: []
+- Tanker sa LNG gasom, pogođen projektilom, se zapalio se kod Omana | https://www.politika.rs/scc/clanak/809770/tanker-sa-lng-gasom-pogoden-projektilom-se-zapalio-se-kod-omana | tags: []
+- El Ninjo preti Balkanu, temperature i do minus 15 | https://www.politika.rs/scc/clanak/809765/el-ninjo-preti-balkanu-temperature-i-do-minus-15 | tags: []
+- Demokrate žele da reformišu Vrhovni sud SAD | https://www.politika.rs/scc/clanak/809762/demokrate-zele-da-reformisu-vrhovni-sud-sad | tags: []
+- Princ Hari očekuje pomirenje sa porodicom u budućnosti | https://www.politika.rs/scc/clanak/809761/princ-hari-ocekuje-pomirenje-sa-porodicom-u-buducnosti | tags: []
+- NASA objavile prve snimke novog teleskopa | https://www.politika.rs/scc/clanak/809752/nasa-objavile-prve-snimke-novog-teleskopa | tags: []
+- Pentagon ukida izraz „prijateljska vatra” i uvodi termin „pogrešno ciljanje” | https://www.politika.rs/scc/clanak/809748/pentagon-ukida-izraz-prijateljska-vatra-i-uvodi-termin-pogresno-ciljanje | tags: []
 
 ## RTS
-Categories: {"drustvo":5,"ekonomija":5,"hronika":1,"ostalo":3,"politika":5,"kultura":1}
-- [drustvo] Savet REM-a Pinku izrekao meru zabrane oglašavanja, Tanjugu i K1 upozorenje
-- [drustvo] Savet REM-a usvojio pravilnik za izbor članova upravnih odbora RTS-a i RTV-a
-- [drustvo] Odbor odložio pokretanje postupka za izbor devetog člana Saveta REM-a
-- [ekonomija] Fiskalni savet: Javne finansije stabilne, ali nespremne za predstojeće izazove
-- [drustvo] Do kraja decembra još dve isplate za povraćaj dela školarina studentima
-- [ekonomija] Srbija proizvodi sve manje struje, a troši sve više - ima li opravdanja za poskupljenje
-
-Uncategorized sample (for tuning):
-- Analogija: Aleksandar Stanković o iskustvima sa HRT-a – kada jedno novinarsko pitanje pokrene zahteve za smenu | https://www.rts.rs/vesti/podkast/6098323/analogija-aleksandar-stankovic-o-iskustvima-sa-hrt-a--kada-jedno-novinarsko-pitanje-pokrene-zahteve-za-smenu.html | tags: ["Podkast"]
-- Kisač: Kako zaštititi žitarice od mraza? | https://www.rts.rs/vesti/srbija-danas/6097510/kisac-kako-zastititi-zitarice-od-mraza.html | tags: ["Srbija danas"]
-- Zorana Mihajlović: Za kandidaturu mi nedostaje još 208 potpisa | https://www.rts.rs/vesti/predsednicki-izbori-2026/6100598/zorana-mihajlovic-predsednik-izbori.html | tags: ["Predsednički izbori 2026"]
+Categories: {"svet":1,"region":1,"hronika":3,"ekonomija":4,"drustvo":5,"politika":5,"zivot":1}
+- [svet] Filmsko bekstvo iz "Harena" – Belgijanka osuđena za ubistvo supruga pobegla zamenivši odeću sa ćerkom
+- [region] Održana komemoracija porodici Zec, Pupovac osudio zloupotrebu tragedije
+- [hronika] Osmoro uhapšenih zbog sumnje na zloupotrebe u prodaji robe uvezene iz Turske
+- [ekonomija] Burna sednica Odbora za poljoprivredu; Glamočić: Nedostajaće vam oko 40 milijardi za agrarni budžet
+- [drustvo] Nasilnik bira žrtvu, a institucije često zakažu – 14 femicida i 14 pokušaja od početka godine
+- [politika] Čupić sa predstavnicima verskih zajednica: Vrata Narodne skupštine biće jednako otvorena za svakog od vas
