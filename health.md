@@ -1,99 +1,107 @@
 # Vesti health report
 
-Run: 2026-12-08T14:42:57.701Z  |  items: 285  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-09T01:44:13.474Z  |  items: 285  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [N1] 29% of stories are uncategorized ("Ostalo"). Common words in them: srbiji(2), putevi(1), srbije(1), upozorenje(1), lediti(1), visednevnog(1), smrzavanja(1), grejanje(1). Add section names / keyword stems in lib/classify.js.
-2. **MED** [Politika] 40% of stories are uncategorized ("Ostalo"). Common words in them: sinisa(1), obrazlozio(1), odustajanje(1), otplate(1), emiratima(1), bitkoin(1), porastao(1), upozorenje(1). Add section names / keyword stems in lib/classify.js.
-3. **LOW** [B92] Possible ads NOT flagged: "Mali objasnio Šoškiću: Taj novac smo 2022. dobili jeftino, pod veoma povoljnim uslovima"
-4. **LOW** [Blic] Possible ads NOT flagged: "Besplatni mamografski pregledi sutra u Domu zdravlja Niš: Evo kome se preporučuje"
+1. **MED** [Politika] 40% of stories are uncategorized ("Ostalo"). Common words in them: ujutru(1), poledica(1), ponegde(1), evropska(1), demokratija(1), pendrekom(1), tirani(1), molotovljevi(1). Add section names / keyword stems in lib/classify.js.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 45 | 0.0h | 100% | 29% | 0 |
-| Nova.rs | yes | 50 | 0.0h | 100% | 0% | 0 |
-| B92 | yes | 80 | 0.2h | 95% | 1% | 0 |
-| Blic | yes | 70 | 0.2h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.2h | 100% | 40% | 0 |
-| RTS | yes | 20 | 0.0h | 100% | 5% | 0 |
+| N1 | yes | 45 | 2.8h | 100% | 11% | 2 |
+| Nova.rs | yes | 50 | 1.6h | 100% | 2% | 0 |
+| B92 | yes | 80 | 2.7h | 96% | 5% | 1 |
+| Blic | yes | 70 | 0.9h | 100% | 1% | 1 |
+| Politika | yes | 20 | 0.6h | 100% | 40% | 0 |
+| RTS | yes | 20 | 2.0h | 100% | 5% | 0 |
 
 ## Front page right now
-1. [multi, 6 outlets, score 69] Sednica Odbora za finansije – Mali odgovara na pitanja o prevremenoj otplati kredita UAE
-   - also (politika): Siniša Mali obrazložio odustajanje od otplate duga Emiratima
-   - also (b92): Mali: Abu Dabi tražio prevremenu otplatu duga; Otplatom bismo uštedeli 40 miliona dolara kamata
-   - also (n1): Šoškić ukazuje da prevremena otplata kredita Emiratima "nije predviđena na način koji je Mali opisao"
-   - also (b92): Mali odgovorio Džunićevoj: Prevremena otplata UAE ne bi uticala na likvidnost, trebalo je to da uradimo
-   - also (blic): Mali napustio Skupštinu! Šoškić: Kako ste pisali Emiratima? Oči u oči na sednici Odbora za finansije (FOTO)
-   - also (nova): Šoškić: Predstavnici NBS ne prisustvuju sednici Odbora za finansije, samo su dostavili saopštenje
-   - also (n1): Šoškić: Predstavnici NBS ne prisustvuju sednici Odbora za finansije, samo su dostavili saopštenje
-   - also (b92): Dostavili saopštenje: Predstavnici NBS ne prisustvuju sednici Odbora za finansije
-2. [multi, 4 outlets, score 45.8] Istorijski presedan u Nemačkoj – kandidat AfD-a Ulrih Zigmund izabran za premijera Saksonije-Anhalt
-   - also (blic): Prvo oglašavanje Merca nakon političkog zemljotresa: Evo šta je rekao nakon što je Zigmund iz AfD-a postao premijer pokrajine Saksonija-Anhalt
-   - also (blic): HAOS U NEMAČKOJ! Zakletvu prekinuo alarm, deo poslanika mu okrenuo leđa: Oglasio se Ulrih Zigmund, prvi pokrajinski premijer AfD-a
-   - also (n1): Ko je Ulrih Zigmund, prvi pokrajinski premijer AfD-a u Nemačkoj
-   - also (nova): Pao politički tabu u Nemačkoj: AfD preuzima vlast, Zigmund postao premijer Saksonije-Anhalt
-   - also (blic): ŠOK U NEMAČKOJ - AFD DOŠAO NA VLAST Istorijski preokret! Krajnja desnica dobila prvog premijera i preuzela pokrajinu
-3. [multi, 4 outlets, score 44.9] Podignute optužnice protiv troje inspektora socijalne zaštite zbog slučaja Doma za stare "Ivanović"
-   - also (n1): Optužnica protiv tri inspektora i dva načelnika zbog propusta u nadzoru doma za stare u Barajevu u kojem je stradalo 11 ljudi
-   - also (blic): Podignuta optužnica zbog nezakonitog izdavanja licence domu "Ivanović": Inspektori mu omogućili rad iako nije ispunjavao uslove, 11 ljudi stradalo u požaru
-   - also (nova): Podignuta optužnica protiv petoro inspektora u Ministarstvu rada: Domu "Ivanović", u kojem je izbio požar, nezakonito produžavali licence
-4. [multi, 3 outlets, score 38.5] "Đavo bi ga znao kako će proći premijera": Milenković na scenu Zvezdara teatra postavlja komad u kom igraju i Jovo Maksić i Stefan Vukić
-   - also (blic): "Nadamo da ćemo biti spaseni kao i svi vi sa nama koji budete gledali predstavu": Radoslav Milenković o premijeri komada "Đavo bi ga znao" u Zvezdara teatru
-   - also (b92): "Đavo bi ga" znao stiže u Zvezdara teatar: Premijera nove predstave, poznata glumačka imena na sceni
-5. [multi, 3 outlets, score 38] Putevi Srbije: Upozorenje na sneg i kišu koja će se lediti na tlu
-   - also (blic): Opasna poledica preti i večeras, upravo se oglasili RHMZ i "Putevi Srbije": Cela Srbija pod alarmom, veći deo u višem stepenu upozorenja
-   - also (politika): Novo upozorenje za Srbiju: večeras ledena kiša, ujutru poledica
-6. [multi, 3 outlets, score 36.8] Brnabić: SNS je apsolutno opredeljena da ostane deo Evropske narodne stranke
-   - also (rts): Evropska narodna partija suspendovala SNS na godinu dana
-   - also (politika): Brnabić o potezu PES-a: Podržali smo vas u Evropi, a vi se hvalite našom suspenzijom
-   - also (blic): Članica crnogorskog PES glasala za suspenziju SNS iz Evropske narodne partije, Brnabić poručila: "Objava najbolje govori o tome ko i kako u regionu neguje dobrosusedske odnose"
-7. [multi, 3 outlets, score 35.5] Sahranjen Tomislav Toma Trifunović: Sergej umesto govora otpevao narodnu pesmu u očevu čast
-   - also (b92): Sahranjen Tomislav Toma Trifunović
-   - also (blic): (VIDEO) SAHRANJEN TOMA TRIFUNOVIĆ Sergej se pesmom "Nešto mi se pamet pomeravlja" oprostio od oca: "Tata, volimo te"
-8. [multi, 3 outlets, score 35.3] Ministarstvo zdravlja povodom smrti devojčice u Jagodini: "U toku je provera dokumentacije"
-   - also (nova): Ministarstvo zdravlja proverava uzrok smrti devojčice u Jagodini: Zdravstvena inspekcija odmah otišla u Dom zdravlja
-   - also (blic): Oglasilo se Ministarstvo zdravlja povodom smrti dvoipogodišnje devojčice u Jagodini: "Inspekcija na terenu, proverava se da li je bilo propusta"
-9. [multi, 3 outlets, score 34.9] Uhapšen 15-godišnjak zbog sumnje da je izazvao požar u teretani u Rakovici
-   - also (nova): Policija uhapsila maloletnika (15), zapalio teretanu u Rakovici
-   - also (blic): Uhapšen petnaestogodišnjak zbog izazivanja požara u teretani u Rakovici
-10. [multi, 3 outlets, score 34.1] Uhapšeni v. d. načelnika Gradske uprave i koordinator Komunalne milicije u Kragujevcu
-   - also (nova): Ovako je uhapšena bivša načelnica komunalaca u Kragujevcu: Bojana se sumnjiči da je tri godine "muljala" sa kaznama, pa oštetila budžet grada FOTO
-   - also (blic): (foto) Ovo je bivša načelnica komunalaca u Kragujevcu koja je uhapšena u akciji protiv korupcije: Sumnja se da je tri godine "muljala" sa kaznama, pa oštetila budžet grada
+1. [multi, 5 outlets, score 57] Ponovo se oglaso RIK o potpisima podrđke Nestoroviću: "Obavestićemo tužilaštvo"
+   - also (rts): RIK: Nestorović da dostavi još najmanje 5.123 potpisa, obavestićemo tužilaštvo o prikupljanju podrške u Vlasotincu
+   - also (b92): Oglasio se RIK: Nestorović nema dovoljno potpisa za kandidaturu; Ima rok od 48 sati, evo šta mora da dostavi
+   - also (n1): RIK jednoglasno odlučio da obavesti tužilaštvo o nepravilnostima sa skupljanjem potpisa za kandidaturu Nestorovića
+   - also (nova): RIK jednoglasno odlučio da obavesti tužilaštvo o nepravilnostima sa skupljanjem potpisa za kandidaturu Nestorovića
+   - also (blic): Nestorović nema dovoljno potpisa za kandidaturu! RIK mu daje rok od 48 sati, evo šta mora da dostavi: Pominje se i da će obavestiti tužilaštvo (VIDEO)
+2. [multi, 4 outlets, score 48.7] Đokić: Sistem odlučivanja kroz plenume mogao bi da bude izmenjen radi veće operativnosti
+   - also (n1): Đokić: Studenti moraju da nađu neki modifikovani model odlučivanja radi operativnosti
+   - also (nova): Đokić: Sistem odlučivanja studenata kroz plenume bi mogao da bude modifikovan radi brzine i operativnosti
+   - also (blic): Rektor Đokić o sistemu odlučivanja studenata: Moraju da nađu neki drugi, modifikovani model, koji bi bio brži i operativniji
+3. [multi, 4 outlets, score 47.5] Održana konstitutivna sednica Hrvatskog nacionalnog vijeća, Jasna Vojnić ponovo predsednica
+   - also (nova): Jasna Vojnić ponovo izabrana za predsednicu HNV-a: Nastavljamo započete projekte
+   - also (n1): Jasna Vojnić ponovo izabrana za predsednicu HNV-a: Nastavljamo započete projekte
+   - also (blic): Održana konstitutivna sednica Hrvatskog nacionalnog veća, Jasna Vojnić ponovo predsednica
+4. [multi, 4 outlets, score 42.9] Uhapšeni osumnjičeni za teško ubistvo u Novom Sadu
+   - also (b92): Uhapšene dve osobe zbog ubistva u Novom Sadu; Telo držali u kući, pa ga sakrili na deponiji
+   - also (n1): Uhapšena dvojica Novosađana zbog sumnje da su ubili muškarca, a potom sakrili telo
+   - also (nova): Uhapšeni osumnjičeni za teško ubistvo u Novom Sadu: Muškarca pretukli u kući, telo sakrili na divljoj deponiji pored Dunava
+5. [multi, 4 outlets, score 42.9] Požar kod Kraljeva, gori proizvodna hala
+   - also (n1): Požar kod Kraljeva, gori proizvodna hala od 600 kvadrata
+   - also (nova): Požar kod Kraljeva: Gori proizvodna hala od 600 kvadrata
+   - also (blic): Veliki požar kod Kraljeva, gori proizvodna hala: Veliki broj vatrogasaca na terenu
+6. [multi, 4 outlets, score 42.8] VJT: Zaključak povodom smrti M.Ž. saopšten kada se porodica upoznala sa predmetom
+   - also (b92): Stigao odgovor: Zašto je VJT tek sada saopštilo zaključak o smrti studentkinje na Filozofskom fakultetu
+   - also (n1): VJT: Predmet o smrti studentkinje okončan u septembru, čekalo se da se porodica upozna sa spisima
+   - also (nova): VJT objašnjava zašto ranije nije saopštilo odluku u vezi sa smrću studentkinje Filozofskog fakulteta
+7. [multi, 3 outlets, score 38.8] Tramp proglasio Nidala Hasana teroristom
+   - also (politika): Tramp: Napad na Fort Hud 2009. godine proglašen terorističkim
+   - also (blic): "To je bio akt terorizma!" Tramp doneo odluku o napadu u Fort Hudu, menja se i broj žrtava
+8. [multi, 3 outlets, score 37.8] Šok u Beloj kući; Trampa napušta ključni saradnik
+   - also (politika): Direktor komunikacija napušta Belu kuću
+   - also (blic): Kraj dugogodišnje saradanje: Trampov važan saradnik napušta Belu kuću
+9. [multi, 3 outlets, score 34.5] U Tirani Molotovljevi kokteli i suzavac
+   - also (n1): Sukobi na protestu u Tirani: Na policiju bačeni Molotovljevi kokteli, više povređenih
+   - also (blic): (Foto) Poslanik povređen, hitno prevezen u bolnicu! Bukti rat na ulicama Tirane: Demonstranti bacali Molotovljeve koktele, policija uzvratila vodenim topovima i suzavcima
+10. [multi, 3 outlets, score 34.2] Šta se dešavalo sa potpisima za Nestorovića? RIK otkrio nepravilnosti, CRTA najavljuje krivičnu prijavu
+   - also (nova): CRTA podnosi krivičnu prijavu zbog potpisa za Nestorovićevu kandidaturu
+   - also (n1): Crta podnosi krivičnu prijavu zbog potpisa za Nestorovićevu kandidaturu
+   - also (b92): RIK: Moguće podnošenje krivične prijave zbog sumnje na falsifikovanje potpisa za kandidaturu Nestorovića
 
 ## Details
 ### N1
-Categories: {"zivot":6,"hronika":7,"ostalo":13,"zdravlje":2,"ekonomija":5,"svet":3,"drustvo":1,"politika":7,"region":1}
+Categories: {"zivot":3,"svet":13,"ekonomija":3,"region":3,"drustvo":5,"hronika":6,"ostalo":5,"politika":6,"kultura":1}
+Flagged:
+- (self) Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
+- (self) Novi dan: Evropa - zabrinjavajući rast krajnje desnice <https://n1info.rs/najave-emisija/novi-dan-evropa-zabrinjavajuci-rast-krajnje-desnice/>
 Uncategorized sample:
-- Putevi Srbije: Upozorenje na sneg i kišu koja će se lediti na tlu <https://n1info.rs/vesti/putevi-srbije-upozorenje-na-sneg-i-kisu-koja-ce-se-lediti-na-tlu/> tags=["Vesti","led","ledena kiša","poledica","sneg","putevi srbije"]
-- "Posle višednevnog smrzavanja grejanje smo imali samo 30 sati": U delu Zemunu ponovo hladni radijatori <https://n1info.rs/vesti/posle-visednevnog-smrzavanja-grejanje-smo-imali-samo-30-sati-u-delu-zemunu-ponovo-hladni-radijatori/> tags=["Vesti","beogradske elektrane","grejanje","kvar","zemun"]
-- DRI: Revizija RTS-a planirana po propisanom postupku, odluku donosi Savet, a ne pojedinac <https://n1info.rs/vesti/dri-revizija-rts-a-planirana-po-propisanom-postupku/> tags=["Vesti","državna revizorska institucija","beograd u pokretu","dri"]
-- Pašalić o opomeni Agencije zbog neprijavljenog oružja: Naknadno sam ga prijavio, ne razmišljam o ostavci <https://n1info.rs/vesti/pasalic-agencija-neprijavljeno-oruzje-ostavka/> tags=["Vesti","zoran pašalić","jelena jerinić","opomena","ostavka","agencija za sprečavanje korupcije"]
-- Tema jutra: Kakve "odlučne promene" u finansijama nam trebaju? <https://n1info.rs/video/novi-dan/tema-jutra-kakve-odlucne-promene-u-finansijama-nam-trebaju/> tags=["Novi dan","slobodan minić","tema jutra","video","novi dan"]
-- Građevinski fakultet o Višegradskoj: Neophodno hitno utvrditi uzroke oštećenja, spremni smo da pomognemo <https://n1info.rs/vesti/gradjevinski-fakultet-spreman-da-pomogne-u-resavanju-problema-u-visegradskoj-potreban-zahtev-nadleznih/> tags=["Vesti","ekspertiza","gak višegradska","radovi","oštećenje","građevinski fakultet u beogradu"]
+- Vazduh u Nišu ponovo izuzetno zagađen, koncentracija štetnih čestica 36 puta povećana <https://n1info.rs/vesti/grad-nis-zagadjen-vazduh-koncentracija-stetnih-cestica-36-puta-veca/> tags=["Vesti","pm","čestice","zagađenje vazduha","grad niš","vazduh"]
+- Jasna Vojnić ponovo izabrana za predsednicu HNV-a: Nastavljamo započete projekte <https://n1info.rs/vesti/jasna-vojnic-ponovo-izabrana-za-predsednicu-hnv-a-nastavljamo-zapocete-projekte/> tags=["Vesti","hnv","jasna vojnić"]
+- Global fokus: Još jedna ratna zima <https://n1info.rs/video/global-fokus/global-fokus-jos-jedna-ratna-zima/> tags=["Global fokus","emisija","global fokus","video"]
+- Dnevnik u 19 (7.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-7122026/> tags=["Dnevnik","video","dnevnik u 19","dnevnik","vesti"]
+- Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/> tags=["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
 
 ### Nova.rs
-Categories: {"drustvo":12,"kultura":3,"zivot":6,"zabava":5,"politika":4,"ekonomija":2,"sport":5,"hronika":9,"svet":4}
+Categories: {"politika":11,"sport":12,"svet":2,"zivot":2,"zabava":9,"drustvo":6,"hronika":6,"ekonomija":1,"ostalo":1}
+Uncategorized sample:
+- Dnevnik - Cela emisija - 7.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-7122026/> tags=["Emisije","dnevnik cela emisija"]
 
 ### B92
-Categories: {"sport":11,"drustvo":3,"ekonomija":11,"zdravlje":4,"zivot":16,"svet":17,"zabava":5,"ostalo":1,"hronika":5,"kultura":3,"politika":3,"tehnologija":1}
+Categories: {"ostalo":4,"drustvo":3,"sport":16,"svet":11,"politika":9,"zivot":18,"zabava":2,"ekonomija":6,"hronika":4,"zdravlje":2,"kultura":3,"region":1,"tehnologija":1}
+Flagged:
+- (sponsored) Milioniti let u 2026: SMATSA u korak sa porastom vazdušnog saobraćaja <https://www.b92.net/biz/promo/promo/291781/milioniti-let-u-2026-smatsa-u-korak-sa-porastom-vazdusnog-saobracaja/vest>
 Uncategorized sample:
-- Media: This candidate is currently leading the race for Prime Minister; "D-Day" revealed <https://www.b92.net/english/politics/291733/students-to-decide-on-prime-minister-designate-on-wednesday-december-9/vest> tags=["Najnovije"]
+- Na današnji dan, 9. decembar <https://www.b92.net/info/razno/291821/na-danasnji-dan-9-decembar/vest> tags=["Najnovije"]
+- Havarije na vodovodnoj mreži u Čačku: Vode ima ali je pritisak jako slab; Ekipe na terenu <https://www.b92.net/lokal/cacak/servisne-informacije/291858/havarije-na-vodovodnoj-mrezi-u-cacku-oslabljen-pritisak-vode-u-vecem-delu-grada/vest> tags=[]
+- Ovih šest boja obeležiće godinu pred nama, a dizajneri ih obožavaju <https://superzena.b92.net/dom-i-porodica/uredjenje-doma/291788/sest-boja-obelezice-2027-u-uredjenju-doma/vest> tags=[]
+- Zaboravite na rigorozne dijete: 5-4-3-2-1 metoda menja pravila fitnes rutine <https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/291360/fitnes-metoda-5-4-3-2-1-kako-se-izvodi/vest> tags=[]
 
 ### Blic
-Categories: {"zabava":11,"drustvo":7,"zivot":13,"ekonomija":9,"hronika":10,"svet":9,"kultura":5,"politika":5,"zdravlje":1}
+Categories: {"politika":13,"svet":14,"region":1,"ekonomija":6,"ostalo":1,"zabava":16,"hronika":6,"zivot":5,"kultura":1,"zdravlje":2,"tehnologija":3,"drustvo":2}
+Flagged:
+- (promo) Uzeo kovertu sa dečijim vaučerima vrednim 20.000 dinara usred tržnog centra u Beogradu! Kamere zabeležile sve, vlasnici stajali samo nekoliko metara pored (Video) <https://www.blic.rs/vesti/beograd/uzeo-kovertu-sa-decijim-vaucerima-vrednim-20000-dinara-usred-trznog-centra-u-beogradu/grd9h9l>
+Uncategorized sample:
+- Naslovna strana za 9.12. <https://www.blic.rs/print/naslovna-strana-za-912/vm0jl39> tags=[]
 
 ### Politika
-Categories: {"svet":5,"ostalo":8,"politika":5,"ekonomija":2}
+Categories: {"ostalo":8,"svet":3,"sport":4,"politika":4,"drustvo":1}
 Uncategorized sample:
-- Siniša Mali obrazložio odustajanje od otplate duga Emiratima <https://www.politika.rs/scc/clanak/809913/sinisa-mali-obrazlozio-odustajanje-od-otplate-duga-emiratima> tags=[]
-- Bitkoin porastao na 43.940 evra <https://www.politika.rs/scc/clanak/809932/bitkoin-porastao-na-43-940-evra> tags=[]
-- Novo upozorenje za Srbiju: večeras ledena kiša, ujutru poledica <https://www.politika.rs/scc/clanak/809931/novo-upozorenje-za-srbiju-veceras-ledena-kisa-ujutru-poledica> tags=[]
-- U četvrtak delovi Voždovca i Zemuna bez vode <https://www.politika.rs/scc/clanak/809929/u-cetvrtak-delovi-vozdovca-i-zemuna-bez-vode> tags=[]
-- SZO upozorava na opasnost od širenja ebole u istočnom Kongu zbog izbijanja novih sukoba <https://www.politika.rs/scc/clanak/809927/szo-upozorava-na-opasnost-od-sirenja-ebole-u-istocnom-kongu-zbog-izbijanja-novih-sukoba> tags=[]
-- Srbija od 1. februara 2027. u sistemu digitalnih ATA karneta <https://www.politika.rs/scc/clanak/809925/srbija-od-1-februara-2027-u-sistemu-digitalnih-ata-karneta> tags=[]
+- Ujutru mraz i poledica, ponegde slab sneg <https://www.politika.rs/scc/clanak/810080/ujutru-mraz-i-poledica-ponegde-slab-sneg> tags=[]
+- Evropska demokratija pod pendrekom <https://www.politika.rs/scc/clanak/810077/evropska-demokratija-pod-pendrekom> tags=[]
+- U Tirani Molotovljevi kokteli i suzavac <https://www.politika.rs/scc/clanak/810067/u-tirani-molotovljevi-kokteli-i-suzavac> tags=[]
+- Dnjepar i Černigov u mraku <https://www.politika.rs/scc/clanak/810066/dnjepar-i-cernigov-u-mraku> tags=[]
+- Đokić: Plenumi nisu dorasli upravljanju državom <https://www.politika.rs/scc/clanak/810062/dokic-plenumi-nisu-dorasli-upravljanju-drzavom> tags=[]
+- Avganistan uzvratio vazdušnim udarima po Pakistanu <https://www.politika.rs/scc/clanak/810061/avganistan-uzvratio-vazdusnim-udarima-po-pakistanu> tags=[]
 
 ### RTS
-Categories: {"kultura":1,"ekonomija":4,"ostalo":1,"hronika":5,"politika":4,"svet":1,"zivot":2,"drustvo":2}
+Categories: {"politika":6,"hronika":6,"svet":1,"drustvo":4,"ekonomija":1,"zivot":1,"ostalo":1}
 Uncategorized sample:
-- U vranjskom prihvatilištu za odrasla lica topli dom i sigurnost našlo 30 ljudi <https://www.rts.rs/vesti/srbija-danas/6101824/u-vranjskom-prihvatilistu-za-odrasla-lica-topli-dom-i-sigurnost-naslo-30-ljudi.html> tags=["Srbija danas"]
+- Predata dopuna potpisa podrške za kandidaturu Zorane Mihajlović <https://www.rts.rs/vesti/predsednicki-izbori-2026/6102007/predata-dopuna-potpisa-podrske-za-kandidaturu-zorane-mihajlovic.html> tags=["Predsednički izbori 2026"]
