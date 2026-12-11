@@ -1,79 +1,91 @@
 # Feed check
 
-Run: 2026-12-11T07:58:03.898Z
+Run: 2026-12-11T19:54:35.892Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
 | N1 | yes | 46 | https://n1info.rs/feed/ | 46 | 1 |
-| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +78) | 76 | 0 |
+| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 1 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +78) | 77 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
-| Politika | **NO** | 0 | - | 0 | 0 |
+| Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"region":3,"ostalo":6,"svet":13,"drustvo":4,"politika":5,"hronika":2,"zivot":8,"ekonomija":3,"sport":1,"kultura":1}
-- [region] Ponovo bačena bomba u dvorište službenika Uprave za izvršenje krivičnih sankcija u Podgorici
-- [ostalo] BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija
-- [svet] Cene nafte pale oko dva posto nakon promene vlasti u Izraelu
-- [drustvo] Gde je i šta radi čuveni penzioner koji je rekao "Mile, sad ili nikad": "Vučiću, pobedila je časna i poštena Srbija"
-- [politika / AD:self] Gledajte UŽIVO Novi dan: Odgovor na opsadu pravde
-- [ostalo] AMSS: Opasnost od poledice na jugozapadu Srbije, sneg u brdskim predelima
-  - flagged (self): Gledajte UŽIVO Novi dan: Odgovor na opsadu pravde https://n1info.rs/najave-emisija/novi-dan-odgovor-na-opsadu-pravde/
+Categories: {"zivot":3,"ostalo":9,"politika":13,"region":6,"zdravlje":1,"ekonomija":6,"hronika":6,"svet":2}
+- [zivot] Lejdi Gaga u svetu mračne fantastike - otkrivena njena nova uloga
+- [ostalo] EXPO između probijenih rokova i neizvesne budućnosti: Ima li vremena za odluku nove vlasti?
+- [politika] Saičić u Novom Sadu: Predsedničku funkciju vraćamo u okvire ustava, krećemo da gradimo bolju Srbiju
+- [region] Član Kongresa SAD traži da se proveri da li je ukidanje sankcija Dodiku bilo po propisima
+- [zdravlje] Pedijatar Milićević o pneumokoku: Važno je pratiti simptome, čekanje rezultata brisa kod težih infekcija može biti rizično
+- [politika] Vučić: Naša prva pobeda biće da što manje ljudi izađe na predsedničke izbore, Dačić i Karić sateliti Studentske liste
+  - flagged (self): Gledajte Dnevnik u 19h https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/
 
 Uncategorized sample (for tuning):
-- BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija | https://n1info.rs/vesti/birodi-trazi-od-dri-da-izvrsi-reviziju-poslovanja-telekoma-srbija/ | tags: ["Vesti","birodi","revizija","dri","državna revizorska institucija","telekom srbija"]
-- AMSS: Opasnost od poledice na jugozapadu Srbije, sneg u brdskim predelima | https://n1info.rs/vesti/amss-opasnost-od-poledice-na-jugozapadu-srbije-sneg-u-brdskim-predelima/ | tags: ["Vesti","sneg","vožnja","amss","kiša","auto-moto savez"]
-- Jerinić o neprijavljenom oružju Pašalića: Agencija za sprečavanje korupcije ga je sve vreme štitila | https://n1info.rs/vesti/jerinic-o-neprijavljenom-oruzju-pasalica-agencija-za-sprecavanje-korupcije-ga-je-sve-vreme-stitila/ | tags: ["Vesti","zaštitnik građana","zoran pašalić","oružje","agencija za sprečavanje korupcije","jelena jerinić"]
-- Putevi Srbije upozorili vozače na maglu | https://n1info.rs/vesti/putevi-srbije-upozorili-vozace-na-maglu/ | tags: ["Vesti","smanjena vidljivost","putevi srbije","magla","upozorenje","stanje na putevima"]
-- Dnevnik u 19 (9.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-9122026/ | tags: ["Dnevnik","dnevnik u 19","dnevnik","video","vesti"]
-- SBPOK ušao u VJT u Beogradu: Stefanoviću i Markoviću uručeni pozivi na saslušanje u JTOK | https://n1info.rs/vesti/najnovija-vest-sbpok-usao-u-vjt/ | tags: ["Vesti","jtok","nenad stefanović","više javno tužilaštvo","saslušanja","mobilni telefoni"]
+- EXPO između probijenih rokova i neizvesne budućnosti: Ima li vremena za odluku nove vlasti? | https://n1info.rs/vesti/expo-rokovi-dmitri-kerkentzes-ima-li-vremena-za-odluku-nove-vlasti/ | tags: ["Vesti","dimitri kerkentzes","expo 2027","radovi","međunarodni biro za izložbe","gradilište"]
+- Dnevnik u 19 (10.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-10122026/ | tags: ["Dnevnik","dnevnik u 19","video","dnevnik","vesti"]
+- AMSS: Kiša i odroni na putevima, noćas i sneg | https://n1info.rs/vesti/amss-kisa-i-odroni-na-putevima-nocas-i-sneg/ | tags: ["Vesti","amss","stanje na putevima","kiša","sneg","odroni"]
+- Održana komemoracija novinaru portala Žig info Milanu Jovanoviću u prostorijama NUNS | https://n1info.rs/vesti/odrzana-komemoracija-novinaru-portala-zig-info-milanu-jovanovicu-u-prostorijama-nuns/ | tags: ["Vesti","nuns","milan jovanović","komemoracija","žig info","novinar"]
+- Gledajte Dnevnik u 19h | https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/ | tags: ["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
+- Dan uživo (10.12.2026) | https://n1info.rs/video/dan-uzivo/dan-uzivo-10122026/ | tags: ["Dan uživo","video","emisija","dan uživo"]
+- Ponovo radi eUprava - sve usluge koje ne zahtevaju plaćanje takse biće dostupne u toku dana | https://n1info.rs/vesti/ponovo-radi-euprava-sve-usluge-koje-ne-zahtevaju-placanje-takse-bice-dostupne-u-toku-dana/ | tags: ["Vesti","kancelarija za informacione tehnologije","portal","hakovanje","euprava"]
+- Deset organizacija civilnog društva iz država bivše SFRJ traže da arhiv Haškog tribunala ostane u Hagu | https://n1info.rs/vesti/deset-organizacija-civilnog-drustva-iz-drzava-bivse-sfrj-traze-da-arhiv-haskog-tribunala-ostane-u-hagu/ | tags: ["Vesti","haški tribunal","organizacije civilnog društva","eu","bivša jugoslavija","arhiv"]
 
 ## Nova.rs
-Categories: {"drustvo":5,"zabava":9,"zivot":6,"ekonomija":2,"sport":17,"svet":5,"hronika":3,"politika":3}
-- [drustvo] Zahtev za hitan vanredni inspekcijski nadzor nad Planom detaljne regulacije područja Bajdina u Mirijevu
-- [zabava] "Preći sa Betmena na Bonda mi deluje nestvarno": Robert Patinson o novom glumačkom izazovu
-- [zivot] Napravili brod duži od Ajfelovog tornja koji je na šest dana poremetio 12 odsto svetske trgovine
-- [ekonomija] BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija
-- [sport] Odlične vesti za Zvezdu posle pobede u Gruziji: Preskočila jedan korak ka Ligi šampiona, evo šta se sada promenilo
-- [sport] VIDEO Objavljen snimak sa tribina u Gruziji: Pogledajte kako domaći navijači gađaju simpatizere Zvezde, policija pokušava da ih smiri
+Categories: {"sport":15,"ostalo":2,"zabava":9,"politika":6,"hronika":5,"drustvo":2,"kultura":4,"ekonomija":4,"svet":3}
+- [sport] Da li Partizan može da sruši Barselonu posle 16 godina u Beogradu?
+- [ostalo] Dnevnik - Cela emisija - 10.12.2026.
+- [zabava / AD:sponsored] "Kad sam pročitao tu knjigu, odlučio sam da neću imati decu. Hvala ti, mama, na tome": Sin Vedrane Rudan na promociji njene knjige u Beogradu progovorio o njihovom odnosu
+- [politika] Vučić tvrdi da će prva pobeda naprednjaka biti ako što manje ljudi izađe na predsedničke izbore
+- [zabava] Frontmen grupe S.A.R.S. otkriva kako je nastao "Buđav lebac": "Najveći hit smo snimili na plastičnom kompjuterskom mikrofonu"
+- [hronika] "Očekujemo da će se naći kod nas, ne znamo kojom brzinom će ići postupak": Tužilac Radosavljević o hapšenju Vladimira Mandića za kojim je bila raspisana poternica
+  - flagged (sponsored): "Kad sam pročitao tu knjigu, odlučio sam da neću imati decu. Hvala ti, mama, na tome": Sin Vedrane Rudan na promociji njene knjige u Beogradu progovorio o njihovom odnosu https://nova.rs/zabava/showbiz/kad-sam-procitao-tu-knjigu-odlucio-sam-da-necu-imati-decu-hvala-ti-mama-na-tome-sin-vedrane-rudan-na-promociji-njene-knjige-u-beogradu-progovorio-o-njihovom-odnosu/
+
+Uncategorized sample (for tuning):
+- Dnevnik - Cela emisija - 10.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-10122026/ | tags: ["Emisije","dnevnik cela emisija"]
+- Među nama - Cela emisija - 10.12.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-10122026/ | tags: ["Emisije","među nama cela emisija"]
 
 ## B92
-Categories: {"kultura":6,"region":3,"sport":13,"svet":11,"ekonomija":10,"zdravlje":6,"politika":4,"zivot":14,"tehnologija":1,"hronika":4,"drustvo":3,"ostalo":2,"zabava":3}
-- [kultura] Hari Poter dobio neočekivano pojačanje: Mesi stiže na teren za kvidič VIDEO
-- [region] Drama u Podgorici: Bačena bomba ispred kuće službenika UIKS-a
-- [sport] Jokić vidno razočaran: "Nisam gubitnik!" VIDEO
-- [svet] Marta Kos ponovo pomenula Srbiju
-- [sport] Zv3zda
-- [ekonomija] Folksvagen nastavlja da tone: Hitno otpuštaju 7.500 radnika
-
-Uncategorized sample (for tuning):
-- Na današnji dan, 11. decembar | https://www.b92.net/info/razno/292531/na-danasnji-dan-11-decembar/vest | tags: ["Info"]
-- Savršeno uglađena kosa više nije u trendu: Najpoželjnija frizura 90-ih se vratila FOTO | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/292164/najpozeljnija-frizura-devedesetih-se-i-danas-nosi/vest | tags: []
+Categories: {"sport":11,"svet":15,"zivot":21,"zdravlje":3,"hronika":3,"kultura":6,"ekonomija":7,"tehnologija":2,"zabava":4,"politika":4,"region":1,"drustvo":3}
+- [sport] Bogi uporedio Jokića i Šenguna: "Lepo je imati nekoga ko ti je kulturološki blizak"
+- [svet] Putin je zapretio; "Trampu je rečeno..."
+- [zivot] Preminula supruga Džordža R. R. Martina
+- [zdravlje] Bolnica u Madridu obavila transplantaciju pluća kod najmlađeg primaoca organa
+- [sport] Partizan dobro počeo!
+- [svet] Ajzenkot posle sastanka sa Netanjahuom; "Što se Irana tiče..."
 
 ## Blic
-Categories: {"svet":17,"zabava":16,"zivot":6,"hronika":6,"ostalo":2,"zdravlje":2,"ekonomija":7,"drustvo":8,"politika":6}
-- [svet] Putin se ponašao opušteno na godišnjoj konferenciji za novinare uprkos gubicima u Ukrajini: BBC urednik
-- [svet] Udarac na Trampa u Kongresu! Izglasana rezolucija za obustavu rata protiv Irana
-- [zabava] Voditeljka se razvela od pevača, pa saznala da ima opaku bolest, a on se odmah oženio i dobio još jedno dete: "Zovu me rasturačica brakova, a ovo je istina"
-- [zivot] Od garaže do raja: Roditelji pretvorili skromnih 35 kvadrata u stan iz snova za svog sina, njihova ideja postala viralna (Video)
-- [hronika] Eksplozija u Podgorici: Bačena bomba na kuću službenika Uprave za izvršenje krivičnih sankcija, pričinjena veća materijalna šteta
-- [svet] "Rekao sam im da krenu na Iran, to bih u potpunosti podržao": Prvo oglašavanje smenjenog Netanjahua: Tvrdi da su izbori pokradeni i poručuje - "Vratićemo se"
-
-Uncategorized sample (for tuning):
-- Zašto u nordijskim jezicima nema reči koja znači 'molim' | https://www.blic.rs/bbc/zasto-u-nordijskim-jezicima-nema-reci-koja-znaci-molim/l1nky51 | tags: []
-- Naslovna strana za 11.12. | https://www.blic.rs/print/naslovna-strana-za-1112/r4fc1hm | tags: []
+Categories: {"zabava":18,"ekonomija":10,"hronika":4,"svet":8,"zdravlje":3,"zivot":6,"politika":8,"drustvo":9,"kultura":4}
+- [zabava] JEDAN POSEBAN UKRAS SLAMA SRCA! Milica Mitrović pokazala novogodišnju jelku, a zbog ovog prizora mnogi su ostali bez reči (Video)
+- [ekonomija] Kerkentzes i Jerinić o pripremama za Ekspo 2027 i narednim koracima: "Nadamo se da ćemo u naredne dve nedelje imati više informacija o predaji ključeva"
+- [hronika] "Trebalo je da slaviš, ali danas nebo slavi!" Potresne reči posvećene stradalom Andriji Filiću slamaju srca: "Samo nekoliko dana delilo te je od rođendana, sve je stalo surovo i nepravedno"
+- [svet] Benjamin Netanjahu: Ključni trenuci u političkoj karijeri izraelskog lidera
+- [zdravlje] Čopor pasa izujedao dete (10) u Železniku! Hitno prevezeno u bolnicu
+- [zivot] Tinejdžer (17) ponosno doneo prvu platu kući, a otac mu odmah ispostavio račun: Zbog onoga što je tražio od sina izbio haos u kući
 
 ## Politika
-FAILED: no working feed
-Tried: https://www.politika.rs/rss (HTTP_403) | https://www.politika.rs/rss/ (HTTP_403) | https://www.politika.rs (HTTP_403)
-Categories: {}
+Categories: {"ostalo":7,"svet":8,"politika":2,"drustvo":1,"sport":1,"region":1}
+- [ostalo] Javni dug Srbije na kraju oktobra 42,1 milijardu evra
+- [svet] Netanjahu obećao podršku Ajzenkotu za napad na Iran
+- [ostalo] Saičić u Subotici najavio i promenu lokalne vlasti
+- [ostalo] Kerkentzes: Paviljoni za Ekspo verovatno neće biti spremni za primopredaju 23. decembra
+- [ostalo] Kompromitovani podaci 500.000 putnika Rajanera
+- [ostalo] Milenijum tim: Projekat nije doveden u pitanje
+
+Uncategorized sample (for tuning):
+- Javni dug Srbije na kraju oktobra 42,1 milijardu evra | https://www.politika.rs/scc/clanak/810833/javni-dug-srbije-na-kraju-oktobra-42-1-milijardu-evra | tags: []
+- Saičić u Subotici najavio i promenu lokalne vlasti | https://www.politika.rs/scc/clanak/810805/saicic-u-subotici-najavio-i-promenu-lokalne-vlasti | tags: []
+- Kerkentzes: Paviljoni za Ekspo verovatno neće biti spremni za primopredaju 23. decembra | https://www.politika.rs/scc/clanak/810816/kerkentzes-paviljoni-za-ekspo-verovatno-nece-biti-spremni-za-primopredaju-23-decembra | tags: []
+- Kompromitovani podaci 500.000 putnika Rajanera | https://www.politika.rs/scc/clanak/810832/kompromitovani-podaci-500-000-putnika-rajanera | tags: []
+- Milenijum tim: Projekat nije doveden u pitanje | https://www.politika.rs/scc/clanak/810831/milenijum-tim-projekat-nije-doveden-u-pitanje | tags: []
+- Pentagon objavio 81 novi zapis o NLO, među njima i neobičan izveštaj o „oblaku dima” | https://www.politika.rs/scc/clanak/810825/pentagon-objavio-81-novi-zapis-o-nlo-medu-njima-i-neobican-izvestaj-o-oblaku-dima | tags: []
+- Šef „Majkrosofta” strahuje od udara veštačke inteligencije na kritičnu infrastrukturu | https://www.politika.rs/scc/clanak/810822/sef-majkrosofta-strahuje-od-udara-vestacke-inteligencije-na-kriticnu-infrastrukturu | tags: []
 
 ## RTS
-Categories: {"svet":4,"drustvo":7,"ekonomija":2,"hronika":2,"zivot":2,"politika":3}
-- [svet] Rusi lansirali krstareće rakete, pogođen Južni most u Kijevu; Putin: Zauzimanje Donbasa neizbežno
-- [drustvo] Birodi traži od DRI da izvrši reviziju poslovanja Telekoma Srbija
-- [ekonomija] Kursna lista za 11. decembar 2026.
-- [drustvo] Obustavljeni radovi na zgradi gimnazije "Stevan Sremac" u Nišu, roditelji zabrinuti za bezbednost
-- [hronika] Otac devojčice preminule u Jagodini hitno prebačen u UKC Kragujevac, njen brat i sestra na lečenju u Tiršovoj
-- [drustvo] Novogodišnji paketići od Lukoila za đake škole "Boško Buha" i nastavak višegodišnje podrške
+Categories: {"politika":8,"drustvo":4,"ekonomija":4,"zivot":1,"region":1,"hronika":2}
+- [politika] Rašković Ivić: Očekujem pobedu Saičića u prvom krugu; Vuletić: Karić bi mogao da osvoji više glasova od Dačića
+- [politika] Cena predsedničkih izbora – koliko novca dobijaju kandidati, ko ga vraća, a ko kontroliše potrošnju
+- [drustvo] Komemoracija Milanu Jovanoviću – novinaru koji nije umeo ni želeo da ćuti
+- [drustvo] Načelnica pulmologije u Tiršovoj: Deca iz Jagodine stabilno, čekaju se rezultati analiza
+- [politika] Kampanja za predsedničke izbore 11. decembar
+- [politika] Radojević za RTS: Prekidanje turnira zabrinjavajuće jer je usmereno protiv dece
