@@ -1,107 +1,92 @@
 # Vesti health report
 
-Run: 2026-12-10T18:38:28.828Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-11T07:58:28.024Z  |  items: 266  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [N1] 34% of stories are uncategorized ("Ostalo"). Common words in them: uzivo(2), putevi(1), srbije(1), kolovozi(1), vlazni(1), nizim(1), predelima(1), snega(1). Add section names / keyword stems in lib/classify.js.
-2. **MED** [Politika] 40% of stories are uncategorized ("Ostalo"). Common words in them: beogradu(1), preti(1), obustava(1), grejanja(1), serbedzija(1), vraca(1), beogradsku(1), publiku(1). Add section names / keyword stems in lib/classify.js.
-3. **LOW** [Nova.rs] Possible ads NOT flagged: "Izložba fotografija "Beyond" Srđana Petrovića u galeriji "X vitamin": Promocija brenda "Maison Voyage""
-4. **LOW** [B92] Possible ads NOT flagged: "Promocije i druženje sa piscima u Noći knjige"
+1. **HIGH** [Politika] No working feed. Tried: https://www.politika.rs/rss (HTTP_403) | https://www.politika.rs/rss/ (HTTP_403) | https://www.politika.rs (HTTP_403). Find the current RSS URL (page source: link rel=alternate) and put it first in lib/sources.js.
+2. **MED** [B92] Feed links point to another website: 4 links to other websites dropped. The outlet may have moved domains (lib/sources.js).
+3. **LOW** [B92] Possible ads NOT flagged: "Promocije i druženje sa piscima u Noći knjige"
+4. **LOW** [Politika] Icon address returns HTTP 403 (text/html); the app shows a colored dot instead. Find the current icon (page source: link rel=icon / apple-touch-icon) and update icon in lib/sources.js.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 47 | 0.0h | 100% | 34% | 5 |
-| Nova.rs | yes | 50 | 0.0h | 100% | 2% | 1 |
-| B92 | yes | 80 | 0.0h | 95% | 5% | 1 |
-| Blic | yes | 70 | 0.0h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 40% | 0 |
-| RTS | yes | 20 | 0.0h | 100% | 5% | 0 |
+| N1 | yes | 46 | 0.1h | 100% | 13% | 1 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 0% | 0 |
+| B92 | yes | 80 | 0.0h | 95% | 3% | 0 |
+| Blic | yes | 70 | 0.0h | 100% | 3% | 0 |
+| Politika | **NO** | 0 | - | 0% | 0% | 0 |
+| RTS | yes | 20 | 0.0h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 6 outlets, score 68] Stefanović potvrdio da su pripadnici SBPOK bili u VJT: "Predao sam telefone u skladu sa zahtevom"
-   - also (politika): Tužilac Stefanović predao mobilne telefone po zahtevu JTOK-a
-   - also (rts): Pripadnici SBPOK ušli u VJT u Beogradu, Stefanoviću i Markoviću uručeni pozivi na saslušanje
-   - also (blic): Tužilac Stefanović potvrdio da su pripadnici SBPOK bili u VJT: "Predao sam telefone, očekujem isto postupanje i prema Zagorki Dolovac"
-   - also (n1): N1 saznaje: SBPOK ušao u VJT u Beogradu
-   - also (nova): SAZNAJEMO Pripadnici SBPOK ušli u beogradski VJT: Oduzeli telefone Nenadu Stefanoviću i njegovom zameniku Miodragu Markoviću, pa im uručili pozive za saslušanje
-2. [multi, 5 outlets, score 54.8] Podignuta optužnica zbog nesreće u Kraljevu u kojoj je stradala petogodišnja devojčica
-   - also (n1): Podignuta optužnica zbog nesreće na gradskom keju u Kraljevu u kojoj je stradala petogodišnja devojčica
-   - also (b92): Podignuta optužnica za saobraćajnu nesreću u kojoj je poginula devojčica u Kraljevu
-   - also (nova): Podignuta optužnica zbog nesreće na gradskom keju u Kraljevu u kojoj je stradala petogodišnja devojčica
-   - also (blic): Pokosio majku sa dve ćerke u Kraljevu, devojčica (5) stradala, beba teško povređena! Podignuta optužnica protiv Julijana: Osumnjičen da je preticao, pa izleteo sa kolovoza
-3. [multi, 3 outlets, score 37.5] Čupić: Ne možemo doneti konačan stav o daljim koracima za Ekspo zbog nedostatka informacija
-   - also (blic): Čupić: Trenutno ne možemo doneti konačan stav o koracima za Ekspo (Foto)
-   - also (politika): Čupić: Još nemamo konačan stav o Ekspu
-4. [multi, 3 outlets, score 37.5] Uhapšeno još dvoje saizvršilaca pljačke u centru Beograda: Iz sefa izneli 100.000 evra u novcu i nakitu
-   - also (blic): Upali u kuću u centru Beograda prerušeni u radnike, pa ukrali sef sa 100.000 evra i zlatnim nakitom! Plen izneli na građevinskim kolicima: Određen pritvor još dvojici saučesnika u krađi
-   - also (nova): Uhapšena još dva osumnjičena za pljačku sefa u Svetogorskoj ulici: Ukrali 50.000 evra, četiri miliona dinara i zlatni nakit
-5. [multi, 3 outlets, score 35.2] Odbor za kontrolu službi bezbednosti će pomoći tužilaštvu jer BIA ne sarađuje
-   - also (nova): Odbor Skupštine Srbije za kontrolu službi bezbednosti će pomoći tužilaštvu jer BIA ne sarađuje
-   - also (b92): Počela sednica Odbora za kontrolu službi bezbednosti
-6. [multi, 3 outlets, score 33.9] Delovi Savskog venca, Zvezdare i Palilule sutra bez vode
-   - also (politika): Delovi Savskog venca, Zvezdare i Palilule sutra bez vode
-   - also (nova): Beogradski vodovod: Delovi Savskog venca, Zvezdare i Palilule sutra bez vode
-7. [multi, 3 outlets, score 33.7] Restrikcije struje na Kosovu i Metohiji zbog nedostatka električne energije
-   - also (nova): Na Kosovu restrikcije struje zbog nedostatka električne energije
-   - also (n1): Na Kosovu restrikcije struje zbog nedostatka električne energije
-8. [multi, 3 outlets, score 33.7] Usvojeni budžet AP Vojvodine za 2027. godinu i plan za zapošljavanje
-   - also (nova): Usvojeni budžet AP Vojvodine za 2027. godinu i plan za zapošljavanje
-   - also (b92): Usvojeni budžet AP Vojvodine, više izmena prostornih planova, ali i kadrovski plan za 2027.
-9. [multi, 3 outlets, score 33.5] Utvrđen propust u postupanju dispečera u slučaju smrti dvogodišnje devojčice u Jagodini
-   - also (blic): Disciplinski postupak protiv dispečera i još troje zaposlenih zbog smrti dvoipogodišnje devojčice u Jagodini
-   - also (nova): Direktor DZ u Jagodini: Biće pokrenut disciplinski postupak protiv četvoro zaposlenih zbog slučaja preminule devojčice
-10. [multi, 2 outlets, score 29] "Danas nije ovde. Nisu ga sprečili ni bolest, ni daljina, nego zabrana Sinoda SPC": Ognjen Radonjić najavio da će vladici Justinu nagradu "Vitez poziva" odneti u manastir Bošnjan
-   - also (n1): Radonjić: Skandalozno što je Sinod SPC zabranio vladici Justinu da primi nagradu Vitez poziva, odnećemo mu
+1. [multi, 5 outlets, score 55.8] Hitna pomoć: Pešak lakše povređen u saobraćajnoj nezgodi u Surčinu
+   - also (rts): Lokalizovan požar u Nišu, jedna osoba lakše povređena
+   - also (nova): Pešak lakše povređen u saobraćajnoj nezgodi u Surčinu
+   - also (n1): Muškarac povređen u požaru u Nišu
+   - also (blic): Oboren pešak u Surčinu, muškarac (75) povređen u saobraćajnoj nezgodi
+   - also (nova): Jedna osoba povređena u velikom požaru u Nišu: Uzrok najverovatnije nemar tokom grejanje u stanu žrtve
+   - also (b92): Hitna pomoć: Stariji muškarac povređen kao pešak u saobraćajnoj nezgodi u Surčinu
+   - also (blic): Požar u zgradi stare Žandarmerije u Nišu! Povređena jedna osoba: Hitno prevezen u Urgentni centar
+2. [multi, 5 outlets, score 52.5] Ajzenkot izabran za novog premijera Izraela, kraj vladavine Benjamina Netanjahua
+   - also (n1): Izrael dobio novog premijera, Ajzenkot položio zakletvu u Knesetu, Netanjahu i bivša vlada napustili salu
+   - also (nova): Nova era u istoriji Izraela: Novajlija u politici Gadi Ajzenkot preuzima vladu, Netanjahu odlazi u opoziciju
+   - also (b92): Netanjahu pao sa vlasti: Tel Aviv na nogama, Izraelci slave uz baklje i pesmu VIDEO
+   - also (blic): Gadi Ajzenkot: Ko je novi premijer Izraela koji je okončao vlast Netanjahua
+   - also (blic): 'Novo poglavlje u istoriji Izraela': Gadi Ajzenkot novi premijer, Netanjahu odlazi u opoziciju
+3. [multi, 4 outlets, score 49] Ponovo bačena bomba u dvorište službenika Uprave za izvršenje krivičnih sankcija u Podgorici
+   - also (b92): Drama u Podgorici: Bačena bomba ispred kuće službenika UIKS-a
+   - also (blic): Eksplozija u Podgorici: Bačena bomba na kuću službenika Uprave za izvršenje krivičnih sankcija, pričinjena veća materijalna šteta
+   - also (nova): Snažna eksplozija u Podgorici: Bačena bomba ispred kuće službenika Uprave za izvršenje krivičnih sankcija
+4. [multi, 3 outlets, score 38.9] Birodi traži od DRI da izvrši reviziju poslovanja Telekoma Srbija
+   - also (n1): BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija
+   - also (nova): BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija
+5. [multi, 3 outlets, score 36.8] Porodica preminule devojčice iz Jagodine hitno hospitalizovana; Evo na šta lekari sumnjaju
+   - also (n1): Porodica preminule devojčice iz Jagodine hospitalizovana, sumnja na pneumokokni encefalitis
+   - also (blic): Sumnja se da porodica preminule devojčice iz Jagodine ima pneumokokni encefalitis! Svi hitno hospitalizovani, naložene epidemiološke mere
+   - also (blic): Cela porodica preminule devojčice iz Jagodine završila u bolnici! Otac u septičnom stanju, dvoje dece (1 i 5) hitno se transportuju za Beograd
+6. [multi, 3 outlets, score 33.8] Preminuo poznati pevač, autor čuvenog hita "American Pie"
+   - also (n1): Preminuo Don Meklin, autor vanvremenskog hita "American Pie"
+   - also (nova): Preminuo Don Meklin, tvorac hita "American Pie": Do samog kraja nije želeo da se povuče sa scene
+7. [multi, 3 outlets, score 32.2] "Vreme je da se krene dalje": Ursula fon der Lajen se neće kandidovati za treći mandat na čelu EK
+   - also (nova): "Vreme je da se krene dalje": Ursula fon der Lajen se neće kandidovati za treći mandat na čelu EK
+   - also (blic): Ursula fon der Lajen potvrdila odlazak sa čela Evropske komisije: "Vreme je da krenem dalje"
+8. [multi, 2 outlets, score 28.9] Vojska sravnila sa zemljom kamp narko-kartela; "Napad je bio razarajući"; Najmanje 20 mrtvih VIDEO
+   - also (blic): (Video) "Napad je bio razoran!": Kolumbijska vojska sravnila sa zemljom KAMP NARKO-KARTELA, NAJMANJE 20 UBIJENIH: Oglasio se predsednik
+9. [multi, 2 outlets, score 27.8] Zatvorili su se; Rusija napada
+   - also (blic): (VIDEO) RASTE BROJ MRTVIH, SKORO 70 POVREĐENIH, LJUDE TRAŽE POD RUŠEVINAMA! Jedan od najsmrtonosnijih napada na Rusiju od početka rata: "Sve će im poremetiti!"
+10. [multi, 2 outlets, score 26.3] AMSS: Opasnost od poledice na jugozapadu Srbije, sneg u brdskim predelima
+   - also (nova): Kiša, poledica na jugozapadu Srbije i sneg u brdskim predelima
 
 ## Details
 ### N1
-Categories: {"ekonomija":8,"politika":9,"ostalo":16,"hronika":6,"drustvo":5,"svet":1,"zivot":1,"sport":1}
+Categories: {"region":3,"ostalo":6,"svet":13,"drustvo":4,"politika":5,"hronika":2,"zivot":8,"ekonomija":3,"sport":1,"kultura":1}
 Flagged:
-- (self) Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
-- (sponsored) Čizme - bezvremenski modni klasik koji pruža eleganciju i toplinu tokom cele zime <https://n1info.rs/magazin/lifestyle/cizme-bezvremenski-modni-klasik-koji-pruza-eleganciju-i-toplinu-tokom-cele-zime/>
-- (self) N1 Studio live, petak od 12h: Tužioci pred tužiocem <https://n1info.rs/najave-emisija/n1-studio-live-petak-od-12h-tuzioci-pred-tuziocem/>
-- (self) Dan uživo: Mandatar na čekanju <https://n1info.rs/najave-emisija/dan-uzivo-mandatar-na-cekanju/>
-- (self) Novi dan: Odgovor na opsadu pravde <https://n1info.rs/najave-emisija/novi-dan-odgovor-na-opsadu-pravde/>
+- (self) Gledajte UŽIVO Novi dan: Odgovor na opsadu pravde <https://n1info.rs/najave-emisija/novi-dan-odgovor-na-opsadu-pravde/>
 Uncategorized sample:
-- Putevi Srbije: Kolovozi vlažni u nižim predelima, snega ima u pojedinim mestima <https://n1info.rs/vesti/putevi-srbije-kolovozi-vlazni-u-nizim-predelima-snega-ima-u-pojedinim-mestima/> tags=["Vesti","putevi srbije","poledica","sneg","stanje na putevima"]
-- Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/> tags=["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
-- Insajder o tekstu Radara: Tražimo formiranje komisije koja će analizirati sve ugovore Telekoma sa svim televizijama, uključujući i našu <https://n1info.rs/vesti/insajder-o-tekstu-radara-trazimo-formiranje-komisije-koja-ce-analizirati-sve-ugovore-telekoma-sa-svim-televizijama-ukljucujuci-i-nasu/> tags=["Vesti","insajder tv","istraživanje","telekom srbija","finansiranje","radar.rs"]
-- Delovi Savskog venca, Zvezdare i Palilule sutra bez vode <https://n1info.rs/vesti/delovi-savskog-venca-zvezdare-i-palilule-sutra-bez-vode/> tags=["Vesti","zvezdara","savski venac","palilula","voda","cevovod"]
-- Radnici Zastava kovačnice bez akontacije za novembar, rukovodstvo ih moli za strpljenje <https://n1info.rs/vesti/radnici-zastava-kovacnice-bez-akontacije-za-novembar-rukovodstvo-ih-moli-za-strpljenje/> tags=["Vesti","uprava","zastava kovačnica","akontacija","novembar"]
-- Dan uživo (9.12.2026) <https://n1info.rs/video/dan-uzivo/dan-uzivo-9122026/> tags=["Dan uživo","dan uživo","emisija","video"]
+- BIRODI traži od DRI da izvrši reviziju poslovanja Telekoma Srbija <https://n1info.rs/vesti/birodi-trazi-od-dri-da-izvrsi-reviziju-poslovanja-telekoma-srbija/> tags=["Vesti","birodi","revizija","dri","državna revizorska institucija","telekom srbija"]
+- AMSS: Opasnost od poledice na jugozapadu Srbije, sneg u brdskim predelima <https://n1info.rs/vesti/amss-opasnost-od-poledice-na-jugozapadu-srbije-sneg-u-brdskim-predelima/> tags=["Vesti","sneg","vožnja","amss","kiša","auto-moto savez"]
+- Jerinić o neprijavljenom oružju Pašalića: Agencija za sprečavanje korupcije ga je sve vreme štitila <https://n1info.rs/vesti/jerinic-o-neprijavljenom-oruzju-pasalica-agencija-za-sprecavanje-korupcije-ga-je-sve-vreme-stitila/> tags=["Vesti","zaštitnik građana","zoran pašalić","oružje","agencija za sprečavanje korupcije","jelena jerinić"]
+- Putevi Srbije upozorili vozače na maglu <https://n1info.rs/vesti/putevi-srbije-upozorili-vozace-na-maglu/> tags=["Vesti","smanjena vidljivost","putevi srbije","magla","upozorenje","stanje na putevima"]
+- Dnevnik u 19 (9.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-9122026/> tags=["Dnevnik","dnevnik u 19","dnevnik","video","vesti"]
+- SBPOK ušao u VJT u Beogradu: Stefanoviću i Markoviću uručeni pozivi na saslušanje u JTOK <https://n1info.rs/vesti/najnovija-vest-sbpok-usao-u-vjt/> tags=["Vesti","jtok","nenad stefanović","više javno tužilaštvo","saslušanja","mobilni telefoni"]
 
 ### Nova.rs
-Categories: {"politika":6,"sport":9,"kultura":5,"zabava":5,"drustvo":10,"svet":7,"ostalo":1,"hronika":4,"ekonomija":2,"zivot":1}
-Flagged:
-- (sponsored) Zimske čizme za devojčice - savršena kombinacija topline, stabilnosti i dizajna <https://nova.rs/vesti/drustvo/zimske-cizme-za-devojcice-savrsena-kombinacija-topline-stabilnosti-i-dizajna/>
-Uncategorized sample:
-- Među nama - Cela emisija - 9.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-9122026/> tags=["Emisije","među nama cela emisija"]
+Categories: {"drustvo":5,"zabava":9,"zivot":6,"ekonomija":2,"sport":17,"svet":5,"hronika":3,"politika":3}
 
 ### B92
-Categories: {"region":2,"zdravlje":3,"sport":14,"hronika":5,"svet":14,"zivot":19,"ekonomija":8,"politika":5,"kultura":3,"zabava":1,"ostalo":4,"drustvo":1,"tehnologija":1}
-Flagged:
-- (sponsored) Dve premijere za kraj godine: Teatar humanosti Fondacije Mozzart spaja vrhunsku glumu i humanost <https://www.b92.net/zivot/promo/292386/dve-premijere-za-kraj-godine-teatar-humanosti-fondacije-mozzart-spaja-vrhunsku-glumu-i-humanost/vest>
+Categories: {"ostalo":2,"kultura":6,"region":2,"sport":13,"svet":9,"ekonomija":11,"zivot":15,"zdravlje":6,"politika":5,"tehnologija":2,"hronika":4,"drustvo":2,"zabava":3}
 Uncategorized sample:
-- Tragedija na KiM; Radnik stradao od strujnog udara <https://www.b92.net/info/kosovo/292446/radnik-stradao-nakon-strujnog-udara-na-kosovu-i-metohiji/vest> tags=["Info"]
+- Dizajnerka koja uređuje enterijere bogataša: "Ovih 10 stvari ne drže u svojim domovima" <https://superzena.b92.net/dom-i-porodica/uredjenje-doma/292070/ovih-10-stvari-bogatasi-nikad-ne-drze-u-svom-domu/vest> tags=["Najnovije"]
 - Savršeno uglađena kosa više nije u trendu: Najpoželjnija frizura 90-ih se vratila FOTO <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/292164/najpozeljnija-frizura-devedesetih-se-i-danas-nosi/vest> tags=[]
-- Poslanici Srpske liste razgovarali sa komesarom OEBS-a o položaju Srba na KiM <https://www.b92.net/info/kosovo/292405/poslanici-sl-sa-komesarom-oebs-o-polozaju-srpskog-naroda-na-kim/vest> tags=["Info"]
-- Većina nas pogrešno stavlja lampice na jelku: Postoji trik za puno čarobniji efekat FOTO <https://superzena.b92.net/dom-i-porodica/uredjenje-doma/292040/pogresno-stavljate-lampice-uz-ovaj-trik-imacete-carobnu-jelku/vest> tags=[]
 
 ### Blic
-Categories: {"zabava":14,"ekonomija":9,"zivot":5,"hronika":6,"svet":6,"politika":11,"kultura":5,"drustvo":11,"zdravlje":1,"tehnologija":2}
+Categories: {"zabava":17,"svet":17,"zivot":6,"hronika":5,"ostalo":2,"zdravlje":2,"ekonomija":7,"drustvo":8,"politika":6}
+Uncategorized sample:
+- Zašto u nordijskim jezicima nema reči koja znači 'molim' <https://www.blic.rs/bbc/zasto-u-nordijskim-jezicima-nema-reci-koja-znaci-molim/l1nky51> tags=[]
+- Naslovna strana za 11.12. <https://www.blic.rs/print/naslovna-strana-za-1112/r4fc1hm> tags=[]
 
 ### Politika
-Categories: {"ekonomija":2,"ostalo":8,"svet":6,"tehnologija":1,"politika":2,"hronika":1}
-Uncategorized sample:
-- Beogradu preti obustava grejanja <https://www.politika.rs/scc/clanak/810544/beogradu-preti-obustava-grejanja> tags=[]
-- Rade Šerbedžija se vraća pred beogradsku publiku <https://www.politika.rs/scc/clanak/810541/rade-serbedzija-se-vraca-pred-beogradsku-publiku> tags=[]
-- Čupić: Još nemamo konačan stav o Ekspu <https://www.politika.rs/scc/clanak/810538/cupic-jos-nemamo-konacan-stav-o-ekspu> tags=[]
-- Vek od odlaska Nikole Pašića <https://www.politika.rs/scc/clanak/810326/vek-od-odlaska-nikole-pasica> tags=[]
-- Delovi Savskog venca, Zvezdare i Palilule sutra bez vode <https://www.politika.rs/scc/clanak/810537/delovi-savskog-venca-zvezdare-i-palilule-sutra-bez-vode> tags=[]
-- Kanada planira jačanje kapaciteta za prikupljanje obaveštajnih podataka u inostranstvu <https://www.politika.rs/scc/clanak/810534/kanada-planira-jacanje-kapaciteta-za-prikupljanje-obavestajnih-podataka-u-inostranstvu> tags=[]
+Categories: {}
 
 ### RTS
-Categories: {"svet":2,"politika":4,"ekonomija":3,"zivot":1,"hronika":4,"drustvo":5,"ostalo":1}
-Uncategorized sample:
-- Murali na zgradama promenili izgled Šapca <https://www.rts.rs/vesti/srbija-danas/6103633/murali-na-zgradama-promenili-izgled-sapca.html> tags=["Srbija danas"]
+Categories: {"drustvo":8,"svet":4,"ekonomija":2,"hronika":2,"zivot":1,"politika":3}
