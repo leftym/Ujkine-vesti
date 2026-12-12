@@ -1,97 +1,90 @@
 # Vesti health report
 
-Run: 2026-12-11T19:55:13.190Z  |  items: 286  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-12T08:05:23.813Z  |  items: 288  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: javni(1), srbije(1), kraju(1), oktobra(1), milijardu(1), saicic(1), subotici(1), najavio(1). Add section names / keyword stems in lib/classify.js.
-2. **LOW** [Nova.rs] Possible ads NOT flagged: ""Opis dela koja je autor zamislio, ali nije realizovao": Promocija "Dela" Eduara Levea u Parobrodu"
-3. **LOW** [B92] Possible ads NOT flagged: "Zlatibor otvorio ski sezonu: Prvi dan sve besplatno na Torniku, a za vikend veliki popust VIDEO"; "Povoljno srpsko skijalište za koje će se tek čuti: Staze odlične, a školica za decu besplatna"
+1. **MED** [B92] Feed links point to another website: 4 links to other websites dropped. The outlet may have moved domains (lib/sources.js).
+2. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: demonstracija(1), srpskom(1), decom(1), granicnim(1), prelazima(1), naplatnim(1), stanicama(1), zadrzavanja(1). Add section names / keyword stems in lib/classify.js.
+3. **LOW** [B92] Possible ads NOT flagged: "Povoljno srpsko skijalište za koje će se tek čuti: Staze odlične, a školica za decu besplatna"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 46 | 0.2h | 100% | 20% | 1 |
-| Nova.rs | yes | 50 | 0.1h | 100% | 4% | 1 |
-| B92 | yes | 80 | 0.0h | 96% | 0% | 0 |
-| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.2h | 100% | 35% | 0 |
-| RTS | yes | 20 | 0.4h | 100% | 0% | 0 |
+| N1 | yes | 48 | 0.0h | 100% | 8% | 1 |
+| Nova.rs | yes | 50 | 0.0h | 100% | 2% | 0 |
+| B92 | yes | 80 | 0.1h | 95% | 1% | 0 |
+| Blic | yes | 70 | 0.1h | 100% | 0% | 1 |
+| Politika | yes | 20 | 0.1h | 100% | 35% | 0 |
+| RTS | yes | 20 | 0.1h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 53.5] OFAK produžio licencu NIS-u do 15. januara
+1. [multi, 3 outlets, score 38.9] Stravična eksplozija u Bariču: Preko 600 povređenih; "Strahuje se da ima mrtvih" FOTO/VIDEO
+   - also (b92): Čaušić: "Strahuje se da ima mrtvih"; Šire se jezivi snimci sa lica mesta u Bariču VIDEO
+   - also (rts): Razorne eksplozije u fabrici namenske industrije u Bariču kod Obrenovca – više od 600 povređenih, evakuacija meštana
+   - also (blic): Opsadno stanje nakon katastrofe kod Obrenovca! Stravične eksplozije, požari i detonacije u fabrici namenske industrije u Bariču: Mnogo povređenih, strahuje se da ima mrtvih, jezivi prizori sa lica mesta (Foto, Video)
+2. [multi, 3 outlets, score 38.5] Rat – dan 1.751: Rusija napala 12 regiona; Putin pristao na božićno primirje; Stiže novi paket sankcija FOTO
+   - also (rts): Moskva i Vašington predlažu novogodišnje i božićno primirje; EU usvaja 22. paket sankcija Rusiji
+   - also (n1): EU postigla dogovor o 22. paketu sankcija Rusiji
+3. [multi, 3 outlets, score 38] Hitno se oglasio MUP: Strahuje se od nove detonacije, naređena evakuacija; Objavljen jeziv snimak FOTO/VIDEO
+   - also (nova): Uznemirujući prizori iz Bariča nakon eksplozije: Srušene kuće, oduvani krovovi, Žandarmerija pomaže u evakuaciji građana VIDEO
+   - also (blic): (VIDEO) Kuće bez krovova, mrkli mrak, redovi vozila Hitne pomoći i vatrogasaca! MUP objavio jeziv snimak iz Bariča, strahuje se od nove detonacije: U toku evakuacija građana!
+4. [multi, 3 outlets, score 35.9] VJT o eksploziji: Uviđaj će obaviti najmanje dva tužioca, čim se stvore bezbedni uslovi
+   - also (nova): Dva tužioca Višeg tužilaštva u Beogradu izlaze na mesto eksplozije u Bariču: Ispituje se uzrok i krivična odgovornost odgovornih u "Prvoj iskri"
+   - also (blic): "Uviđaj će obavljati najmanje dva tužioca, ispitivaće se postojanje krivične odgovornosti odgovornih lica" Glavni javni tužilac VJT u Beogradu Nenad Stefanović najavio da dolazi na mesto eksplozije u Bariču
+5. [multi, 3 outlets, score 33.8] Krizni štab: Proglašena vanredna situacija u Obrenovcu, građani iz Bariča se smeštaju u škole
+   - also (blic): Evakuacija celokupnog stanovništava Bariča, građani se smeštaju u škole, evo gde je zborno mesto: Održana hitna sednica Kriznog štaba zbog eksplozije Obrenovcu
+   - also (nova): Proglašena vanredna situacija na teritoriji opštine Obrenovac: U vazduhu prisutni ostaci sagorevanja, nema štetnih materija
+   - also (blic): Proglašena vanredna situacija u Obrenovcu: Objavljeno gde su punktovi za privremeni smeštaj građana
+6. [multi, 3 outlets, score 33.8] Oblačno i hladnije, na jugu i jugozapadu ponegde sneg
+   - also (politika): U Srbiji ujutro slab mraz, tokom dana oblačno i hladnije, na jugu moguć sneg
+   - also (nova): U Srbiji danas oblačno i hladnije
+7. [multi, 3 outlets, score 32.3] MOL-u produžena licenca za pregovore o kupovini NIS-a
    - also (b92): NIS-u produžena operativna licenca OFAC-a
-   - also (nova): OFAC produžio operativnu licencu NIS-u do 15. januara
-   - also (n1): OFAC produžio operativnu licencu NIS-u do 15. januara
-   - also (blic): NIS-u produžena operativna licenca OFAC-a, rok do Srpske nove godine
-2. [multi, 4 outlets, score 44.1] Utvrđen redosled kandidata za predsednika Srbije na glasačkom listiću
-   - also (nova): RIK odredio redosled kandidata na glasačkom listiću za predsedničke izbore 27. decembra
-   - also (n1): RIK odredio redosled kandidata na predsedničkim izborima
-   - also (blic): Poznat redosled kandidata na predsedničkim izborima u Srbiji! Oglasio se RIK (Foto, Video)
-3. [multi, 4 outlets, score 43.5] Mediji: Gradonačelnica Smedereva Jasmina Vojinović podnela ostavku iz pritvora
-   - also (n1): Lokalni mediji: Gradonačelnica Smedereva podnela ostavku
-   - also (nova): Gradonačelnica Smedereva podnela ostavku
-   - also (blic): Gradonačelnica Smedereva Jasmina Vojinović podnela neopozivu ostavku
-4. [multi, 4 outlets, score 43.4] Čadež podneo ostavku na mesto predsednika PKS: UO prihvatio
-   - also (rts): Marko Čadež podneo ostavku na mesto predsednika PKS-a
-   - also (nova): Ostavku Marka Čadeža prihvatio UO Privredne komore Srbije
-   - also (blic): UO PKS prihvatio ostavku Marka Čadeža na mesto predsednika PKS
-   - also (blic): Marko Čadež podneo ostavku na mesto predsednika Privredne komore Srbije
-5. [multi, 3 outlets, score 39] Putin je zapretio; "Trampu je rečeno..."
-   - also (b92): Putin pristao na primirje
-   - also (n1): Putin pristao na praznični prekid vatre
-   - also (blic): "Putin je pristao na prekid vatre!" Tramp se hitno oglasio nakon razgovora s ruskim predsednikom: "To je poklon"
-6. [multi, 3 outlets, score 38.4] Komemoracija Milanu Jovanoviću – novinaru koji nije umeo ni želeo da ćuti
-   - also (nova): Održana komemoracija novinaru Milanu Jovanoviću: "Paljenje njegove kuće bio je pokušaj ubistva"
-   - also (n1): Održana komemoracija novinaru portala Žig info Milanu Jovanoviću u prostorijama NUNS
-7. [multi, 3 outlets, score 37.9] Kampanja za predsedničke izbore 11. decembar
-   - also (blic): "On već dugo ima političke ambicije, a Dačić..." Kakva nas kampanja očekuje pred predsedničke izbore: Politički zemljotres, pa sleganje tla?
-   - also (nova): SNS potrošio rekordnih milijardu dinara na kampanju za izbore: Studentska lista od građana dobila više od 255 miliona dinara
-8. [multi, 3 outlets, score 37.4] Milenijum tim: Projekat "Danube Riverside" poseduje potrebne dozvole i saglasnosti
-   - also (politika): Milenijum tim: Projekat nije doveden u pitanje
-   - also (blic): Milenijum tim: Projekat Danube Riverside ima temeljne dozvole i saglasnosti države
-9. [multi, 3 outlets, score 37.4] Vučić tvrdi da će prva pobeda naprednjaka biti ako što manje ljudi izađe na predsedničke izbore
-   - also (n1): Vučić: Naša prva pobeda biće da što manje ljudi izađe na predsedničke izbore, Dačić i Karić sateliti Studentske liste
-   - also (blic): "Naša prva pobeda biće da što manje ljudi izađe na izbore!" Vučić u Kuzminu sa građanima: "Zahvalan sam Zorani Mihajlović što je uslišila molbe" (VIDEO)
-10. [multi, 3 outlets, score 33.5] Tužilaštvo u Kraljevu pokrenulo postupak protiv Dragana J. Vučićevića
-   - also (nova): Tužilaštvo pokrenulo postupak protiv Dragana J. Vučićevića zbog diskriminacije studenata iz Novog Pazara
-   - also (n1): Dragan J. Vučićević osumnjičen za rasnu diskriminaciju i izazivanje nacionalne i verske mržnje: Ko je D. V. u saopštenju VJT Kraljevo
+   - also (blic): MOL-u produžena licenca OFAC-a za nastavak pregovora o preuzimanju NIS-a do 15.januara
+8. [multi, 3 outlets, score 32.3] Priština bez grejanja, isključen blok B2 termoelektrane „Kosovo B“
+   - also (n1): Priština bez grejanja, elektroenergetska situacija još teža
+   - also (nova): Priština bez grejanja - isključen Blok B2 centrale Kosovo B, elektroenergetska situacija još teža
+9. [multi, 2 outlets, score 29] BLOG UŽIVO Tragedija u fabrici "Prva iskra" u Bariču: Više od 600 građana zbrinuto u bolnicama, direktor fabrike otkrio kako je došlo do eksplozije
+   - also (rts): Direktor "Prva iskra – Namenska": Bilo je dosta eksploziva
+   - also (nova): Serija eksplozija u fabrici namenska "Prva iskra Barič": Naređena hitna evakuacija, na snimcima se vide oštećene kuće
+10. [multi, 2 outlets, score 29] Studentski pokret: Otkazani predizborni skupovi
+   - also (blic): Aleksandar Čupić u Bariču, otkazane sve predizborne aktivnosti Radomira Saičića: Oglasili se studenti
 
 ## Details
 ### N1
-Categories: {"zivot":3,"ostalo":9,"politika":13,"region":6,"zdravlje":1,"ekonomija":6,"hronika":6,"svet":2}
+Categories: {"politika":5,"ostalo":4,"hronika":13,"ekonomija":7,"zivot":8,"zdravlje":1,"drustvo":2,"svet":5,"region":3}
 Flagged:
-- (self) Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/>
+- (self) Gledajte UŽIVO N1 Direktno - eksplozija u Bariču <https://n1info.rs/najave-emisija/novi-dan-prvi-put-u-srbiji-posle-promena-irena-joveva/>
 Uncategorized sample:
-- EXPO između probijenih rokova i neizvesne budućnosti: Ima li vremena za odluku nove vlasti? <https://n1info.rs/vesti/expo-rokovi-dmitri-kerkentzes-ima-li-vremena-za-odluku-nove-vlasti/> tags=["Vesti","dimitri kerkentzes","expo 2027","radovi","međunarodni biro za izložbe","gradilište"]
-- Dnevnik u 19 (10.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-10122026/> tags=["Dnevnik","dnevnik u 19","video","dnevnik","vesti"]
-- AMSS: Kiša i odroni na putevima, noćas i sneg <https://n1info.rs/vesti/amss-kisa-i-odroni-na-putevima-nocas-i-sneg/> tags=["Vesti","amss","stanje na putevima","kiša","sneg","odroni"]
-- Održana komemoracija novinaru portala Žig info Milanu Jovanoviću u prostorijama NUNS <https://n1info.rs/vesti/odrzana-komemoracija-novinaru-portala-zig-info-milanu-jovanovicu-u-prostorijama-nuns/> tags=["Vesti","nuns","milan jovanović","komemoracija","žig info","novinar"]
-- Gledajte Dnevnik u 19h <https://n1info.rs/najave-emisija/gledajte-uzivo-dnevnik-u-19-ponedeljak-19-maj/> tags=["Najave emisija","dnevnik","najave emisija","dnevnik u 19"]
-- Dan uživo (10.12.2026) <https://n1info.rs/video/dan-uzivo/dan-uzivo-10122026/> tags=["Dan uživo","video","emisija","dan uživo"]
+- N1 u porodičnoj kući u Bariču: "Vrata izvaljena, nijedan prozor nije ostao, spasili smo živu glavu" <https://n1info.rs/vesti/baric-eksplozija-porodicna-kuca/> tags=["Vesti","eksplozija","eksplozija u bariču","barič"]
+- Prema prvim rezultatima vazduh u Obrenovcu bezbedan <https://n1info.rs/vesti/prema-prvim-rezultatima-vazduh-u-obrenovcu-bezbedan/> tags=["Vesti","obrenovac","vazduh","eksplozija u bariču","barič"]
+- Načelnica pulmologije u Tiršovoj: Deca iz Jagodine stabilno, čekaju se rezultati analiza <https://n1info.rs/vesti/nacelnica-pulmologije-u-tirsovoj-deca-iz-jagodine-stabilno-cekaju-se-rezultati-analiza/> tags=["Vesti","tiršova klinika","tiršova","deca","univerzitetska dečja klinika tiršova","jagodina"]
+- EXPO između probijenih rokova i neizvesne budućnosti: Ima li vremena za odluku nove vlasti? <https://n1info.rs/vesti/expo-rokovi-dmitri-kerkentzes-ima-li-vremena-za-odluku-nove-vlasti/> tags=["Vesti","međunarodni biro za izložbe","gradilište","dimitri kerkentzes","ekspo 2027","expo 2027"]
 
 ### Nova.rs
-Categories: {"sport":15,"ostalo":2,"zabava":9,"politika":6,"hronika":5,"drustvo":2,"kultura":4,"ekonomija":4,"svet":3}
-Flagged:
-- (sponsored) "Kad sam pročitao tu knjigu, odlučio sam da neću imati decu. Hvala ti, mama, na tome": Sin Vedrane Rudan na promociji njene knjige u Beogradu progovorio o njihovom odnosu <https://nova.rs/zabava/showbiz/kad-sam-procitao-tu-knjigu-odlucio-sam-da-necu-imati-decu-hvala-ti-mama-na-tome-sin-vedrane-rudan-na-promociji-njene-knjige-u-beogradu-progovorio-o-njihovom-odnosu/>
+Categories: {"hronika":17,"ostalo":1,"zabava":6,"sport":12,"zivot":5,"svet":1,"politika":4,"drustvo":3,"ekonomija":1}
 Uncategorized sample:
-- Dnevnik - Cela emisija - 10.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-10122026/> tags=["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 10.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-10122026/> tags=["Emisije","među nama cela emisija"]
+- Probudi se - Cela emisija - 11.12.2026. <https://nova.rs/emisije/probudi-se-cela-emisija-11122026/> tags=["Emisije","probudi se cela emisija"]
 
 ### B92
-Categories: {"sport":11,"svet":15,"zivot":21,"zdravlje":3,"hronika":3,"kultura":6,"ekonomija":7,"tehnologija":2,"zabava":4,"politika":4,"region":1,"drustvo":3}
+Categories: {"sport":11,"hronika":10,"ekonomija":8,"zabava":3,"zdravlje":5,"kultura":5,"zivot":17,"tehnologija":3,"ostalo":1,"svet":9,"region":1,"politika":5,"drustvo":2}
+Uncategorized sample:
+- Na današnji dan, 12. decembar <https://www.b92.net/info/razno/292848/na-danasnji-dan-12-decembar/vest> tags=["Info"]
 
 ### Blic
-Categories: {"zabava":18,"ekonomija":10,"hronika":4,"svet":8,"zdravlje":3,"zivot":6,"politika":8,"drustvo":9,"kultura":4}
+Categories: {"ekonomija":7,"zdravlje":1,"kultura":1,"hronika":22,"politika":7,"zabava":17,"zivot":5,"drustvo":4,"svet":5,"sport":1}
+Flagged:
+- (self) Pratite specijalni program na Blic TV: Reporteri u Obrenovcu, Bariču i u Urgentnom centru <https://www.blic.rs/vesti/hronika/specijalni-program-na-blic-televiziji-reporteri-na-mestu-tragedije-u-obrenovcu/r2t5grp>
 
 ### Politika
-Categories: {"ostalo":7,"svet":8,"politika":2,"drustvo":1,"sport":1,"region":1}
+Categories: {"region":1,"politika":6,"ostalo":7,"hronika":4,"svet":2}
 Uncategorized sample:
-- Javni dug Srbije na kraju oktobra 42,1 milijardu evra <https://www.politika.rs/scc/clanak/810833/javni-dug-srbije-na-kraju-oktobra-42-1-milijardu-evra> tags=[]
-- Saičić u Subotici najavio i promenu lokalne vlasti <https://www.politika.rs/scc/clanak/810805/saicic-u-subotici-najavio-i-promenu-lokalne-vlasti> tags=[]
-- Kerkentzes: Paviljoni za Ekspo verovatno neće biti spremni za primopredaju 23. decembra <https://www.politika.rs/scc/clanak/810816/kerkentzes-paviljoni-za-ekspo-verovatno-nece-biti-spremni-za-primopredaju-23-decembra> tags=[]
-- Kompromitovani podaci 500.000 putnika Rajanera <https://www.politika.rs/scc/clanak/810832/kompromitovani-podaci-500-000-putnika-rajanera> tags=[]
-- Milenijum tim: Projekat nije doveden u pitanje <https://www.politika.rs/scc/clanak/810831/milenijum-tim-projekat-nije-doveden-u-pitanje> tags=[]
-- Pentagon objavio 81 novi zapis o NLO, među njima i neobičan izveštaj o „oblaku dima” <https://www.politika.rs/scc/clanak/810825/pentagon-objavio-81-novi-zapis-o-nlo-medu-njima-i-neobican-izvestaj-o-oblaku-dima> tags=[]
+- Demonstracija sile nad srpskom decom <https://www.politika.rs/scc/clanak/810888/demonstracija-sile-nad-srpskom-decom> tags=[]
+- Na graničnim prelazima i naplatnim stanicama bez zadržavanja <https://www.politika.rs/scc/clanak/810899/na-granicnim-prelazima-i-naplatnim-stanicama-bez-zadrzavanja> tags=[]
+- Ajzemnkot: Prošlo je vreme reči i došlo vreme za akciju <https://www.politika.rs/scc/clanak/810846/ajzemnkot-proslo-je-vreme-reci-i-doslo-vreme-za-akciju> tags=[]
+- Kašnjenje radova moglo bi da ugrozi održavanje Ekspa 2027 <https://www.politika.rs/scc/clanak/810858/kasnjenje-radova-moglo-bi-da-ugrozi-odrzavanje-ekspa-2027> tags=[]
+- U Srbiji ujutro slab mraz, tokom dana oblačno i hladnije, na jugu moguć sneg <https://www.politika.rs/scc/clanak/810897/u-srbiji-ujutro-slab-mraz-tokom-dana-oblacno-i-hladnije-na-jugu-moguc-sneg> tags=[]
+- Nedovoljno policajaca da se obezbede svi objekti u Obrenovcu <https://www.politika.rs/scc/clanak/810849/nedovoljno-policajaca-da-se-obezbede-svi-objekti-u-obrenovcu> tags=[]
 
 ### RTS
-Categories: {"politika":8,"drustvo":4,"ekonomija":4,"zivot":1,"region":1,"hronika":2}
+Categories: {"drustvo":5,"hronika":9,"svet":3,"zivot":1,"politika":1,"ekonomija":1}
