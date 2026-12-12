@@ -1,90 +1,100 @@
 # Vesti health report
 
-Run: 2026-12-12T08:05:23.813Z  |  items: 288  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-12T18:38:44.970Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [B92] Feed links point to another website: 4 links to other websites dropped. The outlet may have moved domains (lib/sources.js).
-2. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: demonstracija(1), srpskom(1), decom(1), granicnim(1), prelazima(1), naplatnim(1), stanicama(1), zadrzavanja(1). Add section names / keyword stems in lib/classify.js.
-3. **LOW** [B92] Possible ads NOT flagged: "Povoljno srpsko skijalište za koje će se tek čuti: Staze odlične, a školica za decu besplatna"
+1. **MED** [Politika] 40% of stories are uncategorized ("Ostalo"). Common words in them: baricu(4), beogradu(1), bezbedna(1), obrenovcu(1), zabrana(1), ostaje(1), snazi(1), reakcije(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [B92] Possible ads NOT flagged: "Povoljno srpsko skijalište za koje će se tek čuti: Staze odlične, a školica za decu besplatna"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 48 | 0.0h | 100% | 8% | 1 |
-| Nova.rs | yes | 50 | 0.0h | 100% | 2% | 0 |
-| B92 | yes | 80 | 0.1h | 95% | 1% | 0 |
-| Blic | yes | 70 | 0.1h | 100% | 0% | 1 |
-| Politika | yes | 20 | 0.1h | 100% | 35% | 0 |
-| RTS | yes | 20 | 0.1h | 100% | 0% | 0 |
+| N1 | yes | 47 | 0.0h | 100% | 17% | 0 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 2% | 0 |
+| B92 | yes | 80 | 0.1h | 96% | 3% | 0 |
+| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.2h | 100% | 40% | 0 |
+| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 3 outlets, score 38.9] Stravična eksplozija u Bariču: Preko 600 povređenih; "Strahuje se da ima mrtvih" FOTO/VIDEO
-   - also (b92): Čaušić: "Strahuje se da ima mrtvih"; Šire se jezivi snimci sa lica mesta u Bariču VIDEO
-   - also (rts): Razorne eksplozije u fabrici namenske industrije u Bariču kod Obrenovca – više od 600 povređenih, evakuacija meštana
-   - also (blic): Opsadno stanje nakon katastrofe kod Obrenovca! Stravične eksplozije, požari i detonacije u fabrici namenske industrije u Bariču: Mnogo povređenih, strahuje se da ima mrtvih, jezivi prizori sa lica mesta (Foto, Video)
-2. [multi, 3 outlets, score 38.5] Rat – dan 1.751: Rusija napala 12 regiona; Putin pristao na božićno primirje; Stiže novi paket sankcija FOTO
-   - also (rts): Moskva i Vašington predlažu novogodišnje i božićno primirje; EU usvaja 22. paket sankcija Rusiji
-   - also (n1): EU postigla dogovor o 22. paketu sankcija Rusiji
-3. [multi, 3 outlets, score 38] Hitno se oglasio MUP: Strahuje se od nove detonacije, naređena evakuacija; Objavljen jeziv snimak FOTO/VIDEO
-   - also (nova): Uznemirujući prizori iz Bariča nakon eksplozije: Srušene kuće, oduvani krovovi, Žandarmerija pomaže u evakuaciji građana VIDEO
-   - also (blic): (VIDEO) Kuće bez krovova, mrkli mrak, redovi vozila Hitne pomoći i vatrogasaca! MUP objavio jeziv snimak iz Bariča, strahuje se od nove detonacije: U toku evakuacija građana!
-4. [multi, 3 outlets, score 35.9] VJT o eksploziji: Uviđaj će obaviti najmanje dva tužioca, čim se stvore bezbedni uslovi
-   - also (nova): Dva tužioca Višeg tužilaštva u Beogradu izlaze na mesto eksplozije u Bariču: Ispituje se uzrok i krivična odgovornost odgovornih u "Prvoj iskri"
-   - also (blic): "Uviđaj će obavljati najmanje dva tužioca, ispitivaće se postojanje krivične odgovornosti odgovornih lica" Glavni javni tužilac VJT u Beogradu Nenad Stefanović najavio da dolazi na mesto eksplozije u Bariču
-5. [multi, 3 outlets, score 33.8] Krizni štab: Proglašena vanredna situacija u Obrenovcu, građani iz Bariča se smeštaju u škole
-   - also (blic): Evakuacija celokupnog stanovništava Bariča, građani se smeštaju u škole, evo gde je zborno mesto: Održana hitna sednica Kriznog štaba zbog eksplozije Obrenovcu
-   - also (nova): Proglašena vanredna situacija na teritoriji opštine Obrenovac: U vazduhu prisutni ostaci sagorevanja, nema štetnih materija
-   - also (blic): Proglašena vanredna situacija u Obrenovcu: Objavljeno gde su punktovi za privremeni smeštaj građana
-6. [multi, 3 outlets, score 33.8] Oblačno i hladnije, na jugu i jugozapadu ponegde sneg
-   - also (politika): U Srbiji ujutro slab mraz, tokom dana oblačno i hladnije, na jugu moguć sneg
-   - also (nova): U Srbiji danas oblačno i hladnije
-7. [multi, 3 outlets, score 32.3] MOL-u produžena licenca za pregovore o kupovini NIS-a
-   - also (b92): NIS-u produžena operativna licenca OFAC-a
-   - also (blic): MOL-u produžena licenca OFAC-a za nastavak pregovora o preuzimanju NIS-a do 15.januara
-8. [multi, 3 outlets, score 32.3] Priština bez grejanja, isključen blok B2 termoelektrane „Kosovo B“
-   - also (n1): Priština bez grejanja, elektroenergetska situacija još teža
-   - also (nova): Priština bez grejanja - isključen Blok B2 centrale Kosovo B, elektroenergetska situacija još teža
-9. [multi, 2 outlets, score 29] BLOG UŽIVO Tragedija u fabrici "Prva iskra" u Bariču: Više od 600 građana zbrinuto u bolnicama, direktor fabrike otkrio kako je došlo do eksplozije
-   - also (rts): Direktor "Prva iskra – Namenska": Bilo je dosta eksploziva
-   - also (nova): Serija eksplozija u fabrici namenska "Prva iskra Barič": Naređena hitna evakuacija, na snimcima se vide oštećene kuće
-10. [multi, 2 outlets, score 29] Studentski pokret: Otkazani predizborni skupovi
-   - also (blic): Aleksandar Čupić u Bariču, otkazane sve predizborne aktivnosti Radomira Saičića: Oglasili se studenti
+1. [multi, 6 outlets, score 69] Republika Srpska spremna da donira 65 stambenih kontejnera i pošalje ekipe u Barič
+   - also (rts): Dani žalosti u Crnoj Gori i Republici Srpskoj zbog nesreće u Bariču
+   - also (politika): Dan žalosti sutra i u ponedeljak u Republici Srpskoj zbog tragedije u Bariču
+   - also (n1): Republika Srpska proglasila dva dana žalosti zbog tragedije u Bariču
+   - also (blic): Vlada Republike Srpske proglasila dva Dana žalosti zbog tragedije u Bariču
+   - also (nova): BLOG Tragedija u fabrici "Prva iskra" u Bariču: 11 osoba poginulo, više od 1.700 povređenih, među njima 41 dete, proglašeno tri dana žalosti
+   - also (nova): Proglašena tri dana žalosti u Srbiji zbog tragedije u Bariču
+   - also (b92): Povređeno 41 dete u eksploziji u fabrici "Prva iskra – Namenska" u Bariču; Jedno dete na intenzivnoj
+   - also (blic): Proglašeno tri dana žalosti, više od 1.700 povređenih u Bariču! Macut se obratio nakon hitne sednice Vlade Srbije: Ovo su najnovije informacije o eksplozijama u fabrici Prva iskra (Foto, Video)
+2. [multi, 5 outlets, score 59] BLOG UŽIVO Sutra sednica Saveta za nacionalnu bezbednost, Dačić apeluje na stanovnike Bariča: "Ne vraćajte se kućama, ne znamo da li ima još neeksplodiranih sredstava"
+   - also (rts): Čupić: Rešavanje problema u Bariču prioritet, sutra sednica Saveta za bezbednost
+   - also (b92): Sazvana sednica Saveta za nacionalnu bezbednost; Obratio se Čupić FOTO
+   - also (n1): Čupić: Uzdržite se od širenja neproverenih informacija, sutra sednica Saveta za nacionalnu bezbednost
+   - also (blic): "Za sutra sam sazvao sednicu Saveta za nacionalnu bezbednost!" Čupić se obratio građanima nakon eksplozije u Bariču: "Iza nas je težak i tužan dan"
+3. [multi, 4 outlets, score 48.9] Valjevski "Krušik" obustavlja rad zbog mera bezbednosti
+   - also (nova): Krušik: Vršimo dodatne bezbednosne provere
+   - also (n1): Krušik: Vršimo dodatne bezbednosne provere
+   - also (blic): Hitna odluka u "Krušiku" nakon tragedije u Bariču: Proizvodnja se obustavlja, sledi provera bezbednosti
+4. [multi, 4 outlets, score 48.5] Voda u Beogradu bezbedna za piće, u Obrenovcu zabrana ostaje na snazi
+   - also (rts): Voda iz beogradskog vodovoda bezbedna za piće, sistem u Obrenovcu nezavisan
+   - also (b92): Oglasili se iz "Beogradskog vodovod i kanalizacije" i "Zavoda": Voda u Beogradu ispravna za piće
+   - also (nova): Da li je voda u Beogradu bezbedna za piće? JKP "Vodovod" tvrdi da jeste, osim u Obrenovcu gde se može koristiti samo kao tehnička voda
+5. [multi, 4 outlets, score 48] Otkazana Skupština SNS-a; Vučić: "Sutra ćemo kao stranka izaći sa merama pomoći Bariču"
+   - also (n1): Odložena Skupština SNS-a i izbor stranačkih organa
+   - also (politika): Vučić: Umesto stranačke skupštine, pomoć stanovnicima Bariča
+   - also (blic): Odložena sednica Skupštine SNS zbog tragedije u Bariču! Oglasio se Vučić: "Umesto izbora stranačkih organa, uradićemo nešto drugo"
+6. [multi, 4 outlets, score 44.8] U Bariču povređena i deca: Direktor Tiršove otkrio kakvo je stanje najmlađih pacijenata
+   - also (nova): U Tiršovoj pregledano 120 pacijenata, direktor dečje klinike: Devojčica koja je bila životno ugrožena je stabilno
+   - also (n1): Direktor dečje klinike u Tiršovoj: Devojčica koja je bila životno ugrožena sada u stabilnom stanju, pregledano 120 pacijenata
+   - also (blic): U Bariču povređene i bebe od nekoliko meseci! Direktor Tiršove otkrio kakvo je stanje primljene dece: Pregledano više od 100 pacijenata
+7. [multi, 4 outlets, score 43.7] AMSS: Naše ekipe narednih 48 sati na terenu u Bariču i na raspolaganju nadležnima
+   - also (nova): AMSS stavio na raspolaganje sve kapacitete MUP-u nakon eksplozija u fabrici „Prva iskra“
+   - also (blic): AMSS stavio sve kapacitete na raspolaganje MUP-u nakon eksplozija u Bariču
+   - also (b92): AMSS stavio sve kapacitete na raspolaganje MUP-u nakon eksplozija u Bariču
+8. [multi, 3 outlets, score 37.7] Blagoje Jovović sahranjen u Aleji zaslužnih građana na Novom groblju
+   - also (n1): Blagoje Jovović sahranjen u Aleji zaslužnih građana na Novom groblju u Beogradu
+   - also (b92): Blagoje Jovović sahranjen u Aleji velikana na Novom groblju
+9. [multi, 3 outlets, score 33.8] MUP: Spaseno 48 ljudi iz ruševina u Bariču, na terenu 706 pripadnika MUP-a
+   - also (n1): MUP: Spaseno 48 ljudi iz ruševina u Bariču, na terenu 706 pripadnika MUP-a
+   - also (blic): Spaseno 48 ljudi iz ruševina u Bariču! Na terenu 706 pripadnika MUP, helikopter, vatrogasni brod i 17 dronova: Oglasio se MUP
+10. [multi, 3 outlets, score 33.7] Fico uputio saučešće Srbiji nakon tragedije u Bariču: "Stojimo uz Srbiju i njen narod"
+   - also (nova): NATO izrazio saučešće: Stojimo u solidarnosti sa narodom Srbije
+   - also (n1): Merc izrazio saučešće porodicama žrtava eksplozije u Bariču: "Stojimo uz narod Srbije"
 
 ## Details
 ### N1
-Categories: {"politika":5,"ostalo":4,"hronika":13,"ekonomija":7,"zivot":8,"zdravlje":1,"drustvo":2,"svet":5,"region":3}
-Flagged:
-- (self) Gledajte UŽIVO N1 Direktno - eksplozija u Bariču <https://n1info.rs/najave-emisija/novi-dan-prvi-put-u-srbiji-posle-promena-irena-joveva/>
+Categories: {"hronika":16,"drustvo":6,"politika":5,"ostalo":8,"region":4,"zdravlje":1,"svet":5,"zivot":1,"sport":1}
 Uncategorized sample:
-- N1 u porodičnoj kući u Bariču: "Vrata izvaljena, nijedan prozor nije ostao, spasili smo živu glavu" <https://n1info.rs/vesti/baric-eksplozija-porodicna-kuca/> tags=["Vesti","eksplozija","eksplozija u bariču","barič"]
-- Prema prvim rezultatima vazduh u Obrenovcu bezbedan <https://n1info.rs/vesti/prema-prvim-rezultatima-vazduh-u-obrenovcu-bezbedan/> tags=["Vesti","obrenovac","vazduh","eksplozija u bariču","barič"]
-- Načelnica pulmologije u Tiršovoj: Deca iz Jagodine stabilno, čekaju se rezultati analiza <https://n1info.rs/vesti/nacelnica-pulmologije-u-tirsovoj-deca-iz-jagodine-stabilno-cekaju-se-rezultati-analiza/> tags=["Vesti","tiršova klinika","tiršova","deca","univerzitetska dečja klinika tiršova","jagodina"]
-- EXPO između probijenih rokova i neizvesne budućnosti: Ima li vremena za odluku nove vlasti? <https://n1info.rs/vesti/expo-rokovi-dmitri-kerkentzes-ima-li-vremena-za-odluku-nove-vlasti/> tags=["Vesti","međunarodni biro za izložbe","gradilište","dimitri kerkentzes","ekspo 2027","expo 2027"]
+- "Kako da kažem dobro, kad nije": Meštani Žitorađe čekaju rezultat vanrednih radova - koliko slojeva asfalta i koliko će izdržati <https://n1info.rs/vesti/kako-da-kazem-dobro-kad-nije-mestani-zitoradje-cekaju-rezultat-vanrednih-radova-koliko-slojeva-asfalta-i-koliko-ce-izdrzati/> tags=["Vesti","opština žitorađa","asfaltiranje","predizborni asfalt","skinut asfalt","asfaltiranje ulice"]
+- Krušik: Vršimo dodatne bezbednosne provere <https://n1info.rs/vesti/krusik-vrsimo-dodatne-bezbednosne-provere/> tags=["Vesti","krusik","eksplozija u bariču","krušik valjevo","fabrika krušik"]
+- MUP: Spaseno 48 ljudi iz ruševina u Bariču, na terenu 706 pripadnika MUP-a <https://n1info.rs/vesti/mup-spaseno-48-ljudi-iz-rusevina-u-baricu-na-terenu-706-pripadnika-mup-a/> tags=["Vesti","štab za vanredne situacije","eksplozija u bariču","mup","republički štab za vanredne situacije","barič"]
+- Kragujevačka fabrika 'Zastava oružje' ne prekida rad, sutra akcija davanja krvi za Barič <https://n1info.rs/vesti/fabrika-zastava-oruzje-ne-prekida-rad/> tags=["Vesti","prva iskra","namenska","barič","zastava oružje","davanje krvi"]
+- Sindikat Nezavisnost: Najvažnije je da niko u Bariču ne ostane bez podrške <https://n1info.rs/vesti/sindikat-nezavisnost-najvaznije-je-da-niko-u-baricu-ne-ostane-bez-podrske/> tags=["Vesti","barič","eksplozija u bariču","pomoć","sindikat nezavisnot"]
+- AMSS: Naše ekipe narednih 48 sati na terenu u Bariču i na raspolaganju nadležnima <https://n1info.rs/vesti/amss-48-sati-na-raspolaganju-nadleznima-u-baricu/> tags=["Vesti","eksplozija u bariču","prva iskra","amss","barič"]
 
 ### Nova.rs
-Categories: {"hronika":17,"ostalo":1,"zabava":6,"sport":12,"zivot":5,"svet":1,"politika":4,"drustvo":3,"ekonomija":1}
+Categories: {"hronika":12,"sport":13,"drustvo":11,"zivot":1,"ostalo":1,"kultura":1,"svet":6,"zabava":4,"politika":1}
 Uncategorized sample:
-- Probudi se - Cela emisija - 11.12.2026. <https://nova.rs/emisije/probudi-se-cela-emisija-11122026/> tags=["Emisije","probudi se cela emisija"]
+- Među nama - Cela emisija - 11.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-11122026/> tags=["Emisije","među nama cela emisija"]
 
 ### B92
-Categories: {"sport":11,"hronika":10,"ekonomija":8,"zabava":3,"zdravlje":5,"kultura":5,"zivot":17,"tehnologija":3,"ostalo":1,"svet":9,"region":1,"politika":5,"drustvo":2}
+Categories: {"hronika":8,"zdravlje":6,"ekonomija":7,"sport":11,"drustvo":14,"politika":5,"zabava":4,"zivot":16,"ostalo":2,"svet":2,"tehnologija":3,"kultura":2}
 Uncategorized sample:
-- Na današnji dan, 12. decembar <https://www.b92.net/info/razno/292848/na-danasnji-dan-12-decembar/vest> tags=["Info"]
+- Ljudi koji su nosili odeću starije braće i sestara često imaju ovih 6 navika <https://superzena.b92.net/dom-i-porodica/roditeljstvo/292580/ljudi-koji-su-nosili-odecu-starije-brace-i-sestara-imaju-ovih-6-navika/vest> tags=[]
+- Ove tri stvari svaki dan govorite svom detetu: Jedna je posebno važna <https://superzena.b92.net/dom-i-porodica/roditeljstvo/292936/3-stvari-koje-svaki-dan-treba-govoriti-detetu/vest> tags=[]
 
 ### Blic
-Categories: {"ekonomija":7,"zdravlje":1,"kultura":1,"hronika":22,"politika":7,"zabava":17,"zivot":5,"drustvo":4,"svet":5,"sport":1}
-Flagged:
-- (self) Pratite specijalni program na Blic TV: Reporteri u Obrenovcu, Bariču i u Urgentnom centru <https://www.blic.rs/vesti/hronika/specijalni-program-na-blic-televiziji-reporteri-na-mestu-tragedije-u-obrenovcu/r2t5grp>
+Categories: {"drustvo":14,"hronika":16,"zivot":14,"politika":7,"zdravlje":2,"ekonomija":9,"zabava":1,"kultura":3,"svet":4}
 
 ### Politika
-Categories: {"region":1,"politika":6,"ostalo":7,"hronika":4,"svet":2}
+Categories: {"svet":3,"ostalo":8,"politika":3,"hronika":1,"zabava":1,"sport":2,"zdravlje":1,"region":1}
 Uncategorized sample:
-- Demonstracija sile nad srpskom decom <https://www.politika.rs/scc/clanak/810888/demonstracija-sile-nad-srpskom-decom> tags=[]
-- Na graničnim prelazima i naplatnim stanicama bez zadržavanja <https://www.politika.rs/scc/clanak/810899/na-granicnim-prelazima-i-naplatnim-stanicama-bez-zadrzavanja> tags=[]
-- Ajzemnkot: Prošlo je vreme reči i došlo vreme za akciju <https://www.politika.rs/scc/clanak/810846/ajzemnkot-proslo-je-vreme-reci-i-doslo-vreme-za-akciju> tags=[]
-- Kašnjenje radova moglo bi da ugrozi održavanje Ekspa 2027 <https://www.politika.rs/scc/clanak/810858/kasnjenje-radova-moglo-bi-da-ugrozi-odrzavanje-ekspa-2027> tags=[]
-- U Srbiji ujutro slab mraz, tokom dana oblačno i hladnije, na jugu moguć sneg <https://www.politika.rs/scc/clanak/810897/u-srbiji-ujutro-slab-mraz-tokom-dana-oblacno-i-hladnije-na-jugu-moguc-sneg> tags=[]
-- Nedovoljno policajaca da se obezbede svi objekti u Obrenovcu <https://www.politika.rs/scc/clanak/810849/nedovoljno-policajaca-da-se-obezbede-svi-objekti-u-obrenovcu> tags=[]
+- Voda u Beogradu bezbedna za piće, u Obrenovcu zabrana ostaje na snazi <https://www.politika.rs/scc/clanak/811029/voda-u-beogradu-bezbedna-za-pice-u-obrenovcu-zabrana-ostaje-na-snazi> tags=[]
+- Nižu se reakcije iz regiona na tragediju u Bariču <https://www.politika.rs/scc/clanak/810929/nizu-se-reakcije-iz-regiona-na-tragediju-u-baricu> tags=[]
+- Dan žalosti sutra i u ponedeljak u Republici Srpskoj zbog tragedije u Bariču <https://www.politika.rs/scc/clanak/811007/dan-zalosti-sutra-i-u-ponedeljak-u-republici-srpskoj-zbog-tragedije-u-baricu> tags=[]
+- „Dunav osiguranje” ubrzava prijavu i isplatu štete u Bariču <https://www.politika.rs/scc/clanak/811016/dunav-osiguranje-ubrzava-prijavu-i-isplatu-stete-u-baricu> tags=[]
+- REM podseća medije na odgovornost prilikom izveštavanja o tragičnim događajima <https://www.politika.rs/scc/clanak/810997/rem-podseca-medije-na-odgovornost-prilikom-izvestavanja-o-tragicnim-dogadajima> tags=[]
+- Investitor „Antropika” priznaje neuspeh u borbi za bezbednost VI <https://www.politika.rs/scc/clanak/811014/investitor-antropika-priznaje-neuspeh-u-borbi-za-bezbednost-vi> tags=[]
 
 ### RTS
-Categories: {"drustvo":5,"hronika":9,"svet":3,"zivot":1,"politika":1,"ekonomija":1}
+Categories: {"hronika":7,"drustvo":8,"svet":1,"politika":3,"region":1}
