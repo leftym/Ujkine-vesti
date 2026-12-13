@@ -1,6 +1,6 @@
 # Outlet icons
 
-Run: 2026-12-13T06:17:35.402Z
+Run: 2026-12-13T18:06:10.047Z
 
 ## N1  (https://n1info.rs)
 - OK  200 image/png 485B 16x16 | icon sizes=16x16 | https://n1info.rs/media/images/n1_fav_icon.2e16d0ba.fill-16x16.png
@@ -11,9 +11,9 @@ Run: 2026-12-13T06:17:35.402Z
 - OK  200 image/png 395B 32x32 | apple-touch-icon sizes=152x152 | https://n1info.rs/media/images/n1_fav_icon.2e16d0ba.fill-152x152.png
 - OK  200 image/png 395B 32x32 | apple-touch-icon sizes=120x120 | https://n1info.rs/media/images/n1_fav_icon.2e16d0ba.fill-120x120.png
 - OK  200 image/png 395B 32x32 | icon sizes=192x192 | https://n1info.rs/media/images/n1_fav_icon.2e16d0ba.fill-192x192.png
-- bad 404 text/html 75268B  | guess /apple-touch-icon.png | https://n1info.rs/apple-touch-icon.png
-- bad 404 text/html 153B  | guess /favicon.ico | https://n1info.rs/favicon.ico
-- bad 404 text/html 75268B  | guess /favicon.png | https://n1info.rs/favicon.png
+- bad 404 text/html 75267B  | guess /apple-touch-icon.png | https://n1info.rs/apple-touch-icon.png
+- bad 404 text/html 555B  | guess /favicon.ico | https://n1info.rs/favicon.ico
+- bad 404 text/html 75267B  | guess /favicon.png | https://n1info.rs/favicon.png
 
 ## Nova.rs  (https://nova.rs)
 - OK  200 image/svg+xml 2790B svg | icon sizes=16x16 | https://nova.rs/media/images/2025/11/1763720629_16.2e16d0ba.fill-16x16.svg
@@ -32,9 +32,9 @@ Run: 2026-12-13T06:17:35.402Z
 - OK  200 image/png 10755B 144x144 | apple-touch-icon sizes=- | https://www.b92.net/files/b92/img/icons/apple-icon-144x144.png
 - OK  200 image/png 13159B 192x192 | icon sizes=- | https://www.b92.net/files/b92/img/icons/android-icon-192x192.png
 - OK  200 image/x-icon 15406B ico[16x16,32x32,48x48] | icon sizes=- | https://www.b92.net/files/b92/favicon.ico
-- bad 404 text/html 262742B  | guess /apple-touch-icon.png | https://www.b92.net/apple-touch-icon.png
+- bad 404 text/html 263483B  | guess /apple-touch-icon.png | https://www.b92.net/apple-touch-icon.png
 - OK  200 image/x-icon 15406B ico[16x16,32x32,48x48] | guess /favicon.ico | https://www.b92.net/favicon.ico
-- bad 404 text/html 262700B  | guess /favicon.png | https://www.b92.net/favicon.png
+- bad 404 text/html 263447B  | guess /favicon.png | https://www.b92.net/favicon.png
 
 ## Blic  (https://www.blic.rs)
 - OK  200 image/png 12724B 180x180 | apple-touch-icon sizes=180x180 | https://ocdn.eu/ucs/static/blicperun/1efc218b7732a473adcb872e9ed83381/v3/img/favicons/apple-touch-icon.png
@@ -42,7 +42,7 @@ Run: 2026-12-13T06:17:35.402Z
 - OK  200 image/png 642B 16x16 | icon sizes=16x16 | https://ocdn.eu/ucs/static/blicperun/1efc218b7732a473adcb872e9ed83381/v3/img/favicons/favicon-16x16.png
 - OK  200 image/png 1749B 60x60 | guess /apple-touch-icon.png | https://www.blic.rs/apple-touch-icon.png
 - OK  200 image/vnd.microsoft.icon 15406B ico[16x16,32x32,48x48] | guess /favicon.ico | https://www.blic.rs/favicon.ico
-- bad 404 text/html 77160B  | guess /favicon.png | https://www.blic.rs/favicon.png
+- bad 429  0B  | guess /favicon.png | https://www.blic.rs/favicon.png
 
 ## Politika  (https://www.politika.rs)
 - OK  200 image/png 1201B 57x57 | apple-touch-icon sizes=57x57 | https://www.politika.rs/themed/politika/img/favicon/apple-icon-57x57.png
