@@ -1,96 +1,100 @@
 # Vesti health report
 
-Run: 2026-12-15T12:31:04.549Z  |  items: 285  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-15T23:30:54.581Z  |  items: 283  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [Politika] 40% of stories are uncategorized ("Ostalo"). Common words in them: odsto(4), oktobru(2), preduzetnicima(1), istice(1), prijavu(1), isplate(1), licne(1), zarade(1). Add section names / keyword stems in lib/classify.js.
-2. **LOW** [Nova.rs] Possible ads NOT flagged: "Profesor iz Budve donira 10.000 evra za stradale u Bariču i besplatno školovanje za 10 studenata na četiri fakulteta"
-3. **LOW** [Blic] Possible ads NOT flagged: "Stali zahtevi za jeftine stambene kredite: Obustavljene prijave, a evo šta se dešava sa onima koji čekaju isplatu"; "Nema više jeftine kupovine: Poznati lanac prodavnica zatvara svoje objekte, evo šta se zapravo dešava"
+1. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: porodice(2), zasto(1), sirene(1), baricu(1), cutale(1), egzit(1), ugrozava(1), tvrdjavu(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [B92] Possible ads NOT flagged: "Popusti od 33 dolara po barelu, zarada i do 30 miliona po tankeru: Ko profitira od nafte iz Iraka?"; "Nikola i drugari majstori oduševili Srbiju: Sami se organizovali i potpuno besplatno popravili krovove VIDEO"
+3. **LOW** [RTS] 55% of stories landed in "drustvo": check the classifier is not over-matching.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 45 | 0.0h | 100% | 18% | 1 |
-| Nova.rs | yes | 50 | 0.1h | 100% | 0% | 0 |
-| B92 | yes | 80 | 0.0h | 95% | 4% | 2 |
-| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 40% | 0 |
-| RTS | yes | 20 | 0.0h | 100% | 0% | 0 |
+| N1 | yes | 43 | 0.6h | 100% | 7% | 0 |
+| Nova.rs | yes | 50 | 0.0h | 100% | 2% | 0 |
+| B92 | yes | 80 | 0.5h | 95% | 9% | 2 |
+| Blic | yes | 70 | 0.0h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.1h | 100% | 30% | 0 |
+| RTS | yes | 20 | 0.5h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 56.8] Ursula fon der Lajen i Marta Kos u četvrtak dolaze u Srbiju
-   - also (b92): Ursula i Marta dolaze u Srbiju; EU aktivirala Mehanizam civilne zaštite
-   - also (n1): Šta Srbija može da očekuje od aktiviranja Mehanizma civilne zaštite EU?
-   - also (nova): Marta Kos dolazi u Beograd 17. decembra
-   - also (n1): Ursula fon der Lajen i Marta Kos dolaze u četvrtak u Srbiju da izraze solidarnost posle eksplozije u Bariču
-   - also (blic): I Marta Kos u četvrtak u Srbiji zbog Bariča: "Građani mogu da računaju na EU"
-   - also (blic): Ursula fon der Lajen dolazi u Srbiju zbog tragedije u Bariču: "Ovo je evropska solidarnost na delu"
-2. [multi, 4 outlets, score 48.5] VJT u Novom Sadu podiglo optužnicu protiv rukovodioca MSK Kikinda zbog organizovanja odlaska zaposlenih na miting SNS
-   - also (b92): VJT u Novom Sadu; Podignuta optužnica protiv rukovodilaca MSK u Kikindi
-   - also (rts): Podignuta optužnica protiv čelnika MSK Kikinda zbog organizovanog odlaska radnika na stranačke skupove
-   - also (n1): Podignuta optužnica protiv rukovodilaca MSK iz Kikinde zbog organizovanja odlazaka zaposlenih na mitinge
-3. [multi, 4 outlets, score 45.9] Vlada Srbije najavila novu vanrednu sednicu
-   - also (politika): Vanredna sednica Vlade Srbije danas u 14 časova
-   - also (nova): Vanredna sednica Vlade Srbije danas u 14 časova
-   - also (blic): Vanredna sednica Vlade Srbije u tehničkom mandatu danas u 14 sati
-4. [multi, 3 outlets, score 38.5] Crna Gora zatvorila još dva poglavlja u pregovorima sa EU; Spajić: Nikad smo bliži cilju
-   - also (n1): Spajić posle zatvaranja još dva poglavlja: Crna Gora nikad nije bila bliža članstvu EU
-   - also (nova): Crna Gora zatvorila još dva poglavlja, Spajić poslao jasnu poruku Zagrebu
-   - also (n1): EU i Albanija privremeno zatvorile još dva pregovaračka poglavlja
-   - also (n1): Crna Gora privremeno zatvorila još dva pregovaračka poglavlja sa EU
-5. [multi, 3 outlets, score 38.5] Republika Srpska bira novu Vladu: Igor Dodik predložio 16 ministara
-   - also (blic): Igor Dodik predstavio ekspoze, predložio imena 16 ministara u novoj Vladi Republike Srpske
-   - also (nova): Republika Srpska danas dobija vladu na čelu sa Igorom Dodikom: Ovo su imena budućih ministara
-6. [multi, 2 outlets, score 29] Nove slike iz Bariča; Specijalci na terenu; Crveni krst poziva građane da se evidentiraju FOTO/VIDEO
-   - also (n1): Crveni krst poziva evakuisane iz Bariča da se evidentiraju kako bi dobili pomoć
-7. [multi, 2 outlets, score 28] Radnici fabrike "Prva iskra" na plaćenom odsustvu
-   - also (rts): Radnici "Prve iskre" na plaćenom odsustvu, neizvesna budućnost više od hiljadu zaposlenih u Bariču
-   - also (nova): Radnici "Prve iskre": "Bilo je uskladišteno više eksploziva od dozvoljene količine, ali nije to razlog eksplozije"
-8. [multi, 2 outlets, score 28] Zelenski izrazio saučešće građanima Srbije i ponudio pomoć u istrazi eksplozije
-   - also (n1): Zelenski za Radar o eksploziji u Bariču: Nudimo pomoć u istrazi, saučešće građanima Srbije
-9. [multi, 2 outlets, score 27.5] Preminula majka Ivana i Jakova Jevtovića: Sinovi se od nje oprostili dirljivom porukom
-   - also (blic): Umrla majka Ivana i Jakova Jevtovića: Glumci se oprostili bolnim rečima
-10. [multi, 2 outlets, score 27] EU otvara novo poglavlje u odnosima sa Izraelom: Gaza, bezbednost i Iran u fokusu razgovora
-   - also (n1): EU i Izrael razgovarali o unapređenju odnosa, bezbednosti i situaciji u Gazi
+1. [multi, 5 outlets, score 56.9] Poginuo radnik u fabrici Linglong u Zrenjaninu; Tužilac naložio obdukciju
+   - also (rts): Stradao radnik u kompaniji "Linglong" u Zrenjaninu
+   - also (n1): Poginuo radnik u kompaniji Linglong u Zrenjaninu
+   - also (nova): Poginuo radnik u kompaniji Linglong u Zrenjaninu
+   - also (blic): Užas u Zrenjaninu: Poginuo radnik fabrike Linglong
+2. [multi, 5 outlets, score 56.9] Poznat sastav nove Vlade Republike Srpske; Evo ko su ministri Igora Dodika
+   - also (rts): Izabrana nova vlada Republike Srpske - premijer Igor Dodik i ministri položili zakletvu
+   - also (n1): Imenovana nova Vlada Republike Srpske: Igor Dodik izabran za premijera
+   - also (nova): Igor Dodik izglasan za premijera RS-a, potvrđena i vlada koju je on sastavio
+   - also (blic): Republika Srpska dobila novu vladu: Igor Dodik izglasan za premijera
+3. [multi, 3 outlets, score 39] Skuplji boravak u Veneciji: Povećana turistička taksa, evo koliko sada iznosi po noćenju
+   - also (politika): Skuplji boravak u Veneciji: gotovo udvostručena najviša boravišna taksa
+   - also (b92): Sada i zvanično: Skuplji boravak u Veneciji
+4. [multi, 3 outlets, score 39] Rat – dan 1.755: Eksplozije u Kijevu; Istorijska razmena zarobljenika; Zelenski spreman da se povuče? FOTO
+   - also (blic): Zelenski: "Ako sam ja cena mira, bio sam spreman da odstupim još juče"
+   - also (b92): Šokantna ponuda Zelenskog: "Povući ću se sa vlasti ako..."
+   - also (politika): Zelenski spreman da se povuče ako stane rat
+5. [multi, 3 outlets, score 37.3] Opština Obrenovac: Kvalitet vazduha se popravio, ostaje preporuka da se ne pije voda iz vodovoda
+   - also (nova): Opština Obrenovac: Kvalitet vazduha se popravio, ali voda iz vodovoda i dalje nije za piće
+   - also (politika): Opština Obrenovac: i dalje preporuka da se voda koristi isključivo za tehničko-sanitarne potrebe
+6. [multi, 3 outlets, score 35.8] Kličko: Pet osoba poginulo u ruskom raketnom napadu na objekte Kijeva za grejanje
+   - also (politika): Kličko: Kijev ponovo na udaru, ugroženo grejanje
+   - also (nova): Kličko: Pet osoba poginulo u ruskom raketnom napadu na objekte Kijeva za grejanje
+7. [multi, 3 outlets, score 35.2] Baucal: "Promene u Srbiji donose novu političku volju, ali je potrebno i ohrabrenje iz Brisela"
+   - also (nova): Baucal: Potreban nam je signal iz Brisela
+   - also (blic): "Potreban pozitivan signal iz Brisela!" Baucal se sastao sa ambasadorom Kipra: "Stvorena nova prilika za napredak u procesu pristupanja EU"
+8. [multi, 3 outlets, score 33.8] Odbio uređenje spomen-parka porodici Zec, pa ostao bez funkcije: Plenković i zvanično smenio ministra Vlajčića
+   - also (n1): Plenković: Smenićemo ministra Vlajčića zbog sukoba oko spomen-parka porodici Zec
+   - also (blic): Plenković smenjuje ministra poljoprivrede: Sukob oko spomen-parka porodici Zec
+   - also (nova): Plenković: Smenićemo ministra Vlajčića zbog sukoba oko spomen-parka porodici Zec
+9. [multi, 3 outlets, score 33.7] I vatrogasni brod pomogao gašenje požara u Prvoj iskri u Bariču
+   - also (n1): (VIDEO) I vatrogasni brod angažovan u dogašavanju požara u Bariču
+   - also (blic): (video) Garež, pepeo i porušene kuće - jezive scene nakon eksplozije u Bariču! MUP objavio novi snimak: Angažovan i vatrogasni brod
+10. [multi, 3 outlets, score 33.4] Šapić odbio da odgovori na pitanja novinarke N1, udruženja ukazuju na odgovornost javnih funkcionera
+   - also (rts): UNS i ANEM protestuju zbog odbijanja Šapića da odgovori na pitanja novinarke N1
+   - also (n1): Šovljanski za RTS o Šapićevom odbijanju da odgovori na pitanja N1: Odnos javnih funkcionera prema medijima mora da se promeni
+   - also (n1): NUNS traži Šapićevu ostavku zbog odnosa prema N1 i Insajderu: "Javni funkcioneri ne mogu da biraju kojim novinarima će odgovarati"
+   - also (nova): NUNS: Šapić nije dostojan funkcije, zahtevamo njegovu ostavku
 
 ## Details
 ### N1
-Categories: {"hronika":10,"ekonomija":7,"politika":2,"ostalo":8,"region":4,"zivot":3,"svet":6,"drustvo":3,"kultura":1,"sport":1}
-Flagged:
-- (self) Gledajte UŽIVO N1 Studio Live: Odgovornost za tragediju <https://n1info.rs/najave-emisija/n1-studio-live-odgovornost-za-tragediju/>
+Categories: {"svet":12,"sport":2,"hronika":9,"drustvo":3,"ekonomija":1,"politika":6,"ostalo":3,"region":4,"zivot":3}
 Uncategorized sample:
-- Crveni krst poziva evakuisane iz Bariča da se evidentiraju kako bi dobili pomoć <https://n1info.rs/vesti/crveni-krst-poziva-evakuisane-iz-barica-da-se-evidentiraju-radi-pomoci/> tags=["Vesti","humanitarna pomoć","beogradski sajam","eksplozija u bariču","crveni krst srbije"]
-- Eparhija žička upozorila da se u Čačku pojavio lažni sveštenik koji prikuplja pomoć za Barič <https://n1info.rs/vesti/eparhija-zicka-upozorila-da-se-u-cacku-pojavio-lazni-svestenik-koji-prikuplja-pomoc-za-baric/> tags=["Vesti","eparhija žička","eksplozija u bariču","čačak","prevara"]
-- Gledajte UŽIVO N1 Studio Live: Odgovornost za tragediju <https://n1info.rs/najave-emisija/n1-studio-live-odgovornost-za-tragediju/> tags=["Najave emisija","n1 studio live"]
-- MUP objavio fotografije iz Bariča: Detaljna pretraga kuća i razorenih pogona "Prve iskre" <https://n1info.rs/vesti/mup-fotografije-sektor-za-vanredne-situacije-baric/> tags=["Vesti","barič","eksplozija u bariču","mup srbije","sektor za vanredne situacije"]
-- Sednica Saveta Filozofskog fakulteta u Novom Sadu o ostavci dekana opet nije održana <https://n1info.rs/vesti/sednica-saveta-filozofskog-fakulteta-milivoje-alanovic/> tags=["Vesti","filozofski fakultet u novom sadu","milivoje alanović"]
-- Voz iz Beograda za Zvornik krenuo posle 14 godina, u startu najavljena kašnjenja zbog nezavršenih radova <https://n1info.rs/vesti/voz-beograd-zvornik-red-voznje/> tags=["Vesti","beograd centar","železnica","šabac","red vožnje","zvornik"]
+- Glavni urbanista Novog Pazara podneo ostavku <https://n1info.rs/vesti/glavni-urbanista-novog-pazara-podneo-ostavku/> tags=["Vesti","elvir hamidović","urbanista","ostavka","novi pazar"]
+- Dnevnik u 19 (15. 12. 2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-15-12-2026/> tags=["Dnevnik","dnevnik u 19 h","dnevnik 19","video","dnevnik u 19"]
+- Dekan Fakulteta bezbednosti: Postoje indicije da je više faktora u lancu odgovornosti za Barič napravilo propuste <https://n1info.rs/vesti/dekan-fakulteta-bezbednosti-indicije-da-je-vise-faktora-odgovornosti-za-baric/> tags=["Vesti","eksplozija u bariču","eksplozija","mladen milošević","prva iskra","fakultet bezbednosti"]
 
 ### Nova.rs
-Categories: {"drustvo":8,"politika":5,"ekonomija":3,"zabava":5,"svet":9,"hronika":8,"kultura":2,"zivot":3,"sport":7}
+Categories: {"sport":13,"svet":10,"zivot":2,"hronika":5,"drustvo":6,"politika":9,"zabava":4,"ostalo":1}
+Uncategorized sample:
+- Dnevnik - Cela emisija - 14.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-14122026/> tags=["Emisije","dnevnik cela emisija"]
 
 ### B92
-Categories: {"region":6,"svet":8,"sport":10,"tehnologija":4,"zivot":20,"hronika":5,"ekonomija":11,"politika":3,"ostalo":3,"drustvo":2,"zdravlje":3,"zabava":3,"kultura":2}
+Categories: {"ostalo":7,"svet":8,"hronika":6,"sport":15,"zivot":17,"politika":2,"ekonomija":8,"zdravlje":3,"zabava":2,"drustvo":6,"kultura":2,"tehnologija":2,"region":2}
 Flagged:
 - (sponsored) Nova godina u toplijim krajevima! Travellandove specijalne ponude – Egipat, Dubai, Kipar, Malta <https://www.b92.net/putovanja/promo/promo/293600/nova-godina-u-toplijim-krajevima-travellandove-specijalne-ponude-egipat-dubai-kipar-malta/vest>
 - (sponsored) Travelland novogodišnja putovanja: Pariz, Barselona, Madrid, Andaluzija već od 299 evra - poslednja mesta <https://www.b92.net/putovanja/promo/promo/293490/travelland-novogodisnja-putovanja-pariz-barselona-madrid-andaluzija-vec-od-299-evra-poslednja-mesta/vest>
 Uncategorized sample:
-- Gel, ulje ili sapun za tuširanje? Šta vašoj koži najviše prija tokom zimskih dana? <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/293734/koji-proizvod-za-tusiranje-je-najbolji-za-kozu-tokom-zime/vest> tags=[]
-- Kada hormoni šalju signale: Pet znakova da je vreme za pregled kod endokrinologa <https://superzena.b92.net/lepa-i-zdrava/zdravlje-zene/293702/5-znakova-da-je-vreme-za-pregled-kod-endokrinologa/vest> tags=[]
-- Četiri sobne biljke koje ne bi trebalo da prihranjujete tokom zime <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/293666/4-sobne-biljke-koje-nikako-ne-treba-prihranjivati-tokom-zime/vest> tags=[]
+- Na današnji dan, 16. decembar <https://www.b92.net/info/razno/293932/na-danasnji-dan-16-decembar/vest> tags=["Najnovije"]
+- Najbolja posna zamena za margarin i puter: Potrebna su vam samo dva sastojka <https://superzena.b92.net/kuhinja/prakticni-saveti/293895/kako-se-pravi-posna-zamena-za-margarin-i-puter/vest> tags=[]
+- Kako treba da češljate kosu da vam krajevi manje pucaju <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/293877/kako-treba-da-cesljate-kosu-da-krajevi-ne-pucaju/vest> tags=[]
+- Novine: "Svi postradali dobiće krov nad glavom"; "Što pre vratiti civilnu zaštitu" FOTO <https://www.b92.net/info/razno/293900/prelistavanje-stampe-16-decembar/vest> tags=["Info"]
+- Zašto parfemi na svakome mirišu drugačije i kako da znate da ste pronašli onaj pravi <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/293854/zasto-parfemi-na-svakome-mirisu-drugacije/vest> tags=[]
+- Frižider troši više struje zbog pogrešnog položaja u kuhinji: Gde ne treba da ga smestite? <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/293842/frizider-trosi-vise-struje-evo-gde-ne-trea-da-stoji-u-kuhinji/vest> tags=[]
 
 ### Blic
-Categories: {"ekonomija":13,"zivot":13,"zdravlje":2,"politika":11,"svet":6,"drustvo":10,"hronika":9,"kultura":3,"zabava":3}
+Categories: {"ekonomija":5,"svet":9,"politika":12,"zivot":18,"drustvo":7,"zabava":8,"hronika":10,"zdravlje":1}
 
 ### Politika
-Categories: {"tehnologija":2,"politika":3,"svet":2,"ostalo":8,"ekonomija":1,"sport":1,"drustvo":1,"kultura":1,"region":1}
+Categories: {"sport":2,"ostalo":6,"svet":8,"drustvo":3,"politika":1}
 Uncategorized sample:
-- Preduzetnicima danas ističe rok za prijavu isplate lične zarade <https://www.politika.rs/scc/clanak/811656/preduzetnicima-danas-istice-rok-za-prijavu-isplate-licne-zarade> tags=[]
-- „Od kuće su ostali samo zidovi”: meštani zatekli strašne prizore u Bariču <https://www.politika.rs/scc/clanak/811565/od-kuce-su-ostali-samo-zidovi-mestani-zatekli-strasne-prizore-u-baricu> tags=[]
-- Broj izdatih građevinskih dozvola u oktobru manji za 4,7 odsto <https://www.politika.rs/scc/clanak/811653/broj-izdatih-gradevinskih-dozvola-u-oktobru-manji-za-4-7-odsto> tags=[]
-- U četvrtak ponovo uspostavljanje saobraćaja na brzoj pruzi Madrid–Sevilja <https://www.politika.rs/scc/clanak/811651/u-cetvrtak-ponovo-uspostavljanje-saobracaja-na-brzoj-pruzi-madrid-sevilja> tags=[]
-- APR pokrenuo novi sajt: brža pretraga i lakši pristup registrima i e-uslugama <https://www.politika.rs/scc/clanak/811650/apr-pokrenuo-novi-sajt-brza-pretraga-i-laksi-pristup-registrima-i-e-uslugama> tags=[]
-- Prodaja igračaka Labubu pala 50 odsto <https://www.politika.rs/scc/clanak/811646/prodaja-igracaka-labubu-pala-50-odsto> tags=[]
+- Zašto su sirene u Bariču ćutale <https://www.politika.rs/sr/clanak/811841/zasto-su-sirene-u-baricu-cutale> tags=[]
+- Da li „Egzit” ugrožava Tvrđavu <https://www.politika.rs/sr/clanak/811840/da-li-egzit-ugrozava-tvrdavu> tags=[]
+- Tuzlaci ne žele fabriku baruta <https://www.politika.rs/sr/clanak/811832/tuzlaci-ne-zele-fabriku-baruta> tags=[]
+- Crveni krst: porodice iz Bariča će dobiti direktnu novčanu pomoć <https://www.politika.rs/sr/clanak/811830/crveni-krst-porodice-iz-barica-ce-dobiti-direktnu-novcanu-pomoc> tags=[]
+- Đajić traži doživotne zatvorske kazne za porodice političkih protivnika <https://www.politika.rs/sr/clanak/811817/dajic-trazi-dozivotne-zatvorske-kazne-za-porodice-politickih-protivnika> tags=[]
+- Skuplji boravak u Veneciji: gotovo udvostručena najviša boravišna taksa <https://www.politika.rs/sr/clanak/811803/skuplji-boravak-u-veneciji-gotovo-udvostrucena-najvisa-boravisna-taksa> tags=[]
 
 ### RTS
-Categories: {"politika":2,"region":1,"drustvo":8,"hronika":2,"ekonomija":2,"svet":4,"zivot":1}
+Categories: {"drustvo":11,"svet":1,"hronika":6,"region":1,"politika":1}
