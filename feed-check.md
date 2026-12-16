@@ -1,97 +1,90 @@
 # Feed check
 
-Run: 2026-12-16T07:38:34.141Z
+Run: 2026-12-16T14:39:09.211Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 45 | https://n1info.rs/feed/ | 45 | 1 |
+| N1 | yes | 44 | https://n1info.rs/feed/ | 44 | 0 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net (homepage, +84) | 76 | 3 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +87) | 79 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"hronika":11,"zivot":5,"ostalo":6,"drustvo":4,"svet":8,"sport":2,"ekonomija":1,"politika":5,"region":3}
-- [hronika] (BLOG) Nastavlja se pretraga terena, preko računa Crvenog krsta prikupljeno skoro 12 miliona evra
-- [zivot] Naučnici sa Harvarda: Nisu sve ultra-prerađene namirnice štetne, neke mogu biti deo zdrave ishrane
-- [ostalo] Poboljšava se kvalitet vazduha u okolini Bariča, i dalje neophodne zaštitne maske
-- [hronika / AD:self] Gledajte UŽIVO Novi dan: Propusti u slučaju eksplozije u Bariču
-- [drustvo] Zbor Obrenovca: Poziv Komisije da građani ne popravljaju prozore i krovove besmislen na ovoj zimi, bez pomoći za one koji su ostali
-- [ostalo] Đurović o stranim radnicima u Bariču: Institucije imaju veliki problem sa masovnim prilivom te radne snage
-  - flagged (self): Gledajte UŽIVO Novi dan: Propusti u slučaju eksplozije u Bariču https://n1info.rs/najave-emisija/novi-dan-propusti-u-slucaju-eksplozije-u-baricu/
+Categories: {"hronika":8,"drustvo":7,"svet":3,"zivot":4,"politika":6,"ostalo":12,"ekonomija":2,"region":1,"sport":1}
+- [hronika] Ubistvo u Novom Bečeju: Korisnik doma za odrasle i starije nasmrt izbo korisnicu
+- [drustvo] (BLOG) Nastavlja se pretraga terena u Bariču: Prekinuto polugodište u okolnim školama
+- [svet] Pobunjenici u Pakistanu napali vojsku
+- [hronika] Da li je VBA nadležna u slučaju eksplozije u Bariču?
+- [svet] Zelenski traži evropsku podršku za izgradnju novog sistema protivraketne odbrane za Ukrajinu
+- [zivot] Osam najčudnijih mesta u svemiru - uključujući i jedno na Zemlji
 
 Uncategorized sample (for tuning):
-- Poboljšava se kvalitet vazduha u okolini Bariča, i dalje neophodne zaštitne maske | https://n1info.rs/vesti/poboljsava-se-kvalitet-vazduha-u-okolini-barica-i-dalje-neophodne-zastitne-maske/ | tags: ["Vesti","barič","voda","zagađenje vazduha","obrenovac","vazduh"]
-- Đurović o stranim radnicima u Bariču: Institucije imaju veliki problem sa masovnim prilivom te radne snage | https://n1info.rs/vesti/djurovic-o-stranim-radnicima-u-baricu-institucije-imaju-veliki-problem-sa-masovnim-prilivom-te-radne-snage/ | tags: ["Vesti","radoš đurović","eksplozija u bariču","strani državljani","strani radnici"]
-- Bačka Topola kontroliše bunare za navodnjavanje, sumnja se da ima nelegalnih | https://n1info.rs/vesti/backa-topola-kontrolise-bunare-za-navodnjavanje-sumnja-se-da-ima-nelegalnih/ | tags: ["Vesti","riba","tolstolobik","bunari","bačka topola","bačkotopolsko jezero"]
-- Na današnji dan, 16. decembar: Umro Siniša Mihajlović, rođena Džejn Ostin, pušten u saobraćaj prvi beogradski drumski most preko Save... | https://n1info.rs/vesti/na-danasnji-dan-16-decembar-2026-godine/ | tags: ["Vesti","na današnji dan"]
-- Glavni urbanista Novog Pazara podneo ostavku | https://n1info.rs/vesti/glavni-urbanista-novog-pazara-podneo-ostavku/ | tags: ["Vesti","urbanista","ostavka","novi pazar","elvir hamidović"]
-- Dnevnik u 19 (15. 12. 2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-15-12-2026/ | tags: ["Dnevnik","dnevnik 19","dnevnik u 19 h","video","dnevnik u 19"]
+- ANEM: Targetiranje Zorana Gavrilovića - od Informera do pretnji smrću | https://n1info.rs/vesti/anem-targetiranje-zorana-gavrilovica-od-informera-do-pretnji-smrcu/ | tags: ["Vesti","anem","pretnje","birodi","zoran gavrilović"]
+- O mogućim propustima u Bariču, sagovornici N1 postavljaju pitanje: Zašto "Prva iskra" nije imala sopstvenu vatrogasnu jedinicu? | https://n1info.rs/vesti/propusti-eksplozija-baric-vatrogasna-jedinica/ | tags: ["Vesti","vatrogasci","propisi","štab za vanredne situacije","ljubica krnjaić","miloš tomić"]
+- Pronađene dve ručne bombe u dvorištu kuće u Obrenovcu | https://n1info.rs/vesti/pronadjene-dve-rucne-bombe-u-dvoristu-kuce-u-obrenovcu/ | tags: ["Vesti","bombe","obrenovac"]
+- Vasalo: Timovi iz EU stižu u Barič, Srbija je pomagala evropskim zemljama, uzvraćamo pomoć | https://n1info.rs/vesti/vasalo-timovi-iz-eu-stizu-u-baric-srbija-je-pomagala-evropskim-zemljama-uzvracamo-pomoc/ | tags: ["Vesti","džulijan vasalo","delegacija eu u beogradu","eksplozija u bariču","evropska unija","barič"]
+- Gradska uprava Čačka: Kadrovskim planom se planiraju nova radna mesta, ne znači da će biti popunjena | https://n1info.rs/vesti/gradska-uprava-cacka-kadrovskim-planom-se-planiraju-nova-radna-mesta-ne-znaci-da-ce-biti-popunjena/ | tags: ["Vesti","gradska uprava","čačak","radna mesta"]
+- Solidarnost psihoterapijske zajednice: Stotine stručnjaka ponudile besplatnu podršku povodom tragedije u Bariču | https://n1info.rs/vesti/solidarnost-psihoterapijske-zajednice-stotine-strucnjaka-ponudile-besplatnu-podrsku-povodom-tragedije-u-baricu/ | tags: ["Vesti","barič","psihoterapeuti","savez društava psihoterapeuta srbije"]
+- Savet REM-a Pinku zabranio emitovanje Nacionalnog dnevnika na tri dana | https://n1info.rs/vesti/savet-rem-a-pinku-zabranio-emitovanje-nacionalnog-dnevnika-na-tri-dana/ | tags: ["Vesti","telekom srbija","željko mitrović","savet rem","mediji","izbori 2026"]
+- N1 Studio Live: Odgovornost za tragediju (15.12.2026) | https://n1info.rs/video/n1-studio-live/n1-studio-live-odgovornost-za-tragediju-15122026/ | tags: ["N1 Studio Live","n1 studio live","video","emisija"]
 
 ## Nova.rs
-Categories: {"sport":14,"ekonomija":1,"svet":10,"zabava":4,"drustvo":8,"hronika":5,"zivot":2,"politika":6}
-- [sport] VIDEO Zbog ovoga je Jokić isključen: Pogledajte drugi deo sukoba sa Morentom, ovo sudije nisu videle odmah
-- [ekonomija] Pljušte oglasi za ovo zanimanje: Nudi se plata od 220.000 dinara, uz jedan uslov, a nije završen fakultet
-- [svet] Tramp zatvorio samit G20 uz izjavu: "Verujem da Putin želi dogovor. Ne verujem da Zelenski želi dogovor"
-- [zabava] Marija Šerifović posle tragedije u Bariču objavila emotivnu poruku: "Olako izgovaramo ono 'ima vremena'"
-- [sport] Jokića podmuklo udarila problematična zvezda NBA lige usred meča: Pogledajte prljavi potez koji je zakuvao opšti haos, utrčale obe klupe da ih razdvoje VIDEO
-- [drustvo] Gradski zavod za javno zdravlje objavio kakav je danas kvalitet vazduha u okolini Bariča
+Categories: {"zivot":6,"svet":8,"politika":8,"hronika":8,"zabava":7,"sport":6,"ekonomija":1,"drustvo":6}
+- [zivot] Zašto se na starim porodičnim fotografijama niko ne smeje?
+- [svet] Rusija i Ukrajina razmenile po 502 ratna zarobljenika
+- [politika] Zoran Đajić podneo ostavku na mesto poslanika Studentske liste
+- [hronika] Ministarstvo odbrane se prvi put oglasilo o eksploziji u Bariču: "Nije navođeno da količina uskladištenog eksploziva prelazi dozvoljeni maksimum"
+- [zabava] Haris Džinović donirao veliku sumu novca za stanovnike Bariča
+- [sport] Srbin trese mreže i oduševljava sve, predsednik poručio: "Ako stigne primamljiva ponuda..."
 
 ## B92
-Categories: {"kultura":5,"drustvo":6,"svet":7,"zivot":20,"ekonomija":10,"sport":11,"hronika":4,"zabava":3,"tehnologija":4,"zdravlje":4,"politika":2,"ostalo":3,"region":1}
-- [kultura] Hrvatica režirala epizode najgledanije serije na Netfliksu: Njeno ime stoji iza svetskog hita VIDEO
-- [drustvo] Ovi postupci dece znače roditeljima u starijoj dobi više nego skupi pokloni
-- [svet] Eskalacija: Nuklearna pretnja
-- [zivot] Pogledajte neverovatne snimke iz Severne Makedonije: Pola zemlje dobilo je lekciju o lenjosti FOTO
-- [ekonomija] BiH uvodi nova pravila za gorivo
-- [sport] Šta će biti sa vaterpolom?
-  - flagged (sponsored): Zašto je Hyundai i20 pravi izbor? https://www.b92.net/automobili/promo/293799/zasto-je-hyundai-i20-pravi-izbor/vest
-  - flagged (sponsored): Travelland novogodišnja putovanja: Pariz, Barselona, Madrid, Andaluzija već od 299 evra - poslednja mesta https://www.b92.net/putovanja/promo/promo/293490/travelland-novogodisnja-putovanja-pariz-barselona-madrid-andaluzija-vec-od-299-evra-poslednja-mesta/vest
-  - flagged (sponsored): Nova godina u toplijim krajevima! Travellandove specijalne ponude – Egipat, Dubai, Kipar, Malta https://www.b92.net/putovanja/promo/promo/293600/nova-godina-u-toplijim-krajevima-travellandove-specijalne-ponude-egipat-dubai-kipar-malta/vest
+Categories: {"zivot":16,"sport":11,"svet":10,"ekonomija":8,"hronika":5,"drustvo":10,"kultura":4,"politika":3,"zdravlje":3,"tehnologija":3,"zabava":5,"ostalo":1,"region":1}
+- [zivot] Čitanka – Više od audio knjige: Klasici svetske i srpske književnosti stigli na platforme Telekoma Srbija
+- [sport] Partizan sprema novo pojačanje iz Francuske?
+- [zivot] Sahranjena heroina Milica Tešić: Kolege iz Žandarmerije u suzama
+- [svet] Novi udar na tankere; Pogođeni kod luke Basra VIDEO
+- [ekonomija] Nemački lanac otvara vrata u Srbiji: Poznato kada
+- [hronika] Uhapšen muškarac zbog prevare; Predstavio se kao meštanin Bariča, a onda je obaveštena policija
 
 Uncategorized sample (for tuning):
-- Kako treba da češljate kosu da vam krajevi manje pucaju | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/293877/kako-treba-da-cesljate-kosu-da-krajevi-ne-pucaju/vest | tags: []
-- Najbolja posna zamena za margarin i puter: Potrebna su vam samo dva sastojka | https://superzena.b92.net/kuhinja/prakticni-saveti/293895/kako-se-pravi-posna-zamena-za-margarin-i-puter/vest | tags: []
-- Zašto parfemi na svakome mirišu drugačije i kako da znate da ste pronašli onaj pravi | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/293854/zasto-parfemi-na-svakome-mirisu-drugacije/vest | tags: []
+- Saida je jedina žena vatrogasac u Prijepolju: "Na početku su svi bili skeptični" VIDEO | https://superzena.b92.net/superzene/zivotne-price/294099/saida-strsevic-je-jedina-zena-vatrogasac-u-prijepolju/vest | tags: ["Najnovije"]
 
 ## Blic
-Categories: {"ekonomija":13,"zivot":14,"zabava":7,"zdravlje":2,"svet":9,"drustvo":12,"hronika":8,"politika":4,"ostalo":1}
-- [ekonomija] Gugl predstavio novog Džeminaj AI agenta: Može da zove prodavnice, zakazuje termine i kupuje umesto vas
-- [zivot] Milioner traži kućnu pomoćnicu i nudi 60 evra po satu: Ipak postoji jedna caka
-- [zivot] "Cilj mi je da prikupimo 50.000 evra, ja ću donirati 10.000 evra" Jutjuber pozvao saradnike da mu se pridruže u prikupljanju pomoći za Barič
-- [ekonomija] Velike promene na čelu poznate auto-industrije: Dobili novog predsednika kompanije, evo ko preuzima posao u američkom gigantu
-- [zabava] Marija Petronijević snimila svoje troje dece kako vredno rade u dvorištu na selu! Mališani guraju kolica i drže grabulje: Glumica im usađuje radne navike od malih nogu
-- [zdravlje] Ima li Perjove - novog soja korone i u Srbiji? Broj obolelih od kovida skočio, oglasio se "Batut" za "Blic zdravlje" - i dalje može da izazove teške kliničke slike, ovi simptomi dominiraju
-
-Uncategorized sample (for tuning):
-- Naslovna strana za 16.12. | https://www.blic.rs/print/naslovna-strana-za-1612/2y5hcjq | tags: []
+Categories: {"politika":10,"svet":7,"zivot":8,"kultura":8,"zdravlje":2,"hronika":9,"ekonomija":13,"drustvo":7,"zabava":6}
+- [politika] Predstavljen prvi presek praćenja programa u kampanji za predsedničke izbore: Evo ko je imao najviše a ko najmanje izbornog programa
+- [svet] Putin spreman za kraj rata, ali pod jednim uslovom: Procurili detalji iz Kremlja, zacrtao tačan mesec, a u pregovore uključio i poznatog milijardera
+- [zivot] "BILA JE NAJBOLJA MAJKA NA SVETU" Bojana Lazić u nastradaloj pripadnici Žandarmerije i porodicama pogođenim tragedijom u Bariču: "Ne poznajem nikoga ko ovih dana ne plače"
+- [kultura] Gledali smo "Dina: Treći deo": Evo da li je finale triologije dovoljno jako da ponese titulu ultimativne si-fi priče
+- [zdravlje] Održan sastanak Instituta "Dedinje" i najveće kardiovaskularne bolnice na svetu - "Fuvai" iz Pekinga: "Novi kadrovi idu u Kinu"
+- [hronika] Konačno se oglasili iz Ministarstva odbrane! Evo šta kažu na optužbe direktora fabrike u Bariču da su ignorisali njegova upozorenja o nedostatku prostora za skladištenje eksploziva
 
 ## Politika
-Categories: {"svet":6,"zabava":1,"ostalo":6,"zdravlje":2,"region":1,"hronika":1,"drustvo":1,"politika":2}
-- [svet] Britanski premijer upozori: Građani bi mogli da ostanu bez pristupa novcu
-- [svet] Slovačka blokirala napredak Ukrajine ka EU zbog nejednakog tretmana Srbije i Crne Gore
-- [zabava] Praznični koncert u znaku solidarnosti
-- [ostalo] Crveni krst: za pomoć meštanima Bariča do sada prikupljeno 11,8 miliona evra
-- [svet] Tramp povezuje Kavkaz i Centralnu Aziju sa Evropom
-- [zdravlje] Voda za piće u gradu zdravstveno ispravna
+Categories: {"hronika":3,"ostalo":5,"ekonomija":3,"kultura":1,"politika":1,"drustvo":2,"zabava":1,"svet":3,"region":1}
+- [hronika] Uz počasnu paljbu sahranjena majorka policije Milica Tešić
+- [ostalo] Savet Evrope nudi paket reformi Srbiji, sa Čupićem razgovarali o lustraciji
+- [ekonomija] Srbija za 14 godina gotovo učetvorostručila zlatne rezerve
+- [hronika] Ubistva i nestanci špijuna
+- [hronika] Hilandar potpuno obnovljen posle požara, Srbija uložila više od 20 miliona evra
+- [kultura] Najdugovečnije pozorišne predstave
 
 Uncategorized sample (for tuning):
-- Crveni krst: za pomoć meštanima Bariča do sada prikupljeno 11,8 miliona evra | https://www.politika.rs/scc/clanak/811861/crveni-krst-za-pomoc-mestanima-barica-do-sada-prikupljeno-11-8-miliona-evra | tags: []
-- Dani Smiljane Mandukić | https://www.politika.rs/scc/clanak/811801/dani-smiljane-mandukic | tags: []
-- Kim Džong Un pred važan partijski plenum otvorio tržni centar i fabriku hrane | https://www.politika.rs/scc/clanak/811857/kim-dzong-un-pred-vazan-partijski-plenum-otvorio-trzni-centar-i-fabriku-hrane | tags: []
-- Treći talas pomilovanja na Kubi ove godine: na slobodu izlazi još 709 zatvorenika | https://www.politika.rs/scc/clanak/811855/treci-talas-pomilovanja-na-kubi-ove-godine-na-slobodu-izlazi-jos-709-zatvorenika | tags: []
-- Vazduh u Bariču boljeg kvaliteta, voda iz obrenovačkih vodovoda nije za piće | https://www.politika.rs/scc/clanak/811853/vazduh-u-baricu-boljeg-kvaliteta-voda-iz-obrenovackih-vodovoda-nije-za-pice | tags: []
-- Bez većih zadržavanja na granicama za putnička vozila, teretnjaci čekaju i do četiri sata | https://www.politika.rs/scc/clanak/811851/bez-vecih-zadrzavanja-na-granicama-za-putnicka-vozila-teretnjaci-cekaju-i-do-cetiri-sata | tags: []
+- Savet Evrope nudi paket reformi Srbiji, sa Čupićem razgovarali o lustraciji | https://www.politika.rs/scc/clanak/811991/savet-evrope-nudi-paket-reformi-srbiji-sa-cupicem-razgovarali-o-lustraciji | tags: []
+- Pavlović: Budžet grada Niša možda nije razvojni, ali je planiran odgovorno | https://www.politika.rs/scc/clanak/811985/pavlovic-budzet-grada-nisa-mozda-nije-razvojni-ali-je-planiran-odgovorno | tags: []
+- Lukašenku, Handkeu i Kastru najviša priznanja Udruženja „Sloboda” | https://www.politika.rs/scc/clanak/811980/lukasenku-handkeu-i-kastru-najvisa-priznanja-udruzenja-sloboda | tags: []
+- Evropska poljoprivreda beleži veliki pad: prinosi ispod proseka, troškovi sve veći | https://www.politika.rs/scc/clanak/811978/evropska-poljoprivreda-belezi-veliki-pad-prinosi-ispod-proseka-troskovi-sve-veci | tags: []
+- Tomi Robinson dobio uslovnu kaznu od 12 meseci zbog uznemiravanja novinara | https://www.politika.rs/scc/clanak/811977/tomi-robinson-dobio-uslovnu-kaznu-od-12-meseci-zbog-uznemiravanja-novinara | tags: []
 
 ## RTS
-Categories: {"ekonomija":2,"ostalo":1,"drustvo":10,"svet":3,"region":1,"zivot":1,"hronika":2}
-- [ekonomija] Kursna lista za 16. decembar 2026.
-- [ekonomija] Banke odlažu naplatu kredita ugroženima u Bariču – ko ima pravo na olakšice i kako do njih
-- [ostalo] Analogija: Ko će da odgovara za ono što (ni)je emitovano na RTS-u?
-- [drustvo] Solidarnost sa meštanima Bariča, pomoć stiže sa svih strana; Crveni krst: Prikupljeno skoro 12 miliona evra pomoći
-- [drustvo] Peti dan od tragedije u Bariču – nastavlja se pretraga terena, ulazak u naselje kontrolisan, otvoreni računi za pomoć
-- [svet] Tramp: Putin želi kraj rata, Ukrajina ne; Zelenski: Spreman sam da se povučem u zamenu za mir
+Categories: {"drustvo":10,"politika":4,"hronika":3,"ekonomija":1,"ostalo":2}
+- [drustvo] Tri puta izbeglištvo, sada razoren dom – Miro Mitrović ne odustaje: Znam šta je muka, moramo da stanemo jedni uz druge
+- [drustvo] Kikinda prikupila 20 tona pomoći za Barič - „Toza Marković” donira crep
+- [politika] EU upućuje u Srbiju 80 stručnjaka sa mobilnim laboratorijama, aktiviran i satelitski sistem Kopernikus
+- [drustvo] Stojkov: Izmeštanje "Prve iskre" u Bariču predviđeno pre 19 godina; Keković: I druge fabrike namenske industrije blizu naselja
+- [drustvo] Radio-televizija Srbije organizuje nacionalnu dobrotvornu akciju „Teleton za Barič“
+- [drustvo] Savet REM-a zabranio Pinku emitovanja Nacionalnog dnevnika tri dana
 
 Uncategorized sample (for tuning):
-- Analogija: Ko će da odgovara za ono što (ni)je emitovano na RTS-u? | https://www.rts.rs/vesti/podkast/6104268/analogija-ko-ce-da-odgovara-za-ono-sto-nije-emitovano-na-rts-u.html | tags: ["Podkast"]
+- Sedmočlana porodica Mijajlović iz Novog Pazara uselila se u novi dom | https://www.rts.rs/vesti/srbija-danas/6107050/sedmoclana-porodica-mijajlovic-iz-novog-pazara-uselila-se-u-novi-dom.html | tags: ["Srbija danas"]
+- Pirot: Bez pirotehnike pred praznike | https://www.rts.rs/vesti/srbija-danas/6106456/pirot-bez-pirotehnike-pred-praznike.html | tags: ["Srbija danas"]
