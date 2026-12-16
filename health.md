@@ -1,107 +1,91 @@
 # Vesti health report
 
-Run: 2026-12-16T07:39:00.997Z  |  items: 285  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-16T14:39:43.246Z  |  items: 284  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: crveni(1), pomoc(1), mestanima(1), barica(1), prikupljeno(1), miliona(1), smiljane(1), mandukic(1). Add section names / keyword stems in lib/classify.js.
-2. **LOW** [N1] Possible ads NOT flagged: "Dobrodošao u Akademiji, ali ne i u rodnom mestu: Zašto profesor iz Bele Palanke ne može da promoviše svoje knjige?"
-3. **LOW** [B92] Possible ads NOT flagged: "Popusti od 33 dolara po barelu, zarada i do 30 miliona po tankeru: Ko profitira od nafte iz Iraka?"
-4. **LOW** [RTS] 50% of stories landed in "drustvo": check the classifier is not over-matching.
+1. **MED** [N1] 27% of stories are uncategorized ("Ostalo"). Common words in them: baricu(3), radna(2), mesta(2), tragedije(2), targetiranje(1), zorana(1), gavrilovica(1), informera(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [N1] Possible ads NOT flagged: "Solidarnost psihoterapijske zajednice: Stotine stručnjaka ponudile besplatnu podršku povodom tragedije u Bariču"
+3. **LOW** [B92] Possible ads NOT flagged: "Besplatna stručna obuka u Obrenovcu: Podrška zapošljavanju Roma i Romkinja"; "Besplatna pomoć za meštane bez uputa i zakazivanja: Oglasila se klinika "Dr Laza Lazarević""; "Baričani će dobiti povoljnije kredite za obnovu kuća: Kako do olakšica i ko ima pravo"; "NBS: Bez naknada za uplate donacija za Barič, besplatna zamena oštećenog novca"
+4. **LOW** [Blic] Possible ads NOT flagged: "Pitali smo EPS kada će ponovo moći da se plati struja preko aplikacije: Ovako su nam odgovorili i o popustu koji koriste građani"; "Bitkoin ponovo pao ispod 44.000 dolara: Milioni isparili preko noći, investitori u panici rasprodaju sve redom"; "Kilogram buta manje od tri evra: Meso u Hrvatskoj jeftinije od paprike i zelene salate, domaći proizvođači u panici"; "Besplatna pomoć za meštane bez uputa i zakazivanja: Oglasila se klinika "Dr Laza Lazarević" nakon tragedije u Bariču"
+5. **LOW** [RTS] 50% of stories landed in "drustvo": check the classifier is not over-matching.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 45 | 0.1h | 100% | 13% | 1 |
-| Nova.rs | yes | 50 | 0.5h | 100% | 0% | 0 |
-| B92 | yes | 80 | 0.1h | 95% | 6% | 3 |
-| Blic | yes | 70 | 0.0h | 100% | 1% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 30% | 0 |
-| RTS | yes | 20 | 0.0h | 100% | 5% | 0 |
+| N1 | yes | 44 | 0.1h | 100% | 27% | 0 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 0% | 0 |
+| B92 | yes | 80 | 0.0h | 99% | 1% | 0 |
+| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.0h | 100% | 25% | 0 |
+| RTS | yes | 20 | 0.1h | 100% | 10% | 0 |
 
 ## Front page right now
-1. [multi, 6 outlets, score 67.9] Tramp zatvorio samit G20 uz izjavu: "Verujem da Putin želi dogovor. Ne verujem da Zelenski želi dogovor"
-   - also (blic): 'Putin hoće dogovor, Zelenski ne': Tramp
-   - also (n1): Tramp zatvorio samit G20 uz izjavu da ima osećaj da Putin želi dogovor, a Zelenski ne
-   - also (rts): Tramp: Putin želi kraj rata, Ukrajina ne; Zelenski: Spreman sam da se povučem u zamenu za mir
-   - also (b92): Rat – dan 1.755: Eksplozije u Kijevu; Istorijska razmena zarobljenika; Zelenski spreman da se povuče? FOTO
-   - also (politika): Tramp ponovo stao uz Putina: Ruski predsednik želi dogovor, Zelenski ne
-2. [multi, 5 outlets, score 59] (BLOG) Nastavlja se pretraga terena, preko računa Crvenog krsta prikupljeno skoro 12 miliona evra
-   - also (politika): Crveni krst: za pomoć meštanima Bariča do sada prikupljeno 11,8 miliona evra
-   - also (rts): Solidarnost sa meštanima Bariča, pomoć stiže sa svih strana; Crveni krst: Prikupljeno skoro 12 miliona evra pomoći
-   - also (nova): Za pomoć Bariču dosad prikupljeno skoro 12 miliona evra putem Crvenog krsta
-   - also (n1): Crveni krst: Za pomoć Bariču prikupljeno skoro 12 miliona evra
-   - also (blic): Za pomoć Bariču prikupljeno skoro 12 miliona evra! Oglasili se iz Crvenog Krsta Srbije
-3. [multi, 5 outlets, score 53.9] Vazduh u Bariču boljeg kvaliteta, voda iz obrenovačkih vodovoda nije za piće
-   - also (b92): I dalje preporuka da se voda u Obrenovcu i okolini koristi samo za tehničko-sanitarne potrebe
-   - also (n1): Opština Obrenovac: Kvalitet vazduha se popravio, ostaje preporuka da se ne pije voda iz vodovoda
-   - also (blic): I dalje preporuka da se voda koristi isključivo za tehničko-sanitarne potrebe: Oglasili se Gradske opštine Obrenovac
-   - also (nova): Opština Obrenovac: Kvalitet vazduha se popravio, ali voda iz vodovoda i dalje nije za piće
-4. [multi, 4 outlets, score 48.4] Dve osobe noćas lakše povređene u dva udesa u Beogradu
-   - also (nova): U dva udesa tokom noći u Beogradu dve osobe povređene
-   - also (n1): U dva udesa tokom noći u Beogradu dve osobe povređene
-   - also (blic): Dve saobraćajne nezgode u Beogradu tokom noći: Ima povređenih
-5. [multi, 4 outlets, score 42.5] Poginuo radnik u fabrici Linglong u Zrenjaninu; Tužilac naložio obdukciju
-   - also (rts): Stradao radnik u kompaniji "Linglong" u Zrenjaninu
-   - also (n1): Poginuo radnik u kompaniji Linglong u Zrenjaninu
-   - also (nova): Poginuo radnik u kompaniji Linglong u Zrenjaninu
-6. [multi, 3 outlets, score 32.4] Odbio uređenje spomen-parka porodici Zec, pa ostao bez funkcije: Plenković i zvanično smenio ministra Vlajčića
-   - also (n1): Plenković: Smenićemo ministra Vlajčića zbog sukoba oko spomen-parka porodici Zec
-   - also (nova): Plenković: Smenićemo ministra Vlajčića zbog sukoba oko spomen-parka porodici Zec
-   - also (blic): Plenković smenjuje ministra poljoprivrede: Sukob oko spomen-parka porodici Zec
-7. [multi, 2 outlets, score 28.5] Kursna lista za 16. decembar 2026.
-   - also (blic): Kursna lista NBS: Dinar blago ojačao prema dolaru, evro miruje
-8. [multi, 2 outlets, score 26.9] Zbor Obrenovca: Poziv Komisije da građani ne popravljaju prozore i krovove besmislen na ovoj zimi, bez pomoći za one koji su ostali
-   - also (nova): Zbor Obrenovca: Poziv Komisije da građani ne popravljaju prozore i krovove besmislen na ovoj zimi
-9. [multi, 2 outlets, score 26.2] Oblake smenjuje sunce, temperatura i do 12 stepeni
-   - also (n1): Danas porast temperature, uz smenu sunca i oblaka, do 12 stepeni
-10. [multi, 2 outlets, score 24.6] Na današnji dan, 16. decembar
-   - also (n1): Na današnji dan, 16. decembar: Umro Siniša Mihajlović, rođena Džejn Ostin, pušten u saobraćaj prvi beogradski drumski most preko Save...
+1. [multi, 5 outlets, score 53.7] Uhapšen pomoćnik predsednika opštine Novi Bečej
+   - also (rts): Uhapšen muškarac iz Novog Bečeja zbog sumnje da je izvršio ubistvo
+   - also (nova): Posle predsednika opštine Novi Bečej uhapšen i njegov pomoćnik
+   - also (n1): Uhapšen pomoćnik predsednika Opštine Novi Bečej, sumnja se na fiktivnu javnu nabavku
+   - also (blic): Uhapšen pomoćnik predsednika opštine Novi Bečej
+2. [multi, 4 outlets, score 47.8] Savet REM-a zabranio Pinku emitovanja Nacionalnog dnevnika tri dana
+   - also (n1): Savet REM-a Pinku zabranio emitovanje Nacionalnog dnevnika na tri dana
+   - also (nova): Savet REM-a zabranio TV Pink da emituje Nacionalni dnevnik tri dana
+   - also (blic): Savet REM: TV Pinku na tri dana zabranjeno emitovanje Nacionalnog dnevnika
+3. [multi, 4 outlets, score 46.2] Ministarstvo prosvete donelo odluku; Kraj prvog polugodišta
+   - also (nova): Do kraja prvog polugodišta nema nastave za đake iz škola iz Obrenovca i Umke
+   - also (n1): Prekida se prvo polugodište u školama na teritoriji Obrenovca i Umke
+   - also (blic): Danas kraj prvog polugodišta za škole iz Obrenovca i sa Umke: Oglasilo se Ministarstvo prosvete
+4. [multi, 3 outlets, score 39] Ubistvo u Novom Bečeju: Korisnik doma za odrasle i starije nasmrt izbo korisnicu
+   - also (nova): Ubistvo u Domu za stare u Novom Bečeju: Korisnik nasrmt izbo korisnicu, pa pokušao da se ubije
+   - also (blic): Jurio ženu nožem u domu za stare, a onda je nasmrt izbo! Jezivi detalji ubistva u Novom Bečeju: Sustigao je u kupatilu, žrtva preminula na licu mesta!
+5. [multi, 3 outlets, score 35.7] Obrenovac vrvi od policije; Bačene dve bombe
+   - also (nova): Dve bombe bačene jutros na kuću biznismena u Obrenovcu: Već bio na meti bombaškog napada
+   - also (blic): (VIDEO) Kamere snimile napadača iz Obrenovca! Dovezao se usred noći, bacio eksplozivne naprave na kuću, pa pobegao: Biznismen već bio meta napada, dobija pretnje
+6. [multi, 3 outlets, score 33.7] U zdravstvenim ustanovama trenutno 212 pacijenata iz Bariča, njih 23 u jedinicama intenzivne nege: Ministarstvo zdravlja o povređenima
+   - also (n1): Ministarstvo: Trenutno u bolnicama 212 pacijenata povređenih u Bariču, 23 na intenzivnoj nezi
+   - also (blic): Oglasilo se Ministarstvo zdravlja: Objavili koliko je ljudi iz Bariča i dalje na bolničkom lečenju, a evo koliko ih je na intenzivnoj nezi
+7. [multi, 3 outlets, score 33.6] UEFA donirala veliki novac za Barič!
+   - also (n1): Uefa donira 350.000 evra žrtvama tragedije u Bariču
+   - also (nova): UEFA donira 350.000 evra za Barič: Oglasila se saopštenjem i najavila minut ćutanja
+8. [multi, 2 outlets, score 29] Predstavljen prvi presek praćenja programa u kampanji za predsedničke izbore: Evo ko je imao najviše a ko najmanje izbornog programa
+   - also (politika): REM: predstavljen prvi presek praćenja izborne kampanje
+9. [multi, 2 outlets, score 28.5] Putin spreman za kraj rata, ali pod jednim uslovom: Procurili detalji iz Kremlja, zacrtao tačan mesec, a u pregovore uključio i poznatog milijardera
+   - also (b92): Tramp: "Putin želi kraj rata, Zelenski ne"
+   - also (blic): Tramp tvrdi da Putin želi sporazum o okončanju rata u Ukrajini, a Zelenski ne: "Instinkt mi govori"
+10. [multi, 2 outlets, score 26.9] Zelenski traži evropsku podršku za izgradnju novog sistema protivraketne odbrane za Ukrajinu
+   - also (nova): Zelenski traži evropsku podršku za izgradnju novog sistema protivraketne odbrane za Ukrajinu
 
 ## Details
 ### N1
-Categories: {"hronika":11,"zivot":5,"ostalo":6,"drustvo":4,"svet":8,"sport":2,"ekonomija":1,"politika":5,"region":3}
-Flagged:
-- (self) Gledajte UŽIVO Novi dan: Propusti u slučaju eksplozije u Bariču <https://n1info.rs/najave-emisija/novi-dan-propusti-u-slucaju-eksplozije-u-baricu/>
+Categories: {"hronika":8,"drustvo":7,"svet":3,"zivot":4,"politika":6,"ostalo":12,"ekonomija":2,"region":1,"sport":1}
 Uncategorized sample:
-- Poboljšava se kvalitet vazduha u okolini Bariča, i dalje neophodne zaštitne maske <https://n1info.rs/vesti/poboljsava-se-kvalitet-vazduha-u-okolini-barica-i-dalje-neophodne-zastitne-maske/> tags=["Vesti","barič","voda","zagađenje vazduha","obrenovac","vazduh"]
-- Đurović o stranim radnicima u Bariču: Institucije imaju veliki problem sa masovnim prilivom te radne snage <https://n1info.rs/vesti/djurovic-o-stranim-radnicima-u-baricu-institucije-imaju-veliki-problem-sa-masovnim-prilivom-te-radne-snage/> tags=["Vesti","radoš đurović","eksplozija u bariču","strani državljani","strani radnici"]
-- Bačka Topola kontroliše bunare za navodnjavanje, sumnja se da ima nelegalnih <https://n1info.rs/vesti/backa-topola-kontrolise-bunare-za-navodnjavanje-sumnja-se-da-ima-nelegalnih/> tags=["Vesti","riba","tolstolobik","bunari","bačka topola","bačkotopolsko jezero"]
-- Na današnji dan, 16. decembar: Umro Siniša Mihajlović, rođena Džejn Ostin, pušten u saobraćaj prvi beogradski drumski most preko Save... <https://n1info.rs/vesti/na-danasnji-dan-16-decembar-2026-godine/> tags=["Vesti","na današnji dan"]
-- Glavni urbanista Novog Pazara podneo ostavku <https://n1info.rs/vesti/glavni-urbanista-novog-pazara-podneo-ostavku/> tags=["Vesti","urbanista","ostavka","novi pazar","elvir hamidović"]
-- Dnevnik u 19 (15. 12. 2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-15-12-2026/> tags=["Dnevnik","dnevnik 19","dnevnik u 19 h","video","dnevnik u 19"]
+- ANEM: Targetiranje Zorana Gavrilovića - od Informera do pretnji smrću <https://n1info.rs/vesti/anem-targetiranje-zorana-gavrilovica-od-informera-do-pretnji-smrcu/> tags=["Vesti","anem","pretnje","birodi","zoran gavrilović"]
+- O mogućim propustima u Bariču, sagovornici N1 postavljaju pitanje: Zašto "Prva iskra" nije imala sopstvenu vatrogasnu jedinicu? <https://n1info.rs/vesti/propusti-eksplozija-baric-vatrogasna-jedinica/> tags=["Vesti","vatrogasci","propisi","štab za vanredne situacije","ljubica krnjaić","miloš tomić"]
+- Pronađene dve ručne bombe u dvorištu kuće u Obrenovcu <https://n1info.rs/vesti/pronadjene-dve-rucne-bombe-u-dvoristu-kuce-u-obrenovcu/> tags=["Vesti","bombe","obrenovac"]
+- Vasalo: Timovi iz EU stižu u Barič, Srbija je pomagala evropskim zemljama, uzvraćamo pomoć <https://n1info.rs/vesti/vasalo-timovi-iz-eu-stizu-u-baric-srbija-je-pomagala-evropskim-zemljama-uzvracamo-pomoc/> tags=["Vesti","džulijan vasalo","delegacija eu u beogradu","eksplozija u bariču","evropska unija","barič"]
+- Gradska uprava Čačka: Kadrovskim planom se planiraju nova radna mesta, ne znači da će biti popunjena <https://n1info.rs/vesti/gradska-uprava-cacka-kadrovskim-planom-se-planiraju-nova-radna-mesta-ne-znaci-da-ce-biti-popunjena/> tags=["Vesti","gradska uprava","čačak","radna mesta"]
+- Solidarnost psihoterapijske zajednice: Stotine stručnjaka ponudile besplatnu podršku povodom tragedije u Bariču <https://n1info.rs/vesti/solidarnost-psihoterapijske-zajednice-stotine-strucnjaka-ponudile-besplatnu-podrsku-povodom-tragedije-u-baricu/> tags=["Vesti","barič","psihoterapeuti","savez društava psihoterapeuta srbije"]
 
 ### Nova.rs
-Categories: {"sport":14,"ekonomija":1,"svet":10,"zabava":4,"drustvo":8,"hronika":5,"zivot":2,"politika":6}
+Categories: {"zivot":6,"svet":8,"politika":8,"hronika":8,"zabava":7,"sport":6,"ekonomija":1,"drustvo":6}
 
 ### B92
-Categories: {"kultura":4,"drustvo":7,"svet":9,"zivot":18,"ekonomija":9,"sport":10,"hronika":6,"zabava":3,"tehnologija":3,"zdravlje":3,"ostalo":5,"politika":2,"region":1}
-Flagged:
-- (sponsored) Zašto je Hyundai i20 pravi izbor? <https://www.b92.net/automobili/promo/293799/zasto-je-hyundai-i20-pravi-izbor/vest>
-- (sponsored) Travelland novogodišnja putovanja: Pariz, Barselona, Madrid, Andaluzija već od 299 evra - poslednja mesta <https://www.b92.net/putovanja/promo/promo/293490/travelland-novogodisnja-putovanja-pariz-barselona-madrid-andaluzija-vec-od-299-evra-poslednja-mesta/vest>
-- (sponsored) Nova godina u toplijim krajevima! Travellandove specijalne ponude – Egipat, Dubai, Kipar, Malta <https://www.b92.net/putovanja/promo/promo/293600/nova-godina-u-toplijim-krajevima-travellandove-specijalne-ponude-egipat-dubai-kipar-malta/vest>
+Categories: {"zivot":16,"sport":11,"svet":10,"ekonomija":8,"hronika":5,"drustvo":10,"kultura":4,"politika":3,"zdravlje":3,"tehnologija":3,"zabava":5,"ostalo":1,"region":1}
 Uncategorized sample:
-- Na današnji dan, 16. decembar <https://www.b92.net/info/razno/293932/na-danasnji-dan-16-decembar/vest> tags=["Info"]
-- Kako treba da češljate kosu da vam krajevi manje pucaju <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/293877/kako-treba-da-cesljate-kosu-da-krajevi-ne-pucaju/vest> tags=[]
-- Novine: "Svi postradali dobiće krov nad glavom"; "Što pre vratiti civilnu zaštitu" FOTO <https://www.b92.net/info/razno/293900/prelistavanje-stampe-16-decembar/vest> tags=["Info"]
-- Najbolja posna zamena za margarin i puter: Potrebna su vam samo dva sastojka <https://superzena.b92.net/kuhinja/prakticni-saveti/293895/kako-se-pravi-posna-zamena-za-margarin-i-puter/vest> tags=[]
-- Zašto parfemi na svakome mirišu drugačije i kako da znate da ste pronašli onaj pravi <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/293854/zasto-parfemi-na-svakome-mirisu-drugacije/vest> tags=[]
+- Saida je jedina žena vatrogasac u Prijepolju: "Na početku su svi bili skeptični" VIDEO <https://superzena.b92.net/superzene/zivotne-price/294099/saida-strsevic-je-jedina-zena-vatrogasac-u-prijepolju/vest> tags=["Najnovije"]
 
 ### Blic
-Categories: {"ekonomija":13,"zivot":14,"zabava":7,"zdravlje":2,"svet":9,"drustvo":12,"hronika":8,"politika":4,"ostalo":1}
-Uncategorized sample:
-- Naslovna strana za 16.12. <https://www.blic.rs/print/naslovna-strana-za-1612/2y5hcjq> tags=[]
+Categories: {"politika":10,"svet":7,"zivot":8,"kultura":8,"zdravlje":2,"hronika":9,"ekonomija":13,"drustvo":7,"zabava":6}
 
 ### Politika
-Categories: {"svet":6,"zabava":1,"ostalo":6,"zdravlje":2,"region":1,"hronika":1,"drustvo":1,"politika":2}
+Categories: {"hronika":3,"ostalo":5,"ekonomija":3,"kultura":1,"politika":1,"drustvo":2,"zabava":1,"svet":3,"region":1}
 Uncategorized sample:
-- Crveni krst: za pomoć meštanima Bariča do sada prikupljeno 11,8 miliona evra <https://www.politika.rs/scc/clanak/811861/crveni-krst-za-pomoc-mestanima-barica-do-sada-prikupljeno-11-8-miliona-evra> tags=[]
-- Dani Smiljane Mandukić <https://www.politika.rs/scc/clanak/811801/dani-smiljane-mandukic> tags=[]
-- Kim Džong Un pred važan partijski plenum otvorio tržni centar i fabriku hrane <https://www.politika.rs/scc/clanak/811857/kim-dzong-un-pred-vazan-partijski-plenum-otvorio-trzni-centar-i-fabriku-hrane> tags=[]
-- Treći talas pomilovanja na Kubi ove godine: na slobodu izlazi još 709 zatvorenika <https://www.politika.rs/scc/clanak/811855/treci-talas-pomilovanja-na-kubi-ove-godine-na-slobodu-izlazi-jos-709-zatvorenika> tags=[]
-- Vazduh u Bariču boljeg kvaliteta, voda iz obrenovačkih vodovoda nije za piće <https://www.politika.rs/scc/clanak/811853/vazduh-u-baricu-boljeg-kvaliteta-voda-iz-obrenovackih-vodovoda-nije-za-pice> tags=[]
-- Bez većih zadržavanja na granicama za putnička vozila, teretnjaci čekaju i do četiri sata <https://www.politika.rs/scc/clanak/811851/bez-vecih-zadrzavanja-na-granicama-za-putnicka-vozila-teretnjaci-cekaju-i-do-cetiri-sata> tags=[]
+- Savet Evrope nudi paket reformi Srbiji, sa Čupićem razgovarali o lustraciji <https://www.politika.rs/scc/clanak/811991/savet-evrope-nudi-paket-reformi-srbiji-sa-cupicem-razgovarali-o-lustraciji> tags=[]
+- Pavlović: Budžet grada Niša možda nije razvojni, ali je planiran odgovorno <https://www.politika.rs/scc/clanak/811985/pavlovic-budzet-grada-nisa-mozda-nije-razvojni-ali-je-planiran-odgovorno> tags=[]
+- Lukašenku, Handkeu i Kastru najviša priznanja Udruženja „Sloboda” <https://www.politika.rs/scc/clanak/811980/lukasenku-handkeu-i-kastru-najvisa-priznanja-udruzenja-sloboda> tags=[]
+- Evropska poljoprivreda beleži veliki pad: prinosi ispod proseka, troškovi sve veći <https://www.politika.rs/scc/clanak/811978/evropska-poljoprivreda-belezi-veliki-pad-prinosi-ispod-proseka-troskovi-sve-veci> tags=[]
+- Tomi Robinson dobio uslovnu kaznu od 12 meseci zbog uznemiravanja novinara <https://www.politika.rs/scc/clanak/811977/tomi-robinson-dobio-uslovnu-kaznu-od-12-meseci-zbog-uznemiravanja-novinara> tags=[]
 
 ### RTS
-Categories: {"ekonomija":2,"ostalo":1,"drustvo":10,"svet":3,"region":1,"zivot":1,"hronika":2}
+Categories: {"drustvo":10,"politika":4,"hronika":3,"ekonomija":1,"ostalo":2}
 Uncategorized sample:
-- Analogija: Ko će da odgovara za ono što (ni)je emitovano na RTS-u? <https://www.rts.rs/vesti/podkast/6104268/analogija-ko-ce-da-odgovara-za-ono-sto-nije-emitovano-na-rts-u.html> tags=["Podkast"]
+- Sedmočlana porodica Mijajlović iz Novog Pazara uselila se u novi dom <https://www.rts.rs/vesti/srbija-danas/6107050/sedmoclana-porodica-mijajlovic-iz-novog-pazara-uselila-se-u-novi-dom.html> tags=["Srbija danas"]
+- Pirot: Bez pirotehnike pred praznike <https://www.rts.rs/vesti/srbija-danas/6106456/pirot-bez-pirotehnike-pred-praznike.html> tags=["Srbija danas"]
