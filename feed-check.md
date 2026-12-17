@@ -1,96 +1,105 @@
 # Feed check
 
-Run: 2026-12-16T22:56:56.141Z
+Run: 2026-12-17T10:11:53.886Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 44 | https://n1info.rs/feed/ | 44 | 0 |
-| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
+| N1 | yes | 48 | https://n1info.rs/feed/ | 48 | 3 |
+| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 2 |
 | B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +84) | 76 | 1 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"svet":11,"zivot":7,"drustvo":4,"ekonomija":2,"hronika":5,"ostalo":7,"politika":4,"region":2,"kultura":2}
-- [svet] Ruski ministar: Oko 300 američkih kompanija nastavlja da posluje u Rusiji
-- [zivot] Nikol Kidman zbog porodice propustila priliku da ostvari veliku želju
-- [svet] Britanski UnHeard: Svet želi da nastavi dalje, Ukrajina postaje samo evropski problem
-- [zivot] Koreni savremenih rasa pasa sežu dublje u prošlost nego što se mislilo
-- [zivot] Koliko često treba prati automobil zimi i koje greške treba izbegavati?
-- [svet] Tramp veruje Putinu, kritikuje Zelenskog: Evropa i Vašington sve udaljeniji u stavovima o ratu u Ukrajini
+Categories: {"ekonomija":4,"ostalo":13,"sport":1,"region":4,"drustvo":2,"hronika":8,"politika":2,"svet":5,"zivot":8,"kultura":1}
+- [ekonomija] Biznis.rs: Blokiran račun Beogradskih elektrana zbog duga Grada Beograda
+- [ekonomija] United group: Upoznati smo s mišljenjem ALIA, ostajemo pri prodaji medija
+- [ostalo] Komunalna služba odnela otpad nakon uključenja N1 iz Male Moštanice
+- [sport] Zvezda deli lekcije najboljima u gostima, a dobila je i lidera
+- [region] (VIDEO) Lavina odnela šest planinara na Durmitoru, jedna bio zatrpan
+- [drustvo] Beoeko: Vazduh u Beogradu danas zagađen
+  - flagged (self): Slike života, nedelja u 15.15: Staze po oštrim liticama vremena https://n1info.rs/najave-emisija/slike-zivota-nedelja-u-1515-staze-po-ostrim-liticama-vremena/
+  - flagged (self): Dan uživo u 16.30h: Kontradiktornosti o Bariču https://n1info.rs/najave-emisija/dan-uzivo-u-1630h-kontradiktornosti-o-barcu/
+  - flagged (sponsored): Oni koji su čekali pad sada mogu da iskoriste priliku - Bitcoin dotakao dno, pa krenuo u potpuni oporavak! https://n1info.rs/biznis/oni-koji-su-cekali-pad-sada-mogu-da-iskoriste-priliku-bitcoin-dotakao-dno-pa-krenuo-u-potpuni-oporavak/
 
 Uncategorized sample (for tuning):
-- Komisija počinje procenu štete u Bariču čim nadležni dozvole, imaće 120 članova | https://n1info.rs/vesti/komisija-pocinje-procenu-stete-u-baricu-cim-nadlezni-dozvole-imace-120-clanova/ | tags: ["Vesti","opština obrenovac","obrenovac","tragedija u bariču","eksplozije u bariču","komisija"]
-- Dnevnik u 19 (16. 12. 2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-16-12-2026/ | tags: ["Dnevnik","dnevnik 19","video","dnevnik u 19","dnevnik u 19 h"]
-- Osmani: Svaka im čast što su ubijali srpske vojnike, skandalozno da se takvi slučajevi razmatraju pred Specijalnim sudom | https://n1info.rs/vesti/osmani-svaka-im-cast-sto-su-ubijali-srpske-vojnike-skandalozno-da-se-takvi-slucajevi-razmatraju-pred-specijalnim-sudom/ | tags: ["Vesti","kosovo","hašim tači","srpski vojnici","specijalizovana veća","vjosa osmani"]
-- "Molim vas za malo ozbiljnosti i ne nameštajte frizuru": Kako je izgledalo suočavanje vlasnika Pinka sa članovima Saveta REM-a | https://n1info.rs/vesti/molim-vas-za-malo-ozbiljnosti-i-ne-namestajte-frizuru-kako-je-izgledalo-suocavanje-vlasnika-pinka-sa-clanovima-saveta-rem-a/ | tags: ["Vesti","pink","savet rem-a","regulatorno telo za elektronske medija","željko mitrović"]
-- RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora | https://n1info.rs/vesti/rik-doneo-resenja-o-imenovanju-clanova-i-zamenika-clanova-birackih-odbora/ | tags: ["Vesti","izbori 2026","predsednički izbori 2026","birački odbori","rik"]
-- Meštani dela Bariča peti dan čekaju pomoć: Bez struje, savetuju im da se evakuišu | https://n1info.rs/vesti/mestani-dela-barica-peti-dan-cekaju-savetuju-im-da-se-evakuisu/ | tags: ["Vesti","barič","materijalna šteta","struja","eksplozija u bariču","prva iskra"]
-- Portal EWB dodelio godišnju nagradu evropskoj komesarki Marti Kos | https://n1info.rs/vesti/portal-ewb-dodelio-godisnju-nagradu-evropskoj-komesarki-marti-kos/ | tags: ["Vesti","marta kos","ewb","european western balkans","godišnja nagrada"]
+- Komunalna služba odnela otpad nakon uključenja N1 iz Male Moštanice | https://n1info.rs/vesti/strahujemo-od-zaraze-stanovnici-male-mostanice-bez-vode-i-odvoza-smeca-nakon-eksplozije-u-baricu/ | tags: ["Vesti","mala moštanica","eksplozija u bariču"]
+- Vatrogasne sirene danas širom Srbije, kolege odaju počast stradalom Vladimiru Gariću | https://n1info.rs/vesti/vatrogasne-sirene-danas-sirom-srbije-kolege-odaju-pocast-stradalom-vladimiru-garicu/ | tags: ["Vesti","eksplozija u bariču","vatrogasne sirene","sahrana","vatrogasci","vladimir garić"]
+- Slike života, nedelja u 15.15: Staze po oštrim liticama vremena | https://n1info.rs/najave-emisija/slike-zivota-nedelja-u-1515-staze-po-ostrim-liticama-vremena/ | tags: ["Najave emisija","slike života"]
+- Dan uživo u 16.30h: Kontradiktornosti o Bariču | https://n1info.rs/najave-emisija/dan-uzivo-u-1630h-kontradiktornosti-o-barcu/ | tags: ["Najave emisija","dan uživo","najave emisija"]
+- (VIDEO) Gust crni dim u industrijskoj zoni u Kovinu - zapalilo se skladište puno guma | https://n1info.rs/vesti/gust-crni-dim-u-industrijskoj-zoni-u-kovinu-zapalilo-s-skladiste-puno-guma/ | tags: ["Vesti","kovin","skladište","firma","industrijska zona","reciklaža"]
+- Glavaš: Gradska komisija za procenu štete u Bariču - na terenu od ponedeljka | https://n1info.rs/vesti/glavas-gradska-komisija-za-procenu-stete-u-baricu-na-terenu-od-ponedeljka/ | tags: ["Vesti","darko glavaš","eksplozija u bariču"]
+- Picula: Tragedija u Bariču test vladavine prava, nova saznanja ući će u izveštaj o Srbiji | https://n1info.rs/vesti/picula-tragedija-u-baricu-test-vladavine-prava-nova-saznanja-uci-ce-u-izvestaj-o-srbiji/ | tags: ["Vesti","istraga","barič","tonino picula","vladimir prebilič","eu"]
+- Zbog pucanja vodovodne cevi, deo Takovske bez vode | https://n1info.rs/vesti/zbog-pucanja-vodovodne-cevi-deo-takovske-bez-vode/ | tags: ["Vesti","cev","vodovod","voda","takovska ulica"]
 
 ## Nova.rs
-Categories: {"sport":16,"zivot":1,"hronika":5,"svet":5,"politika":7,"drustvo":8,"zabava":3,"ostalo":3,"ekonomija":2}
-- [sport] Baskonija pobedila i Barselonu, Kamenjaš dominirao na skoku
-- [zivot] Ovo su najslabije ocenjena srpska jela i Novosađani bi mogli da se uvrede
-- [hronika] Sindikat Poštanske štedionice podneo krivičnu prijavu TOK-u protiv rukovodstva banke
-- [sport] Zvezda i Partizan u vrhu Evrolige: Pogledajte kako sada izgleda tabela
-- [svet] Mađar: Zadržaćemo stroge mere protiv ilegalnih migracija, uključujući ogradu na granici sa Srbijom
-- [sport] Evo šta je rekao Ibon Navara posle pobede nad Panatinaikosom
+Categories: {"hronika":7,"politika":3,"kultura":2,"svet":6,"drustvo":8,"sport":10,"zivot":6,"zabava":4,"ostalo":2,"ekonomija":2}
+- [hronika] Tragična sudbina repera koji je poginuo u eksploziji u Bariču: Sa samo osam godina proteran iz svog doma, majka želi da ga sahrani u rodnom selu
+- [politika] Baucal: Ne zaboravimo zbog čega smo se okupili oko Studentskog pokreta – cilj je demokratska Srbija, pravda i vladavina zakona
+- [kultura] Montipajtonovski humor na sceni Novosadskog pozorišta: Premijera mjuzikla "Spamalot"
+- [hronika] Požar kod Hajata, vatrogasci na terenu VIDEO
+- [svet] VIDEO Jezive scene sa Durmitora: Lavina zahvatila šestoro planinara, jednom je samo ruka virila iz snega
+- [drustvo] Studenti zamolili građane za pomoć: "Tražimo smeštaj u Obrenovcu za trudnice, porodice sa decom, nastavnike i hronične bolesnike"
+  - flagged (sponsored): Legalbet za početnike i redovne igrače kladionice: Šta će na portalu pronaći jedni, a šta drugi https://nova.rs/vesti/drustvo/legalbet-za-pocetnike-i-redovne-igrace-kladionice-sta-ce-na-portalu-pronaci-jedni-a-sta-drugi/
+  - flagged (sponsored): Tržište akcija odoleva globalnim neprilikama - Indeks S&P 500 pogodan za ulaganje! https://nova.rs/vesti/biznis/trziste-akcija-odoleva-globalnim-neprilikama-indeks-sp-500-pogodan-za-ulaganje/
 
 Uncategorized sample (for tuning):
-- Dnevnik - Cela emisija - 15.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-15122026/ | tags: ["Emisije","dnevnik cela emisija"]
-- Podcast DLZ i Ognjen Radonjić: Što pre razvlastiti mafiju | https://nova.rs/emisije/podcast-dlz-i-ognjen-radonjic-sto-pre-razvlastiti-mafiju/ | tags: ["Emisije","dlz cela emisija"]
-- Među nama - Cela emisija - 15.12.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-15122026/ | tags: ["Emisije","među nama cela emisija"]
+- Mentalno razgibavanje: Šta nam se desilo? | https://nova.rs/emisije/mentalno-razgibavanje-sta-nam-se-desilo/ | tags: ["Emisije","mentalno razgibavanje cela emisija"]
+- Probudi se - Cela emisija - 16.12.2026. | https://nova.rs/emisije/probudi-se-cela-emisija-16122026/ | tags: ["Emisije","probudi se cela emisija"]
 
 ## B92
-Categories: {"sport":14,"region":2,"svet":11,"zivot":21,"hronika":2,"kultura":3,"tehnologija":4,"ekonomija":10,"zabava":2,"politika":5,"ostalo":3,"zdravlje":1,"drustvo":2}
-- [sport] "Ne verujem da ćemo prodati Cvetkovića, ali ako stigne neodoljiva ponuda..."
-- [sport] Stef Kari se ponovo povredio
-- [region] Mađarska ne odustaje od ograde na granici sa Srbijom; Mađar poručio da neće ublažiti mere protiv migranata
-- [svet] Rat – dan 1.756: Ukrajinci izvršili brutalan napad; Mnogo mrtvih u Kijevu FOTO/VIDEO
-- [sport] Obradović: "Crvena zvezda je bila bolji tim od nas"
-- [sport] NBA širi ligu – Las Vegas i Sijetl dobijaju nove franšize, poznato ko su kupci
+Categories: {"sport":13,"politika":6,"drustvo":5,"ekonomija":9,"hronika":7,"svet":8,"zivot":18,"ostalo":3,"kultura":4,"zabava":2,"tehnologija":3,"zdravlje":2}
+- [sport] Jović opet "u metu"; Nikolić: "Najbolje poluvreme"
+- [politika] Baucal: "Da se podsetimo prioriteta..."
+- [drustvo] Meštanin Bariča sa suzama u očima: "Sve što smo imali, nestalo je preko noći. Čekaju nas baš teški dani" FOTO
+- [ekonomija] Odloženo na neodređeno otvaranje brze pruge Beograd-Budimpešta: Poznat i razlog
+- [politika] Najveća svetska berza izbacila prognozu ko pobeđuje na predsedničkima izborima; Jedna brojka šokira...
+- [hronika] Požar na spoljnoj jedinici klime u blizini hotela Hajat
   - flagged (sponsored): Nova godina u toplijim krajevima! Travellandove specijalne ponude – Egipat, Dubai, Kipar, Malta https://www.b92.net/putovanja/promo/promo/293600/nova-godina-u-toplijim-krajevima-travellandove-specijalne-ponude-egipat-dubai-kipar-malta/vest
 
 Uncategorized sample (for tuning):
-- Novine: "Evropa na buretu baruta"; "Poslednji raport heroini" FOTO | https://www.b92.net/info/razno/294224/naslovne-strane-dnevnih-novina-17-decembar/vest | tags: ["Info"]
-- Praznična depresija: Zašto decembar nije svima najlepše doba godine | https://superzena.b92.net/lepa-i-zdrava/zdravlje-zene/294160/praznicna-depresija-zasto-je-decembar-mnogima-najtuzniji/vest | tags: ["Najnovije"]
-- Zaboravite na crnu, ali i na braon maskaru: Novi trend u šminkanju će vas oduševiti | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/294118/novi-trend-u-sminkanju-ce-vas-oduseviti-ova-maskara-je-hit/vest | tags: ["Najnovije"]
+- Na mišićavom telu u 6. deceniji mu svi zavide: Sad je otkrio svoju zahtevnu rutinu FOTO/VIDEO | https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/294311/mark-volberg-otkrio-svoju-rutinu-za-savrsen-izgled-u-sestoj-deceniji/vest | tags: ["Najnovije"]
+- Kada ljubav prema majci postane teret: Znakovi da ste zarobljene u sindromu dobre ćerke | https://superzena.b92.net/dom-i-porodica/roditeljstvo/294286/sta-je-sindrom-dobre-cerke/vest | tags: []
+- Kao da vas je neko upravo poljubio: Novi mejkap trend zaludeo je žene FOTO/VIDEO | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/294047/novi-mejkap-trend-odusevio-zene-savrsen-je-za-praznike/vest | tags: []
 
 ## Blic
-Categories: {"zivot":22,"svet":8,"ekonomija":8,"hronika":11,"zabava":5,"politika":12,"drustvo":3,"zdravlje":1}
-- [zivot] Filip Mitrović i Angelina pokrenuli humanitarnu inicijativu za Barič: "Čekamo vas u Knez Mihailovoj"
-- [svet] Savet bezbednosti UN bez dogovora o nasledniku Gutereša, moguć vakuum u rukovodstvu
-- [svet] Putin je pred celim svetom postavio novi uslov za mir: Nikada ranije ga nije pomenuo
-- [zivot] Ova država je zvanično zabranila GTA 6: Kazne i do 20.000 dolara za prodavce - žele da zaštite decu
-- [ekonomija] Gde svetske vojske nabavljaju TNT? Posle eksplozije u Bariču, u Evropi preostale svega dve fabrike: Cena eksploziva drastično porasla
-- [hronika] Teška nesreća kod Mosta na Adi! Policija i vatrogasci na licu mesta, blokiran saobraćaj
+Categories: {"drustvo":5,"ekonomija":15,"tehnologija":1,"zivot":7,"svet":9,"kultura":4,"hronika":12,"politika":6,"zabava":9,"ostalo":1,"zdravlje":1}
+- [drustvo] Granični prelazi ka Mađarskoj produžavaju radno vreme za praznike: Ovo su nove satnice
+- [ekonomija] Odložen početak putničkog saobraćaja na brzoj pruzi Beograd - Budimpešta, na neodređeno: Evo šta je uzrok i dokle su stigli radovi
+- [tehnologija] Ispred kamere i iza nje: Kako da zabeležite obe strane istog trenutka
+- [drustvo] Građane Kragujevca najviše mučili srce i pluća
+- [zivot] "TRESEM SE, TRI DANA NISAM MOGLA DA SPAVAM" Ivana Boom Nikolić o tragediji u Bariču i humanitarnom festivalu: "Sav prikupljeni novac ide za pomoć ugroženima"
+- [svet] Jezivo otkriće u ukradenom kamionu kod Los Anđelesa - nađeni posmrtni ostaci 15 osoba: Vozilo ostavljeno u uličici, a evo šta su snimile kamere
+
+Uncategorized sample (for tuning):
+- Sa koliko je stranih državljanki šef Nvidije imao ljubavne afere | https://www.blic.rs/bbc/sa-koliko-je-stranih-drzavljanki-sef-nvidije-imao-ljubavne-afere/qny2cze | tags: []
 
 ## Politika
-Categories: {"politika":3,"ostalo":5,"svet":5,"region":1,"hronika":1,"sport":2,"ekonomija":1,"drustvo":2}
-- [politika] Lekorni se izborio za prolaz budžeta, opozicija najavljuje nove pokušaje obaranja vlade
-- [ostalo] Venecuelanac koga je ranio agent imigracione službe u SAD priznao krivicu za napad
-- [svet] Makron: Evropa neće prihvatiti mir koji znači kapitulaciju Ukrajine
-- [ostalo] Karni: Kanada i SAD će razgovarati o trgovinskom sporazumu
-- [region] Igor Dodik: Dva kandidata za ministre nisu prošla bezbednosne provere
-- [politika] Donji dom Kongresa Argentine ukinuo preliminarne predsedničke izbore
+Categories: {"svet":6,"region":2,"hronika":5,"ostalo":6,"politika":1}
+- [svet] Ruski general: „Sarmat” može da pogodi područje veličine Francuske
+- [region] Mazalica: Igora Dodika za premijera kvalifikuju rad i rezultati
+- [hronika] Požar u industrijskoj zoni u Kovinu pod kontrolom, nema povređenih
+- [ostalo] Krovne konstrukcije šest Ekspo hala uspešno prošle ispitivanja
+- [svet] Južnokorejska fabrika u Mađarskoj kažnjena sa više od 270.000 evra zbog zagađenja
+- [ostalo] Toplanama potrebna hitna pomoć države
 
 Uncategorized sample (for tuning):
-- Venecuelanac koga je ranio agent imigracione službe u SAD priznao krivicu za napad | https://www.politika.rs/scc/clanak/812140/venecuelanac-koga-je-ranio-agent-imigracione-sluzbe-u-sad-priznao-krivicu-za-napad | tags: []
-- Karni: Kanada i SAD će razgovarati o trgovinskom sporazumu | https://www.politika.rs/scc/clanak/812138/karni-kanada-i-sad-ce-razgovarati-o-trgovinskom-sporazumu | tags: []
-- Stanić: Neophodno da se kapaciteti „Prve iskreˮ obnove | https://www.politika.rs/scc/clanak/812120/stanic-neophodno-da-se-kapaciteti-prve-iskre%CB%AE-obnove | tags: []
-- Kvalitet vazduha se poboljšava, voda u Obrenovcu i dalje se ne preporučuje za piće | https://www.politika.rs/scc/clanak/812125/kvalitet-vazduha-se-poboljsava-voda-u-obrenovcu-i-dalje-se-ne-preporucuje-za-pice | tags: []
-- G20 u Majamiju: Evropa skrajnuta i na zajedničkoj fotografiji | https://www.politika.rs/scc/clanak/812110/g20-u-majamiju-evropa-skrajnuta-i-na-zajednickoj-fotografiji | tags: []
+- Krovne konstrukcije šest Ekspo hala uspešno prošle ispitivanja | https://www.politika.rs/scc/clanak/812208/krovne-konstrukcije-sest-ekspo-hala-uspesno-prosle-ispitivanja | tags: []
+- Toplanama potrebna hitna pomoć države | https://www.politika.rs/scc/clanak/812118/toplanama-potrebna-hitna-pomoc-drzave | tags: []
+- U zatvorima širom sveta nalazi se najmanje 341 novinar | https://www.politika.rs/scc/clanak/812205/u-zatvorima-sirom-sveta-nalazi-se-najmanje-341-novinar | tags: []
+- Kim Džong Un obišao fabriku municije i pozvao na širenje proizvodnje naoružanja | https://www.politika.rs/scc/clanak/812202/kim-dzong-un-obisao-fabriku-municije-i-pozvao-na-sirenje-proizvodnje-naoruzanja | tags: []
+- Barič i dalje bez struje i vode, spasioci nastavljaju pretragu | https://www.politika.rs/scc/clanak/812158/baric-i-dalje-bez-struje-i-vode-spasioci-nastavljaju-pretragu | tags: []
+- Tenesi testira lekove posle neuspelog pogubljenja Kriste Pajk | https://www.politika.rs/scc/clanak/812194/tenesi-testira-lekove-posle-neuspelog-pogubljenja-kriste-pajk | tags: []
 
 ## RTS
-Categories: {"hronika":2,"drustvo":7,"politika":6,"svet":1,"region":2,"zivot":1,"ostalo":1}
-- [hronika] Bratislav Gašić saslušan zbog eksplozije u Bariču, oduzet mu telefon
-- [drustvo] Barič i pitanja bez odgovora – kako je sve počelo, koji podaci Vojske nedostaju i zašto je fabrika bila van Seveso liste
-- [politika] RIK doneo rešenja o imenovanju članova i zamenika biračkih odbora
-- [drustvo] Izmenjena trasa autobusa na liniji Obrenovac–Beograd, smanjen broj stanica
-- [drustvo] Tri puta izbeglištvo, sada razoren dom – Miro Mitrović ne odustaje: Znam šta je muka, moramo da stanemo jedni uz druge
-- [svet] Gde svetske vojske nabavljaju TNT – posle eksplozija u Bariču, u Evropi preostale svega dve fabrike
+Categories: {"svet":4,"drustvo":7,"politika":3,"hronika":3,"ekonomija":1,"ostalo":1,"zivot":1}
+- [svet] Veto u poslednjem trenutku – Tramp otvorio novi sukob sa Kongresom zbog Epstinovih dosijea
+- [drustvo] Volonteri OTIS-a među prvima stigli u Barič, šta su zatekli na terenu
+- [politika] Sretenović o poseti Fon der Lajen i Kos: Srbiji je sada potrebna konkretna pomoć EU, a ne ideološke rasprave o ekologiji
+- [hronika] Požar u skladištu starih guma u Kovinu pod kontrolom
+- [hronika] Maloletnik osumnjičen za paljenje automobila na Zvezdari, uhapšen i mladić zbog požara na Voždovcu
+- [drustvo] Softverska greška na neodređeno odložila početak saobraćaja na pruzi Beograd – Budimpešta
 
 Uncategorized sample (for tuning):
-- Toplina novog doma: Kako SOS Dečije selo Kraljevo pomaže porodicama iz Bariča | https://www.rts.rs/vesti/srbija-danas/6108016/toplina-novog-doma-kako-sos-decije-selo-kraljevo-pomaze-porodicama-iz-barica.html | tags: ["Srbija danas"]
+- Pukla vodovodna cev u Takovskoj ulici, vodu nemaju i pojedine okolne ulice | https://www.rts.rs/vesti/servisne-informacije/6108383/takovska-ulica-cev-pukla.html | tags: ["Servisne vesti"]
