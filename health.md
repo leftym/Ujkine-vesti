@@ -1,99 +1,109 @@
 # Vesti health report
 
-Run: 2026-12-16T22:57:30.251Z  |  items: 284  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-17T10:12:34.263Z  |  items: 288  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **LOW** [N1] Possible ads NOT flagged: ""Jeftini politički poeni" i "saopštenje kao da je pisala BIA": Kulminiralo neslaganje Milića i studentskog pokreta"
-2. **LOW** [B92] Possible ads NOT flagged: "Besplatna stručna obuka u Obrenovcu: Podrška zapošljavanju Roma i Romkinja"
+1. **MED** [N1] 27% of stories are uncategorized ("Ostalo"). Common words in them: baricu(4), gradska(2), komunalna(1), sluzba(1), odnela(1), otpad(1), ukljucenja(1), mostanice(1). Add section names / keyword stems in lib/classify.js.
+2. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: baric(1), dalje(1), struje(1), mestani(1), obilaze(1), ostecene(1), domove(1), krovne(1). Add section names / keyword stems in lib/classify.js.
+3. **LOW** [Blic] Possible ads NOT flagged: "Nema više prodaje na slepo: EU pritisla Aliekspres, evo šta više nećete moći da kupite tako lako"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 44 | 0.1h | 100% | 16% | 0 |
-| Nova.rs | yes | 50 | 0.4h | 100% | 6% | 0 |
-| B92 | yes | 80 | 0.0h | 95% | 3% | 1 |
-| Blic | yes | 70 | 0.0h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.0h | 100% | 25% | 0 |
-| RTS | yes | 20 | 1.7h | 100% | 5% | 0 |
+| N1 | yes | 48 | 0.1h | 100% | 27% | 3 |
+| Nova.rs | yes | 50 | 0.0h | 100% | 4% | 1 |
+| B92 | yes | 80 | 0.0h | 95% | 4% | 1 |
+| Blic | yes | 70 | 0.3h | 100% | 1% | 0 |
+| Politika | yes | 20 | 0.0h | 100% | 30% | 0 |
+| RTS | yes | 20 | 0.1h | 100% | 5% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 58.7] Bratislav Gašić saslušan zbog eksplozije u Bariču, oduzet mu telefon
-   - also (b92): Oglasio se Gašić; Saslušan zbog izjave o diverziji u fabrici "Prva iskra" u Bariču
-   - also (nova): Bratislav Gašić saslušan po nalogu JTOK-a, oduzet mu telefon
-   - also (n1): Bratislav Gašić saslušan zbog eksplozije u Bariču po nalogu JTOK-a, oduzet mu je telefon
-   - also (blic): Oglasio se Bratislav Gašić nakon što je dao izjavu u vezi saznanja posle eksplozije u Bariču
-   - also (blic): Bratislav Gašić saslušan zbog izjave o diverziji u fabrici Prva iskra u Bariču
-2. [multi, 5 outlets, score 53.8] Čupić o ostavci Zorana Đajića: "Uspostavlja se kultura odgovornosti, ovakav potez unosi nadu koja kod nas dosad nije viđena"
-   - also (rts): Zoran Đajić podneo ostavku na mesto narodnog poslanika – posle objave na Iksu zbog koje su reagovali studenti
-   - also (b92): On bi mogao da postane novi poslanik posle ostavke Zorana Đajića; Ko je Nikola Cvetanović?
-   - also (n1): Čupić o ostavci Đajića: Dobar primer uspostavljanja jedne nove odgovornosti
-   - also (nova): Čupić o potezu Zorana Đajića: "Ovakva ostavka kod nas još nije viđena"
-   - also (nova): Oglasio se Ilija Srdanović o ostavci Zorana Đajića
-3. [multi, 3 outlets, score 39] Mađarska ne odustaje od ograde na granici sa Srbijom; Mađar poručio da neće ublažiti mere protiv migranata
-   - also (nova): Mađar: Zadržaćemo stroge mere protiv ilegalnih migracija, uključujući ogradu na granici sa Srbijom
-   - also (n1): Mađar: Zadržaćemo stroge mere protiv ilegalnih migracija, uključujući ogradu na granici sa Srbijom
-4. [multi, 3 outlets, score 38.4] Novi udar na SAD: Hakeri upali u sistem za hitna obaveštenja Ministarstva pravde
-   - also (politika): Veliki sajber-napad u SAD: Ministarstvo pravde i NASA na meti hakera
-   - also (blic): Još jedan veliki sajber-napad na SAD: Hakeri upali u sistem Ministarstva pravde
-5. [multi, 3 outlets, score 37] Obradović: "Crvena zvezda je bila bolji tim od nas"
-   - also (b92): "Stotka" Zvezde i pobeda nad Obradovićem – "Nekad se dese ovakve stvari"
-   - also (nova): Prve reči Željka Obradovića posle poraza od Crvene zvezde
-   - also (nova): Zvezda ubacila "stotku" i srušila Panatinaikos: Džons odigrao nestvaran meč
-   - also (politika): Zvezdina stotka u Atini: pao Panatinaikos Željka Obradovića
-   - also (b92): Obradović gledao strašnu Zvezdu u Atini – "masterklas" Krisa Džonsa VIDEO
-6. [multi, 3 outlets, score 34.8] Student Tanko uputio apel kolegama da se vrate u plenume: "Potrebniji ste sada više nego ikad"
-   - also (nova): Student Andrej Tanko apelovao na kolege na se vrate u plenume: "Potrebniji ste sada više nego ikad!" VIDEO
-   - also (blic): "Apelujem, vratite se u plenume!" Student Andrej Tanko pozvao kolege da se ponovo priključe pokretu: "Potrebniji ste nego ikad" (Video)
-7. [multi, 3 outlets, score 34.2] Stejt department: Spremni smo da pomognemo u saniranju štete i otkrivanju uzroka eksplozije u Bariču
-   - also (n1): Stejt department: Spremni smo da pomognemo u saniranju štete i otkrivanju uzroka eksplozije u Bariču
-   - also (blic): "Spremni smo da pomognemo Srbiji u otkrivanju uzroka katastrofe!" Oglasio se Stejt department o eksploziji u Bariču: "Ponudili smo dodatnu pomoć"
-8. [multi, 3 outlets, score 33.5] Čupić: "Očekujem ime mandatara 23. decembra na svom stolu"
-   - also (nova): Aleksandar Čupić: "Očekujem ime mandatara 23. decembra na svom stolu"
-   - also (n1): Čupić: Očekujem ime mandatara 23. decembra na svom stolu
-9. [multi, 2 outlets, score 28.9] Baskonija pobedila i Barselonu, Kamenjaš dominirao na skoku
-   - also (b92): Kamenjaš razbio Barsu na skoku – Baskonija odbranila domaći teren
-10. [multi, 2 outlets, score 27.9] Poznato kada sud odlučuje o sudbini Marin Le Pen
-   - also (blic): Odbačeni ustavni prigovori: Najviši francuski sud odlučiće o žalbi Marin Le Pen uoči predsedničkih izbora
+1. [multi, 6 outlets, score 67.5] Požar u industrijskoj zoni u Kovinu pod kontrolom, nema povređenih
+   - also (rts): Požar u skladištu starih guma u Kovinu pod kontrolom
+   - also (b92): Buknuo veliki požar u Kovinu; B92.net: Gori u industrijskoj zoni; Oglasio se MUP FOTO/VIDEO
+   - also (n1): (VIDEO) Gust crni dim u industrijskoj zoni u Kovinu - zapalilo se skladište puno guma
+   - also (nova): Požar u Kovinu: Vatra buknula u industrijskoj zoni
+   - also (blic): (Foto, video) Buknuo veliki požar u Kovinu! Ogroman oblak crnog dima nadvio se nad gradom: Prizor jeziv
+2. [multi, 4 outlets, score 48.5] Baucal: "Da se podsetimo prioriteta..."
+   - also (nova): Baucal: Ne zaboravimo zbog čega smo se okupili oko Studentskog pokreta – cilj je demokratska Srbija, pravda i vladavina zakona
+   - also (blic): Baucal: Svi bi trebalo da se podsete zbog čega su se različiti ljudi okupili oko studentskog pokreta
+   - also (n1): Baucal: Svi bi trebalo da se podsete zbog čega su se različiti ljudi okupili oko studentskog pokreta
+3. [multi, 4 outlets, score 46.9] Maloletnik osumnjičen za paljenje automobila na Zvezdari, uhapšen i mladić zbog požara na Voždovcu
+   - also (politika): Uhapšen muškarac osumnjičen za paljenje ugostiteljskog objekta na Voždovcu
+   - also (blic): Uhapšen maloletnik osumnjičen za paljenje automobila
+   - also (blic): Uhapšen osumnjičeni za izazivanje požara na ugostiteljskom objektu na Voždovcu
+   - also (b92): Uhapšen osumnjičeni za podmetanje požara u ugostiteljskom objektu na Voždovcu
+4. [multi, 4 outlets, score 44.8] Pažnja: Tačno u 14 časova oglasiće se sirene
+   - also (n1): Vatrogasne sirene danas širom Srbije, kolege odaju počast stradalom Vladimiru Gariću
+   - also (blic): Počast poginulom vatrogascu Vladimiru Gariću: Tačno u 14 časova oglasiće se vatrogasne sirene širom Srbije - poslednji pozdrav heroju Bariča
+   - also (nova): Sirene će se oglasiti u 14 sati: Niški vatrogasci odaju počast stradalom kolegi
+5. [multi, 4 outlets, score 43.8] Posle eksplozija u Bariču voće i povrće potencijalno kontaminirani, pranje nije dovoljno
+   - also (blic): Voće i povrće iz bašti u Bariču ne treba jesti, ni posle temeljnog pranja! Stručnjak upozorava na nevidljivu opasnost posle eksplozije
+   - also (n1): Posle eksplozija u Bariču voće i povrće potencijalno kontaminirani, pranje nije dovoljno
+   - also (nova): Posle eksplozija u Bariču voće i povrće potencijalno kontaminirani, pranje nije dovoljno
+6. [multi, 3 outlets, score 36.4] Optuženi sa lisicama na rukama dovedeni u sud! Nastavlja se suđenje za ubistvo Danke Ilić: Danas iskaz daje Radoslav Dragijević
+   - also (b92): Sa lisicama na rukama dovedeni u sud; Nastavlja se suđenje optuženima za ubistvo Danke Ilić
+   - also (nova): Nastavlja se suđenje za ubistvo Danke Ilić (2): Optuženi Dragijević i Janković dovedeni u sudnicu sa lisicama na rukama
+7. [multi, 3 outlets, score 33.9] Glavaš: Gradska komisija za procenu štete u Bariču - na terenu od ponedeljka
+   - also (blic): Glavaš: Od danas uspostavljanje gradskog prevoza do Bariča; Izneo i detalje o radu komisije za procenu štete
+   - also (b92): Barič bi danas mogao ponovo da dobije gradski prevoz: Komisije sutra izlaze na teren
+8. [multi, 3 outlets, score 33.9] Vesni Medenici pozlilo, suđenje odloženo
+   - also (nova): Vesni Medenici pozlilo tokom suđenja: Gušila se i umalo pala sa stolice, intervenisala Hitna pomoć
+   - also (blic): Drama u Podgorici: Vesni Medenici pozlilo na suđenju, pozvana Hitna pomoć
+9. [multi, 3 outlets, score 33.7] Pukla vodovodna cev u Takovskoj ulici, vodu nemaju i pojedine okolne ulice
+   - also (n1): Zbog pucanja vodovodne cevi, deo Takovske bez vode
+   - also (nova): Pukla vodovodna cev, deo Takovske bez vode
+10. [multi, 2 outlets, score 29] Barič i dalje bez struje i vode, meštani obilaze oštećene domove
+   - also (b92): Šta je uzrok razorne eksplozije u Bariču?; Meštani u pratnji policije obilaze domove FOTO/VIDEO
 
 ## Details
 ### N1
-Categories: {"svet":11,"zivot":7,"drustvo":4,"ekonomija":2,"hronika":5,"ostalo":7,"politika":4,"region":2,"kultura":2}
+Categories: {"ekonomija":4,"ostalo":13,"sport":1,"region":4,"drustvo":2,"hronika":8,"politika":2,"svet":5,"zivot":8,"kultura":1}
+Flagged:
+- (self) Slike života, nedelja u 15.15: Staze po oštrim liticama vremena <https://n1info.rs/najave-emisija/slike-zivota-nedelja-u-1515-staze-po-ostrim-liticama-vremena/>
+- (self) Dan uživo u 16.30h: Kontradiktornosti o Bariču <https://n1info.rs/najave-emisija/dan-uzivo-u-1630h-kontradiktornosti-o-barcu/>
+- (sponsored) Oni koji su čekali pad sada mogu da iskoriste priliku - Bitcoin dotakao dno, pa krenuo u potpuni oporavak! <https://n1info.rs/biznis/oni-koji-su-cekali-pad-sada-mogu-da-iskoriste-priliku-bitcoin-dotakao-dno-pa-krenuo-u-potpuni-oporavak/>
 Uncategorized sample:
-- Komisija počinje procenu štete u Bariču čim nadležni dozvole, imaće 120 članova <https://n1info.rs/vesti/komisija-pocinje-procenu-stete-u-baricu-cim-nadlezni-dozvole-imace-120-clanova/> tags=["Vesti","opština obrenovac","obrenovac","tragedija u bariču","eksplozije u bariču","komisija"]
-- Dnevnik u 19 (16. 12. 2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-16-12-2026/> tags=["Dnevnik","dnevnik 19","video","dnevnik u 19","dnevnik u 19 h"]
-- Osmani: Svaka im čast što su ubijali srpske vojnike, skandalozno da se takvi slučajevi razmatraju pred Specijalnim sudom <https://n1info.rs/vesti/osmani-svaka-im-cast-sto-su-ubijali-srpske-vojnike-skandalozno-da-se-takvi-slucajevi-razmatraju-pred-specijalnim-sudom/> tags=["Vesti","kosovo","hašim tači","srpski vojnici","specijalizovana veća","vjosa osmani"]
-- "Molim vas za malo ozbiljnosti i ne nameštajte frizuru": Kako je izgledalo suočavanje vlasnika Pinka sa članovima Saveta REM-a <https://n1info.rs/vesti/molim-vas-za-malo-ozbiljnosti-i-ne-namestajte-frizuru-kako-je-izgledalo-suocavanje-vlasnika-pinka-sa-clanovima-saveta-rem-a/> tags=["Vesti","pink","savet rem-a","regulatorno telo za elektronske medija","željko mitrović"]
-- RIK doneo rešenja o imenovanju članova i zamenika članova biračkih odbora <https://n1info.rs/vesti/rik-doneo-resenja-o-imenovanju-clanova-i-zamenika-clanova-birackih-odbora/> tags=["Vesti","izbori 2026","predsednički izbori 2026","birački odbori","rik"]
-- Meštani dela Bariča peti dan čekaju pomoć: Bez struje, savetuju im da se evakuišu <https://n1info.rs/vesti/mestani-dela-barica-peti-dan-cekaju-savetuju-im-da-se-evakuisu/> tags=["Vesti","barič","materijalna šteta","struja","eksplozija u bariču","prva iskra"]
+- Komunalna služba odnela otpad nakon uključenja N1 iz Male Moštanice <https://n1info.rs/vesti/strahujemo-od-zaraze-stanovnici-male-mostanice-bez-vode-i-odvoza-smeca-nakon-eksplozije-u-baricu/> tags=["Vesti","mala moštanica","eksplozija u bariču"]
+- Vatrogasne sirene danas širom Srbije, kolege odaju počast stradalom Vladimiru Gariću <https://n1info.rs/vesti/vatrogasne-sirene-danas-sirom-srbije-kolege-odaju-pocast-stradalom-vladimiru-garicu/> tags=["Vesti","eksplozija u bariču","vatrogasne sirene","sahrana","vatrogasci","vladimir garić"]
+- Slike života, nedelja u 15.15: Staze po oštrim liticama vremena <https://n1info.rs/najave-emisija/slike-zivota-nedelja-u-1515-staze-po-ostrim-liticama-vremena/> tags=["Najave emisija","slike života"]
+- Dan uživo u 16.30h: Kontradiktornosti o Bariču <https://n1info.rs/najave-emisija/dan-uzivo-u-1630h-kontradiktornosti-o-barcu/> tags=["Najave emisija","dan uživo","najave emisija"]
+- (VIDEO) Gust crni dim u industrijskoj zoni u Kovinu - zapalilo se skladište puno guma <https://n1info.rs/vesti/gust-crni-dim-u-industrijskoj-zoni-u-kovinu-zapalilo-s-skladiste-puno-guma/> tags=["Vesti","kovin","skladište","firma","industrijska zona","reciklaža"]
+- Glavaš: Gradska komisija za procenu štete u Bariču - na terenu od ponedeljka <https://n1info.rs/vesti/glavas-gradska-komisija-za-procenu-stete-u-baricu-na-terenu-od-ponedeljka/> tags=["Vesti","darko glavaš","eksplozija u bariču"]
 
 ### Nova.rs
-Categories: {"sport":16,"zivot":1,"hronika":5,"svet":5,"politika":7,"drustvo":8,"zabava":3,"ostalo":3,"ekonomija":2}
+Categories: {"tehnologija":1,"hronika":7,"politika":3,"kultura":2,"svet":6,"drustvo":8,"sport":10,"zivot":6,"zabava":4,"ostalo":2,"ekonomija":1}
+Flagged:
+- (sponsored) Legalbet za početnike i redovne igrače kladionice: Šta će na portalu pronaći jedni, a šta drugi <https://nova.rs/vesti/drustvo/legalbet-za-pocetnike-i-redovne-igrace-kladionice-sta-ce-na-portalu-pronaci-jedni-a-sta-drugi/>
 Uncategorized sample:
-- Dnevnik - Cela emisija - 15.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-15122026/> tags=["Emisije","dnevnik cela emisija"]
-- Podcast DLZ i Ognjen Radonjić: Što pre razvlastiti mafiju <https://nova.rs/emisije/podcast-dlz-i-ognjen-radonjic-sto-pre-razvlastiti-mafiju/> tags=["Emisije","dlz cela emisija"]
-- Među nama - Cela emisija - 15.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-15122026/> tags=["Emisije","među nama cela emisija"]
+- Mentalno razgibavanje: Šta nam se desilo? <https://nova.rs/emisije/mentalno-razgibavanje-sta-nam-se-desilo/> tags=["Emisije","mentalno razgibavanje cela emisija"]
+- Probudi se - Cela emisija - 16.12.2026. <https://nova.rs/emisije/probudi-se-cela-emisija-16122026/> tags=["Emisije","probudi se cela emisija"]
 
 ### B92
-Categories: {"sport":17,"zivot":20,"region":2,"svet":11,"hronika":2,"kultura":3,"tehnologija":4,"zabava":2,"ekonomija":10,"politika":4,"ostalo":2,"zdravlje":1,"drustvo":2}
+Categories: {"sport":13,"politika":6,"drustvo":5,"ekonomija":9,"hronika":7,"svet":8,"zivot":19,"ostalo":3,"kultura":3,"zabava":2,"tehnologija":3,"zdravlje":2}
 Flagged:
 - (sponsored) Nova godina u toplijim krajevima! Travellandove specijalne ponude – Egipat, Dubai, Kipar, Malta <https://www.b92.net/putovanja/promo/promo/293600/nova-godina-u-toplijim-krajevima-travellandove-specijalne-ponude-egipat-dubai-kipar-malta/vest>
 Uncategorized sample:
-- Novine: "Evropa na buretu baruta"; "Poslednji raport heroini" FOTO <https://www.b92.net/info/razno/294224/naslovne-strane-dnevnih-novina-17-decembar/vest> tags=["Info"]
-- Praznična depresija: Zašto decembar nije svima najlepše doba godine <https://superzena.b92.net/lepa-i-zdrava/zdravlje-zene/294160/praznicna-depresija-zasto-je-decembar-mnogima-najtuzniji/vest> tags=[]
+- Na mišićavom telu u 6. deceniji mu svi zavide: Sad je otkrio svoju zahtevnu rutinu FOTO/VIDEO <https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/294311/mark-volberg-otkrio-svoju-rutinu-za-savrsen-izgled-u-sestoj-deceniji/vest> tags=["Najnovije"]
+- Kada ljubav prema majci postane teret: Znakovi da ste zarobljene u sindromu dobre ćerke <https://superzena.b92.net/dom-i-porodica/roditeljstvo/294286/sta-je-sindrom-dobre-cerke/vest> tags=[]
+- Kao da vas je neko upravo poljubio: Novi mejkap trend zaludeo je žene FOTO/VIDEO <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/294047/novi-mejkap-trend-odusevio-zene-savrsen-je-za-praznike/vest> tags=[]
 
 ### Blic
-Categories: {"zivot":22,"svet":8,"ekonomija":8,"hronika":11,"zabava":5,"politika":12,"drustvo":3,"zdravlje":1}
+Categories: {"hronika":13,"ekonomija":16,"politika":6,"zabava":10,"svet":9,"zivot":7,"kultura":3,"drustvo":4,"ostalo":1,"zdravlje":1}
+Uncategorized sample:
+- Sa koliko je stranih državljanki šef Nvidije imao ljubavne afere <https://www.blic.rs/bbc/sa-koliko-je-stranih-drzavljanki-sef-nvidije-imao-ljubavne-afere/qny2cze> tags=[]
 
 ### Politika
-Categories: {"svet":6,"politika":3,"ostalo":5,"region":1,"hronika":1,"sport":2,"ekonomija":1,"drustvo":1}
+Categories: {"ostalo":6,"svet":6,"region":2,"hronika":5,"politika":1}
 Uncategorized sample:
-- Venecuelanac koga je ranio agent imigracione službe u SAD priznao krivicu za napad <https://www.politika.rs/scc/clanak/812140/venecuelanac-koga-je-ranio-agent-imigracione-sluzbe-u-sad-priznao-krivicu-za-napad> tags=[]
-- Karni: Kanada i SAD će razgovarati o trgovinskom sporazumu <https://www.politika.rs/scc/clanak/812138/karni-kanada-i-sad-ce-razgovarati-o-trgovinskom-sporazumu> tags=[]
-- Stanić: Neophodno da se kapaciteti „Prve iskreˮ obnove <https://www.politika.rs/scc/clanak/812120/stanic-neophodno-da-se-kapaciteti-prve-iskre%CB%AE-obnove> tags=[]
-- Kvalitet vazduha se poboljšava, voda u Obrenovcu i dalje se ne preporučuje za piće <https://www.politika.rs/scc/clanak/812125/kvalitet-vazduha-se-poboljsava-voda-u-obrenovcu-i-dalje-se-ne-preporucuje-za-pice> tags=[]
-- G20 u Majamiju: Evropa skrajnuta i na zajedničkoj fotografiji <https://www.politika.rs/scc/clanak/812110/g20-u-majamiju-evropa-skrajnuta-i-na-zajednickoj-fotografiji> tags=[]
+- Barič i dalje bez struje i vode, meštani obilaze oštećene domove <https://www.politika.rs/scc/clanak/812158/baric-i-dalje-bez-struje-i-vode-mestani-obilaze-ostecene-domove> tags=[]
+- Krovne konstrukcije šest Ekspo hala uspešno prošle ispitivanja <https://www.politika.rs/scc/clanak/812208/krovne-konstrukcije-sest-ekspo-hala-uspesno-prosle-ispitivanja> tags=[]
+- Toplanama potrebna hitna pomoć države <https://www.politika.rs/scc/clanak/812118/toplanama-potrebna-hitna-pomoc-drzave> tags=[]
+- U zatvorima širom sveta nalazi se najmanje 341 novinar <https://www.politika.rs/scc/clanak/812205/u-zatvorima-sirom-sveta-nalazi-se-najmanje-341-novinar> tags=[]
+- Kim Džong Un obišao fabriku municije i pozvao na širenje proizvodnje naoružanja <https://www.politika.rs/scc/clanak/812202/kim-dzong-un-obisao-fabriku-municije-i-pozvao-na-sirenje-proizvodnje-naoruzanja> tags=[]
+- Tenesi testira lekove posle neuspelog pogubljenja Kriste Pajk <https://www.politika.rs/scc/clanak/812194/tenesi-testira-lekove-posle-neuspelog-pogubljenja-kriste-pajk> tags=[]
 
 ### RTS
-Categories: {"hronika":2,"drustvo":7,"politika":6,"svet":1,"region":2,"zivot":1,"ostalo":1}
+Categories: {"svet":4,"drustvo":7,"politika":3,"hronika":3,"ekonomija":1,"ostalo":1,"zivot":1}
 Uncategorized sample:
-- Toplina novog doma: Kako SOS Dečije selo Kraljevo pomaže porodicama iz Bariča <https://www.rts.rs/vesti/srbija-danas/6108016/toplina-novog-doma-kako-sos-decije-selo-kraljevo-pomaze-porodicama-iz-barica.html> tags=["Srbija danas"]
+- Pukla vodovodna cev u Takovskoj ulici, vodu nemaju i pojedine okolne ulice <https://www.rts.rs/vesti/servisne-informacije/6108383/takovska-ulica-cev-pukla.html> tags=["Servisne vesti"]
