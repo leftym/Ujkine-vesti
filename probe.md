@@ -1,16 +1,16 @@
 # Probe
 
-Run: 2026-12-18T20:23:54.368Z
+Run: 2026-12-19T09:28:33.324Z
 
 ## B92 feeds
-RSS directory page https://www.b92.net/info/rss/: 17397 bytes; feed-like links found: 0
-- https://www.b92.net/info/rss/vesti.xml -> 17488 bytes, 20 items, newest 2026-12-18T20:22:00.000Z, oldest 2026-12-18T16:53:00.000Z
-    * Zelenski upozoren: "Lakše prema Trampu" | 2026-12-18T20:22 | cats=["Info"] | https://www.b92.net/info/svet/294866/saveznici-savetovali-zelenskom-da-ublazi-retoriku-prema-trampu/vest
-    * Ovo su stradali u Bariču; Crvena zona na snazi; Batut izdao hitno saopštenje FOTO/VIDEO | 2026-12-18T20:20 | cats=["Info"] | https://www.b92.net/info/hronika/294583/eksplozija-u-baricu-18-decembar/vest
-    * Poznat identitet 14 žrtava iz Bariča | 2026-12-18T20:06 | cats=["Info"] | https://www.b92.net/info/hronika/294865/poznat-identitet-14-zrtava-iz-barica/vest
-    * Novi detalji o Bariču: Crvena zona na snazi – boravak strogo zabranjen; Evo šta sledi od ponedeljka | 2026-12-18T20:04 | cats=["Info"] | https://www.b92.net/info/drustvo/294864/obrenovac-u-ponedeljak-pocinje-procena-stete-leva-strana-barica-i-dalje-crvena-zona/vest
-    * Novine: "Protiv Trampa ustali i njegovi republikanci"; "Eksplozije odnele i 16. žrtvu" | 2026-12-18T20:00 | cats=["Info"] | https://www.b92.net/info/razno/294859/novine-protiv-trampa-ustali-i-njegovi-republikanci-eksplozije-odnele-i-16-zrtvu/vest
-    * Zoran Đajić otkrio zašto je napustio Studentsku listu | 2026-12-18T19:44 | cats=["Info"] | https://www.b92.net/info/politika/294860/zoran-djajic-otkrio-zasto-je-napustio-studentsku-listu/vest
+RSS directory page https://www.b92.net/info/rss/: 17870 bytes; feed-like links found: 0
+- https://www.b92.net/info/rss/vesti.xml -> 17746 bytes, 20 items, newest 2026-12-19T09:18:00.000Z, oldest 2026-12-18T21:31:00.000Z
+    * Ministar i državna sekretarka uhapšeni zbog mita: Zadržani do 72 sata | 2026-12-19T09:18 | cats=["Info"] | https://www.b92.net/info/region/294937/hapsenje-u-crnoj-gori-ministar-radunovic-i-drzavna-sekretarka-ostaju-u-pritvoru/vest
+    * "London žuri da pronađe zamenu za Zelenskog" | 2026-12-19T09:02 | cats=["Info"] | https://www.b92.net/info/svet/294936/dmitrijev-o-ostavci-zaluznog-britanija-zuri-da-pronadje-zamenu-za-zelenskog/vest
+    * Osmi dan od tragedije: Barič bez struje i vode; Troje dece i dalje u Tiršovoj; 374 ljudi na Sajmu FOTO/VIDEO | 2026-12-19T08:43 | cats=["Info"] | https://www.b92.net/info/hronika/294907/eksplozija-u-baricu-19-decembar/vest
+    * Više ne blefiraju?; "Ako blokada ne prestane, sledi razoran udar" | 2026-12-19T08:30 | cats=["Info"] | https://www.b92.net/info/svet/294929/iran-najavljuje-ofanzivu-i-snazne-udare-na-americku-flotu-u-ormuskom-moreuzu/vest
+    * Broj evakuisanih iz Bariča porastao: Na Sajmu 374 ljudi, među njima osam mališana | 2026-12-19T08:21 | cats=["Info"] | https://www.b92.net/info/drustvo/294930/u-prihvatnom-centru-na-beogradskom-sajmu-374-ljudi-iz-barica/vest
+    * Jezivi prizori iz Ukrajine: Plamen guta istorijsku crkvu; Izveden novi napad na rusku rafineriju FOTO/VIDEO | 2026-12-19T08:03 | cats=["Info"] | https://www.b92.net/info/svet/294909/rat-u-ukrajini-1759-dan/vest
 - https://www.b92.net/info/rss/svevesti.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/najnovije.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/info.xml -> ERROR HTTP_404
@@ -20,54 +20,54 @@ RSS directory page https://www.b92.net/info/rss/: 17397 bytes; feed-like links f
 - https://www.b92.net/info/rss/drustvo.xml -> ERROR HTTP_404
 - https://www.b92.net/rss/ -> 237060 bytes, 0 items, newest -, oldest -
 - https://www.b92.net/rss -> 237060 bytes, 0 items, newest -, oldest -
-- https://www.b92.net/feed/ -> 17210 bytes, 20 items, newest 2026-12-18T20:22:00.000Z, oldest 2026-12-18T17:09:00.000Z
-    * Haos u Atini – Penjaroja isključen, Partizan pred porazom! | 2026-12-18T20:18 | cats=["Najnovije"] | https://www.b92.net/sport/kosarka/euroleague/294772/uzivo-olimpijakos-partizan-18-kolo-evrolige/vest
-    * Zelenski upozoren: "Lakše prema Trampu" | 2026-12-18T20:22 | cats=["Najnovije"] | https://www.b92.net/info/svet/294866/saveznici-savetovali-zelenskom-da-ublazi-retoriku-prema-trampu/vest
-    * Batut izdao važno saopštenje: "Ne koristiti"; Raste broj poginulih u Bariču; Vlada donela odluku FOTO/VIDEO | 2026-12-18T17:09 | cats=["Najnovije"] | https://www.b92.net/info/hronika/294583/eksplozija-u-baricu-18-decembar/vest
-    * Blistavo poluvreme Zvezde – Bešiktaš ne zna šta ga je snašlo! | 2026-12-18T20:18 | cats=["Najnovije"] | https://www.b92.net/sport/kosarka/euroleague/294775/uzivo-evroliga-crvena-zvezda-besiktas-live-prenos-gde-gledati/vest
-    * Hrvatska ima novog najvrednijeg fudbalera | 2026-12-18T20:14 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/ex-yu-fudbal/294789/luka-vuskovic-novi-najskuplji-fudbaler-iz-hrvatske/vest
-    * Prkosi godinama u smelom miniću: Niko ne veruje da je ova žena u osmoj deceniji FOTO | 2026-12-18T20:11 | cats=["Najnovije"] | https://superzena.b92.net/zivoti-poznatih/aktuelno/294766/vera-vang-pozirala-u-prekratkoj-suknji/vest
+- https://www.b92.net/feed/ -> 17738 bytes, 20 items, newest 2026-12-19T09:18:00.000Z, oldest 2026-12-19T08:03:00.000Z
+    * Ministar i državna sekretarka uhapšeni zbog mita: Zadržani do 72 sata | 2026-12-19T09:18 | cats=["Najnovije"] | https://www.b92.net/info/region/294937/hapsenje-u-crnoj-gori-ministar-radunovic-i-drzavna-sekretarka-ostaju-u-pritvoru/vest
+    * Skariolo već preuzeo Hapoel – Micić se "oštri" za Partizan | 2026-12-19T09:15 | cats=["Najnovije"] | https://www.b92.net/sport/kosarka/euroleague/294844/skariolo-vec-preuzeo-hapoel-micic-se-ostri-za-partizan/vest
+    * Jedna od najpoznatijih turističkih atrakcija na svetu polako tone: Naučnici otkrili šta je ugrožava | 2026-12-19T09:14 | cats=["Najnovije"] | https://www.b92.net/zivot/nauka/294933/kineski-zid-tone-zbog-rudarenja-uglja-pojedini-delovi-slezu-se-i-do-10-milimetara-godisnje/vest
+    * Pet EuroNCAP zvezdica za novi Geely u Evropi! | 2026-12-19T09:05 | cats=["Najnovije"] | https://www.b92.net/automobili/aktuelno/293822/pet-euroncap-zvezdica-za-novi-geely-u-evropi/vest
+    * "London žuri da pronađe zamenu za Zelenskog" | 2026-12-19T09:02 | cats=["Najnovije"] | https://www.b92.net/info/svet/294936/dmitrijev-o-ostavci-zaluznog-britanija-zuri-da-pronadje-zamenu-za-zelenskog/vest
+    * Veliki preokret Partizana u derbiju – Zvezda pala treći put u 16 dana | 2026-12-19T09:00 | cats=["Najnovije"] | https://www.b92.net/sport/odbojka/vesti/294934/partizan-pobedio-crvenu-zvezdu-u-odbojkaskom-derbiju/vest
 
 ### B92 homepage headlines vs feeds
-homepage: 626650 bytes, 70 headline-like links
-- uživo Ovo su stradali u Bariču; Crvena zona na snazi; Batut izdao hitno saopštenje FOTO/VI | https://www.b92.net/info/hronika/294583/eksplozija-u-baricu-18-decembar/vest | in feeds: vesti.xml,
-- Moskva pobesnela zbog Bariča: &quot;Ogorčeni smo!&quot; | https://www.b92.net/info/drustvo/294837/moskva-ogorcena-zbog-prica-o-ruskoj-vezi-sa-eksplozijama-u-srbiji/vest | in feeds: vesti.xml
-- Crno more na ivici nove katastrofe: Dva broda u opasnosti posle napada dronom VIDEO | https://www.b92.net/info/svet/294852/pozar-na-brodu-sa-16-mornara-u-crnom-moru-jos-jedan-brod-u-opasnosti/vest | in feeds: vesti.xml
-- Novi detalji o Bariču: Crvena zona na snazi – boravak strogo zabranjen; Evo šta sledi od p | https://www.b92.net/info/drustvo/294864/obrenovac-u-ponedeljak-pocinje-procena-stete-leva-strana-barica-i-dalje-crvena-zona/vest | in feeds: vesti.xml,
-- uživo Haos u Atini – Penjaroja isključen, Partizan pred porazom! | https://www.b92.net/sport/kosarka/euroleague/294772/uzivo-olimpijakos-partizan-18-kolo-evrolige/vest | in feeds: NONE
-- Poznat identitet 14 žrtava iz Bariča | https://www.b92.net/info/hronika/294865/poznat-identitet-14-zrtava-iz-barica/vest | in feeds: vesti.xml,
-- uživo Blistavo poluvreme Zvezde – Bešiktaš ne zna šta ga je snašlo! | https://www.b92.net/sport/kosarka/euroleague/294775/uzivo-evroliga-crvena-zvezda-besiktas-live-prenos-gde-gledati/vest | in feeds: NONE
-- uživo Drama u Ukrajini; FAB-250 lansiran na Donjeck; &quot;Putinov ponos&quot; je razoren  | https://www.b92.net/info/svet/294585/rat-u-ukrajini-1758-dan/vest | in feeds: vesti.xml,
-- Država daje šest milijardi za EMS i EDS, Srbijagas čeka još dve milijarde | https://www.b92.net/biz/srbija/vesti/294833/drzava-daje-sest-milijardi-za-ems-i-eds-srbijagas-ceka-jos-dve-milijarde/vest | in feeds: NONE
-- Kinezi besni zbog nove &quot;Dine&quot;: Izjava kostimografkinje izazvala haos | https://www.b92.net/zivot/aktuelno/294862/dina-treci-deo-izazvala-polemiku-u-kini-besni-zbog-izjave-kostimografkinje/vest | in feeds: NONE
-- Zaustavljen plan koji bi prepolovio dolazak Srba: Nemačka povukla ručnu | https://www.b92.net/biz/svet/vesti/294815/radnici-iz-srbije-u-nemackoj-plan-o-drasticnom-smanjenju-dolazaka-zaustavljen/vest | in feeds: NONE
-- Dončić oduševio Srbiju potezom za Barič, javio se i Đoković: &quot;Hvala, brate, veliki si | https://www.b92.net/sport/tenis/vesti/294847/djokovic-se-oglasio-nakon-donciceve-donacije-za-baric/vest | in feeds: NONE
-- Valerij Zalužni podneo ostavku na mesto ambasadora Ukrajine u Londonu | https://www.b92.net/info/svet/294846/zaluzni-podneo-ostavku-na-mesto-ambasadora-ukrajine-u-vb/vest | in feeds: vesti.xml
-- Haos pred meč Olimpijakosa i Partizana: Navijači se sukobili sa Dorsijem VIDEO | https://www.b92.net/sport/kosarka/euroleague/294854/haos-pred-olimpijakos-partizan-dorsi-se-sukobio-sa-navijacima-barcokas-morao-da-intervenise/vest | in feeds: NONE
-- Čeka nas spektakularan pun Mesec: Sijaće 16 odsto jače od prosečnog | https://www.b92.net/zivot/aktuelno/294851/pun-mesec-u-decembru-ceka-nas-nebeski-spektakl/vest | in feeds: NONE
-- Biće gasa za grejanje; Ministarstvo finansija će pomoći Srbijagasu kratkoročnom pozajmicom | https://www.b92.net/biz/srbija/vesti/294829/bice-gasa-za-grejanje-ministarstvo-finansija-ce-pomoci-srbijagasu-kratkorocnom-pozajmicom/vest | in feeds: NONE
-- Niz ostavki za mesec dana: Šta se dešava unutar Studentske liste? | https://www.b92.net/info/politika/294845/cetiri-poslanika-studentske-liste-podnela-ostavke-djajicev-odlazak-otvorio-pitanje-nesuglasica/vest | in feeds: vesti.xml
-- Luka Dončić doživeo težak udarac: Sud doneo odluku koja menja sve | https://www.b92.net/zivot/aktuelno/294813/prvostepeni-sud-u-sloveniji-odbio-predlog-luke-doncica-za-donosenje-privremene-mere/vest | in feeds: NONE
-- Novi gasni pravac za Srbiju na vidiku | https://www.b92.net/biz/srbija/vesti/294714/neptun-deep-rumunija-zavrsila-busenje-gas-bi-mogao-da-stigne-i-do-srbije/vest | in feeds: NONE
-- Motorola Razr Flex 27 stiže sa naprednom verzijom Snapdragon 8 Gen 5 čipa | https://www.b92.net/tehnopolis/aktuelno/294680/motorola-razr-flex-27-stize-sa-naprednom-verzijom-snapdragon-8-gen-5-cipa/vest | in feeds: NONE
-- Novi preokret u aferi &quot;Teranos&quot;: Elizabet Holms traži poništavanje presude | https://www.b92.net/zivot/aktuelno/294767/elizabet-holms-trazi-ponistavanje-presude-za-prevaru-u-slucaju-teranos/vest | in feeds: NONE
-- Vlasnik Hapoela potvrdio – evo kada Batler napušta Zvezdu | https://www.b92.net/sport/kosarka/euroleague/294800/ofer-janaj-potvrdio-pregovore-izmedju-hapoela-i-zvezde-o-batleru/vest | in feeds: NONE
-- Nova komedija sa Kameron Dijaz &quot;opčinila&quot; gledaoce širom sveta: Ima preko 23 mil | https://www.b92.net/kultura/filmtv/294180/bad-day-sa-kameron-dijaz-medju-najgledanijim-filmovima-na-netflixu-video/vest | in feeds: NONE
+homepage: 626150 bytes, 69 headline-like links
+- Broj evakuisanih iz Bariča porastao: Na Sajmu 374 ljudi, među njima osam mališana | https://www.b92.net/info/drustvo/294930/u-prihvatnom-centru-na-beogradskom-sajmu-374-ljudi-iz-barica/vest | in feeds: vesti.xml,
+- &quot;London žuri da pronađe zamenu za Zelenskog&quot; | https://www.b92.net/info/svet/294936/dmitrijev-o-ostavci-zaluznog-britanija-zuri-da-pronadje-zamenu-za-zelenskog/vest | in feeds: vesti.xml,
+- Demokrate kreću na Trampa; Ovo je njihov plan za prvih 100 sati | https://www.b92.net/info/svet/294905/demokrate-najavile-prvih-100-sati-protiv-trampove-politike/vest | in feeds: vesti.xml
+- uživo Jezivi prizori iz Ukrajine: Plamen guta istorijsku crkvu; Izveden novi napad na rusk | https://www.b92.net/info/svet/294909/rat-u-ukrajini-1759-dan/vest | in feeds: vesti.xml,
+- Više ne blefiraju?; &quot;Ako blokada ne prestane, sledi razoran udar&quot; | https://www.b92.net/info/svet/294929/iran-najavljuje-ofanzivu-i-snazne-udare-na-americku-flotu-u-ormuskom-moreuzu/vest | in feeds: vesti.xml,
+- Česi ponudili 2.500.000 evra za vezistu Crvene zvezde | https://www.b92.net/sport/fudbal/srpski-fudbal/294932/sigma-olomuc-zeli-mahmudua-badza-za-2500000-evra/vest | in feeds: NONE
+- Grejanje koje osvaja Evropu stiglo i u Srbiju: Radi i na -25 | https://www.b92.net/biz/srbija/vesti/294643/toplotne-pumpe-privlace-sve-vecu-paznju-u-srbiji-kao-najekonomicnije-grejanje/vest | in feeds: NONE
+- uživo Osmi dan od tragedije: Barič bez struje i vode; Troje dece i dalje u Tiršovoj; 374 l | https://www.b92.net/info/hronika/294907/eksplozija-u-baricu-19-decembar/vest | in feeds: vesti.xml,
+- Jedna od najpoznatijih turističkih atrakcija na svetu polako tone: Naučnici otkrili šta je | https://www.b92.net/zivot/nauka/294933/kineski-zid-tone-zbog-rudarenja-uglja-pojedini-delovi-slezu-se-i-do-10-milimetara-godisnje/vest | in feeds: NONE
+- Zbogom, S-400; Četrdeset F-35 na čekanju | https://www.b92.net/biz/svet/vesti/294872/turska-se-resava-ruskih-s-400-da-bi-kupila-americke-f-35/vest | in feeds: NONE
+- Najbolja partija Nikole Topića u sezoni VIDEO | https://www.b92.net/sport/kosarka/nba/294908/nikola-topic-imao-najefikasniju-partiju-u-sezoni-protiv-sarlota/vest | in feeds: NONE
+- Spremaju scenario &quot;Maduro&quot;: Ovo je plan za rušenje vlasti | https://www.b92.net/info/svet/294917/donald-tramp-dobio-plan-za-vojnu-operaciju-na-kubi-marko-rubio-zeli-pad-rezima/vest | in feeds: vesti.xml
+- Kraj beskrajnog skrolovanja za tinejdžere: Meta uvodi stroga nova pravila na mrežama | https://www.b92.net/tehnopolis/aktuelno/294166/meta-ogranicava-instagram-i-facebook-za-tinejdzere-u-sad-limit-dva-sata-bez-algoritma-i-nocni-rezim/vest | in feeds: NONE
+- Brat Džulije Roberts nestao na aerodromu | https://www.b92.net/zivot/aktuelno/294922/erik-roberts-izazvao-paniku-na-aerodromu-u-minhenu-ekipa-filma-sat-vremena-nije-znala-gde-je-brat-dzulije-roberts/vest | in feeds: NONE
+- Posao vredan pet milijardi dolara: Nemačka nabavlja rakete iz Izraela | https://www.b92.net/biz/svet/vesti/294731/izrael-i-nemacka-potpisali-sporazum-o-nabavci-raketa-vredan-pet-milijardi-dolara/vest | in feeds: NONE
+- Studenti kritikovali Čupića: &quot;Krajnje neprimereno&quot; | https://www.b92.net/info/politika/294899/studenti-kritikovali-aleksandra-cupica/vest | in feeds: vesti.xml
+- Sprema se smena generacija u Folksvagenu | https://www.b92.net/biz/svet/vesti/294927/investitori-traze-novo-rukovodstvo-za-folksvagen-i-porse/vest | in feeds: NONE
+- Skariolo već preuzeo Hapoel – Micić se &quot;oštri&quot; za Partizan | https://www.b92.net/sport/kosarka/euroleague/294844/skariolo-vec-preuzeo-hapoel-micic-se-ostri-za-partizan/vest | in feeds: NONE
+- Kako se Bela kuća odrekla filma o Džejmsu Bondu? | https://www.b92.net/kultura/filmtv/294835/octopussy-jedini-film-o-bondu-kojeg-se-bela-kuca-odrekla/vest | in feeds: NONE
+- Crno-bela ruka zadrhtala pred šampionom Evrope – baš kad nije smela VIDEO | https://www.b92.net/sport/kosarka/euroleague/294903/analiza-poraza-partizana-od-olimpijakosa-u-18-kolu-evrolige/vest | in feeds: NONE
+- Slava ju je slomila? Suzan Bojl otkrila mračnu stranu uspeha nakon &quot;Britain&#039;s Go | https://www.b92.net/zivot/aktuelno/294695/suzan-bojl-otkrila-kroz-kakav-je-pakao-prosla-posle-britains-got-talent/vest | in feeds: NONE
+- Kinezi besni zbog nove &quot;Dine&quot; | https://www.b92.net/zivot/aktuelno/294862/dina-treci-deo-izazvala-polemiku-u-kini-besni-zbog-izjave-kostimografkinje/vest | in feeds: NONE
 - Pravoslavci i katolici konačno će slaviti Uskrs istog dana? | https://www.b92.net/zivot/aktuelno/294179/papa-lav-xiv-pozvao-na-jedinstveni-datum-proslave-uskrsa-za-sve-hriscane/vest | in feeds: NONE
 - &quot;Stotka&quot; Zvezde i pobeda nad Obradovićem – &quot;Nekad se dese ovakve stvari&quo | https://www.b92.net/sport/kosarka/euroleague/294175/uzivo-panaitnaikos-crvena-zvezda-evroliga-17-kolo/vest | in feeds: NONE
+- Partizan potonuo na Bosforu – Šarić i Fernando ugasili svetlo; &quot;Bilo je lakše nego št | https://www.b92.net/sport/kosarka/euroleague/293826/uzivo-efes-partizan-17-kolo-evrolige/vest | in feeds: NONE
 
 ### B92 homepage markup samples (to find where story images live)
 ```html
- <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="294583" > <div class="news-item-image-wrapper"> <span class="live-dot"><span></span></span> <a href="https://www.b92.net/info/hronika/294583/eksplozija-u-baricu-18-decembar/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2025-10-17/178967_najnovija-vest-b92_s.webp?timestamp=1797625333" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2025-10-17/178967_najnovija-vest-b92_kf.jpg?timestamp=1797625333" alt="Ovo su stradali u Bariču; Crvena zona na snazi; Batut izdao hitno saopštenje FOTO/VIDEO" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+="icon"> <svg width='10' height="9"> <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="294930" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/drustvo/294930/u-prihvatnom-centru-na-beogradskom-sajmu-374-ljudi-iz-barica/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2026-12-13/295748_tan2026-12-1311095095-8_s.webp?timestamp=1797669699" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2026-12-13/295748_tan2026-12-1311095095-8_kf.jpg?timestamp=1797669699" alt="Broj evakuisanih iz Bariča porastao: Na Sajmu 374 ljudi, među njima osam mališana" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-tps://www.b92.net/svi-komentari/294583" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/hronika" class="news-item-category" style="color:#106DB9" >Hronika</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/hronika/294583/eksplozija-u-baricu-18-decembar/vest"> <span class="live-text-title"> uživo </span> <span data-upscore-title > Ovo su stradali u Bariču; Crvena zona na snazi; Batut izdao hitno saopštenje FOTO/VIDEO </span> </a></h2> <p class="news-item-description">Broj poginulih u Bariču povećao se na 16. U p
+tps://www.b92.net/svi-komentari/294930" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/drustvo" class="news-item-category" style="color:#106DB9" >Društvo</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/drustvo/294930/u-prihvatnom-centru-na-beogradskom-sajmu-374-ljudi-iz-barica/vest"> <span data-upscore-title > Broj evakuisanih iz Bariča porastao: Na Sajmu 374 ljudi, među njima osam mališana </span> </a></h2> <p class="news-item-description">Gradski sekretar za poslove odbrane, vanredni
 ```
 ```html
- <p class="news-item-date"> 18.12.2026.</p> <p class="news-item-before-time"> <span class="before-time-number">2</span> <span class="before-time-text">min</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="294837" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/drustvo/294837/moskva-ogorcena-zbog-prica-o-ruskoj-vezi-sa-eksplozijama-u-srbiji/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2026-12-18/297099_profimedia-1135766604_s.webp?timestamp=1797621962" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2026-12-18/297099_profimedia-1135766604_kf.jpg?timestamp=1797621962" alt="Moskva pobesnela zbog Bariča: &quot;Ogorčeni smo!&quot;" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+ <p class="news-item-date"> 19.12.2026.</p> <p class="news-item-before-time"> <span class="before-time-number">1</span> <span class="before-time-text">h</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="294936" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/294936/dmitrijev-o-ostavci-zaluznog-britanija-zuri-da-pronadje-zamenu-za-zelenskog/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2026-12-09/294494_tan2026-12-0718172322-9_s.webp?timestamp=1797670931" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2026-12-09/294494_tan2026-12-0718172322-9_kf.jpg?timestamp=1797670931" alt="&quot;London žuri da pronađe zamenu za Zelenskog&quot;" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-tps://www.b92.net/svi-komentari/294837" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/drustvo" class="news-item-category" style="color:#106DB9" >Društvo</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/drustvo/294837/moskva-ogorcena-zbog-prica-o-ruskoj-vezi-sa-eksplozijama-u-srbiji/vest"> <span data-upscore-title > Moskva pobesnela zbog Bariča: &quot;Ogorčeni smo!&quot; </span> </a></h2> <p class="news-item-description">Rusija je ogorčena gnusnim insinuacijama o &q
+ef="https://www.b92.net/svi-komentari/294936" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/294936/dmitrijev-o-ostavci-zaluznog-britanija-zuri-da-pronadje-zamenu-za-zelenskog/vest"> <span data-upscore-title > &quot;London žuri da pronađe zamenu za Zelenskog&quot; </span> </a></h2> <p class="news-item-description">Specijalni predstavnik predsednika Rusije za 
 ```
 img tags on homepage: 196; with data-src: 0; picture/source: 568
 
@@ -76,14 +76,14 @@ img tags on homepage: 196; with data-src: 0; picture/source: 568
 feed https://n1info.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@N1infoTV ; https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw
   https://www.youtube.com/@N1infoTV -> id UCpglal7d5mhV4lA1b3-DsCw  name N1
-  video feed OK: 15 videos, newest 2026-12-18T20:02: Dnevnik u 19/Sarajevo/18.12.2026. | thumb yes
+  video feed OK: 15 videos, newest 2026-12-18T23:39: Dan uživo (18.12.2026) | thumb yes
   https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw -> id UCpglal7d5mhV4lA1b3-DsCw
-  video feed OK: 15 videos, newest 2026-12-18T20:02: Dnevnik u 19/Sarajevo/18.12.2026. | thumb yes
+  video feed OK: 15 videos, newest 2026-12-18T23:39: Dan uživo (18.12.2026) | thumb yes
 ### Nova.rs
 feed https://nova.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg
   https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg -> id UCloa3CgQMtGSeqjLkpQlEFg
-  video feed OK: 15 videos, newest 2026-12-18T19:55: Razmere katastrofe u Bariču | thumb yes
+  video feed OK: 15 videos, newest 2026-12-18T21:11: Zoran se vratio u razoreni dom | thumb yes
 ### B92
 feed https://www.b92.net/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@B92TV
