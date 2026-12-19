@@ -1,87 +1,92 @@
 # Vesti health report
 
-Run: 2026-12-19T09:28:53.270Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-19T19:37:38.810Z  |  items: 286  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **LOW** [B92] Possible ads NOT flagged: "Jeftine avionske karte odlaze u prošlost? Avio-kompanije menjaju strategiju"
-2. **LOW** [RTS] 50% of stories landed in "drustvo": check the classifier is not over-matching.
+1. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: venecuele(1), zivko(1), otisao(1), svoje(1), volove(1), dolar(1), nedelju(1), zaredom(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [B92] Possible ads NOT flagged: "Kamenac i žutilo nestaju kao od šale: Jeftin trik za WC šolju koji radi noću umesto vas"
+3. **LOW** [Blic] Possible ads NOT flagged: "Trampova ucena - zapretio povlačenjem američkih trupa iz savezničke zemlje: "Mi vama besplatnu vojsku, a vi nama ništa""
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 47 | 0.1h | 100% | 15% | 1 |
-| Nova.rs | yes | 50 | 0.1h | 100% | 2% | 0 |
+| N1 | yes | 46 | 0.1h | 100% | 11% | 0 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 0% | 0 |
 | B92 | yes | 80 | 0.2h | 95% | 4% | 0 |
-| Blic | yes | 70 | 0.1h | 100% | 1% | 0 |
-| Politika | yes | 20 | 0.0h | 100% | 25% | 0 |
-| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
+| Blic | yes | 70 | 0.0h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.2h | 100% | 35% | 0 |
+| RTS | yes | 20 | 0.3h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 3 outlets, score 38.5] Dučić: Troje dece povređene u Bariču i dalje u Tiršovoj, jedna devojčica u teškom stanju
-   - also (b92): Osmi dan od tragedije: Barič bez struje i vode; Troje dece i dalje u Tiršovoj; 374 ljudi na Sajmu FOTO/VIDEO
-   - also (n1): (BLOG) Devojčica povređena u Bariču u teškom stanju, deo mesta i dalje crvena zona, vode nema do daljeg
-   - also (n1): Troje dece povređene u Bariču i dalje u Tiršovoj, jedna devojčica u teškom stanju
-2. [multi, 3 outlets, score 38.4] Vukadinović: Predsednički izbori važni za demokratsku smenu vlasti, izlaznost i dalje neizvesna
-   - also (n1): Vukadinović: Predsednički izbori u senci parlamentarnih, izlaznost bi mogla da bude između 40 i 65 odsto
-   - also (nova): Vukadinović: Predsednički izbori u senci parlamentarnih, Vučić preusmerava temu
-3. [multi, 3 outlets, score 34.9] Država plaća dug EPS-a? Za Elektromreže i Elektrodistribuciju 5,77 milijardi dinara iz budžetske rezerve
-   - also (n1): Država plaća dug EPS-a? Za Elektromreže i Elektrodistribuciju 5,77 milijardi dinara iz budžetske rezerve
-   - also (blic): Zašto država pozajmljuje 2 milijarde dinara Srbijagasu da bi račun za gas bio plaćen na vreme
-4. [multi, 3 outlets, score 34.4] Bocan-Harčenko: Zapad koristi tragediju u Bariču da posvađa Srbiju i Rusiju
-   - also (n1): Bocan-Harčenko: Zapad hoće da zloupotrebi tragediju u Bariču da Srbiju zavadi sa Rusijom
-   - also (nova): Bocan-Harčenko: Zapad hoće da zloupotrebi tragediju u Bariču da Srbiju zavadi s Rusijom
-5. [multi, 3 outlets, score 32.2] Studenti kritikovali Čupića: "Krajnje neprimereno"
-   - also (nova): Studenti FTN kritikovali Čupića: Grljenje sa Stevandićem krajnje neprimereno
-   - also (n1): Studenti u blokadi FTN-a o susretu Čupića i Stevandića: Naše kolege hapšene u RS, razumemo protokol, ali grljenje neprimereno
-6. [multi, 2 outlets, score 28.5] Novinarka Dejana Cvetković dobitnica nagrade "Spasilac"
-   - also (nova): Novinarka ANEM-a Dejana Cvetković dobitnica nagrade „Spasilac” za doprinos borbi za ljudska prava
-7. [multi, 2 outlets, score 28.5] "Nije posao gradonačelnika da čita Kodeks novinara": RTS i N1 prekinule prenos Šapićeve konferencije za medije (Video)
-   - also (nova): RTS prekinuo prenos Šapićevog obraćanja: „Nije posao gradonačelnika da čita Kodeks novinarima“
-8. [multi, 2 outlets, score 25.9] Vučić na Nikoljdan u crkvi Svetog Marka
-   - also (blic): Vučić sa sinom i bratom u Crkvi Svetog Marka, čestitao slavu Sveti Nikola (Video)
-9. [multi, 2 outlets, score 25.7] Putin odobrio povećanje ruskih oružanih snaga; Ukrajina i EU otvorile svih šest pregovaračkih klastera
-   - also (nova): Ukrajina i Moldavija otvorile preostale klastere u pregovorima sa EU
-10. [multi, 2 outlets, score 25.4] SNS duguje RTV-u više od 12 miliona: Emitovano 227 predizbornih spotova, ali naprednjaci nisu platili ni dinar, niti su prijavili trošak u izveštaju o kampanji
-   - also (n1): BIRN: SNS nije prijavio Agenciji 12 miliona dinara za predizborne spotove na RTV, niti ih je platio
+1. [multi, 4 outlets, score 48.4] Njujork tajms: Američki obaveštajci tvrde da ruska služba stoji iza eksplozija u Bariču
+   - also (b92): New York Times: Ruska vojna obaveštajna služba odgovorna za eksplozije u Bariču
+   - also (n1): Njujork tajms: Američki obaveštajci veruju da ruska služba GRU stoji iza eksplozija u Bariču
+   - also (blic): Njujork Tajms: Američki obaveštajci smatraju da su ruski špijuni odgovorni za eksploziju u Bariču
+2. [multi, 4 outlets, score 46.4] Čupić: "Stevandić donekle priznao svoju grešku"; "Građani Srbije, bez brige, sve pamtimo"
+   - also (blic): "Kada ukažemo kritiku državniku, oni to čuju i objasne!" Studenti FTN-a zahvalili Čupiću na objašnjenju sastanka sa Stevandićem: "Niste nas izneverili"
+   - also (n1): Čupić o sastanku sa Stevandićem: "Građani Srbije, bez brige, sve pamtimo"
+   - also (nova): Čupić o sastanku sa Stevandićem: "Građani Srbije, bez brige, sve pamtimo"
+   - also (blic): "Zahtevao sam izvinjenje!" Čupić o zagrljaju sa Stevandićem, otkrio i šta mu je rekao na sastanku: "Građani Srbije, bez brige, sve pamtimo"
+3. [multi, 4 outlets, score 46.1] Završena sednica Saveta za nacionalnu bezbednost; Zatražena međunarodna istraga o eksploziji u Bariču FOTO
+   - also (n1): Čupić posle sednice Saveta: Donet zaključak da se istraga o Bariču internacionalizuje
+   - also (nova): Čupić posle sednice Saveta: Donet zaključak da se istraga o Bariču internacionalizuje
+   - also (n1): Sednica Saveta za nacionalnu bezbednost: Predsedava Čupić, prisustvuju Macut, Dačić, Vujić, Dolovac...
+   - also (blic): "SASLUŠANI SU I POJEDINI NOSIOCI VLASTI" Čupić nakon sednice Saveta za nacionalnu bezbednost: Donet zaključak da se istraga o Bariču internacionalizuje (Video)
+   - also (nova): Počela sednica Saveta za bezbednost, predsedava Aleksandar Čupić: Na sednici Macut, Dačić, Gašić, Vujić, Dolovac...
+4. [multi, 3 outlets, score 39] Masovni protesti širom Francuske: 73.000 ljudi na ulicama; 370 uhapšenih FOTO
+   - also (politika): Francuska pod jakim policijskim obezbeđenjem, 370 privedenih na protestima
+   - also (n1): Francuske vlasti rasporedile širom zemlje 70.000 policajaca zbog protesta protiv rasta troškova života
+5. [multi, 3 outlets, score 37.4] Rumunija optužila Rusiju za napad na tri broda u Crnom moru
+   - also (n1): Košta, der Lajen i Makron osudili ruske napade na brodove u Crnom moru kod Rumunije
+   - also (b92): Rusija udarila nadomak Rumunije?
+   - also (n1): Predsednik Rumunije: Rusija, bez ikakve sumnje, odgovorna za napade dronovima na tri trgovačka broda u rumunskim vodama
+   - also (blic): "RUSI SU LANSIRALI DRONOVE" Rumunski predsednik Dan: Pogodili su tri komercijalna broda u Crnom moru
+6. [multi, 3 outlets, score 36.5] Karić pozvao građane Vranja da izađu na izbore 27. decembra i podrže Deklaraciju o nacionalnom jedinstvu
+   - also (n1): Karić pozvao građane u Vranju da glasaju na predsedničkim izborima i podrže njegov predlog Deklaracije o miru
+   - also (nova): Karić objavio Deklaraciju o miru, pomirenju, nacionalnom jedinstvu i budućnosti Srbije
+7. [multi, 3 outlets, score 35.3] Bajatović: Srbija do kraja grejne sezone neće imati probleme sa gasom, ali dug mora da se plati
+   - also (b92): Srbija do kraja sezone neće imati problema sa gasom, ali...
+   - also (blic): "Nikome nećemo isključiti gas!" Bajatović nakon sednice Saveta za nacionalnu bezbednost: "Srbija do kraja grejne sezone neće imati problema"
+8. [multi, 3 outlets, score 33.4] Ogroman odron na putu kod Zlatibora, saobraćaj obustavljen
+   - also (n1): Putevi Srbije: Na delu puta Užice - Zlatibor obustavljen saobraćaj zbog odrona
+   - also (blic): (Foto) Kamenje i zemlja zatrpali trake! Veliki odron na putu Čajetina - Užice: Saobraćaj potpuno obustavljen u mestu Jevremovići
+9. [multi, 2 outlets, score 28.5] U Tel Avivu skup desničarskih demonstranata, pristalica Netanjahua
+   - also (blic): "Netanjahu preko desničarskih protesta pokušava da oslabi novu vladu Izraela": Nasilne demonstracije bi mogle da prerastu u ozbiljnije sukobe
+10. [multi, 2 outlets, score 28.4] Vremenska prognoza 20. decembar 2026.
+   - also (n1): Dve Svetlane: Poslednji post Peščanika biće objavljen 31. decembra, došlo je vreme da odemo
 
 ## Details
 ### N1
-Categories: {"ekonomija":4,"ostalo":7,"politika":4,"zivot":7,"hronika":7,"drustvo":5,"svet":10,"region":2,"kultura":1}
-Flagged:
-- (sponsored) Humanost koja okuplja i inspiriše: „Baštu sljezove boje” gledali i učenici beogradskih škola <https://n1info.rs/kultura/humanost-koja-okuplja-i-inspirise-bastu-sljezove-boje-gledali-i-ucenici-beogradskih-skola/>
+Categories: {"ostalo":5,"hronika":3,"politika":7,"svet":10,"zivot":8,"ekonomija":3,"region":7,"drustvo":3}
 Uncategorized sample:
-- Novinarka Dejana Cvetković dobitnica nagrade "Spasilac" <https://n1info.rs/vesti/novinarka-dejana-cvetkovic-dobitnica-nagrade-spasilac/> tags=["Vesti","nagrada","dejana cvetković","lgbti+","spasilac","anem"]
-- N1 Studio Live: Obnova i istraga (18.12.2026) <https://n1info.rs/video/n1-studio-live/n1-studio-live-obnova-i-istraga-18122026/> tags=["N1 Studio Live","video","n1 studio live"]
-- Na današnji dan, 19. decembar: Umrla Ružica Sokić, rođen Leonid Iljič Brežnjev... <https://n1info.rs/vesti/na-danasnji-dan-19-decembar-2026-godine/> tags=["Vesti","na današnji dan"]
-- U ponedeljak zimska kratkodnevica i najduža noć u godini - trajaće više od 15 sati <https://n1info.rs/vesti/u-ponedeljak-zimska-kratkodnevica-i-najduza-noc-u-godini-trajace-vise-od-15-sati/> tags=["Vesti","najkraći dan","zimski solsticijum","najduža noć","zima"]
-- UNS: Pomozimo koleginici Jeleni Lukić Radojčić koja se bori sa malignom bolešću <https://n1info.rs/vesti/uns-pomozimo-koleginici-jeleni-lukic-radojcic-koja-se-bori-sa-malignom-bolescu/> tags=["Vesti","jelena lukić radojčić","uns","udruženje novinara srbije"]
-- Vazduh u pojedinim gradovima Srbije i do šest puta zagađeniji od dozvoljenog: "Povratak u normalnu nenormalnost" <https://n1info.rs/vesti/vazduh-u-pojedinim-gradovima-srbije-i-do-sest-puta-zagadjeniji-od-dozvoljenog-povratak-u-normalnu-nenormalnost/> tags=["Vesti","milenko jovanović","meteorolog","zagađenje vazduha","zagađenje"]
+- Dnevnik u 19 (19.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-19122026/> tags=["Dnevnik","dnevnik n1","dnevnik","video","n1"]
+- Srbijavoz korigovao novi red vožnje posle niza žalbi i primedbi putnika <https://n1info.rs/vesti/srbijavoz-korigovo-novi-red-voznje-posle-niza-zalbi-i-primedbi-putnika/> tags=["Vesti","red vožnje","srbijavoz","zimski red vožnje"]
+- Četiri stotine građevinskih inženjera prijavilo se za pregled objekata u Bariču, za svaki će dati preporuku šta da se radi <https://n1info.rs/vesti/400-gradjevinskih-inzenjera-baric-pregled-objekata/> tags=["Vesti","marko marinković","građevinski fakultet","građevinski fakultet u beogradu","eksplozija u bariču","građevinski inženjer"]
+- Ponovo rade četiri servisa eUprave <https://n1info.rs/vesti/ponovo-rade-cetiri-servisa-euprave/> tags=["Vesti","esdnevnik","kancelarija za it","euprava","elektronski dnevnik"]
+- Dve Svetlane: Poslednji post Peščanika biće objavljen 31. decembra, došlo je vreme da odemo <https://n1info.rs/vesti/dve-svetlane-poslednji-post-pescanika-bice-objavljen-31-decembra-doslo-je-vreme-da-odemo/> tags=["Vesti","svetlana vuković","poslednji broj","novinarstvo","svetlana lukić","peščanik"]
 
 ### Nova.rs
-Categories: {"drustvo":6,"zivot":8,"sport":15,"zabava":5,"politika":9,"ekonomija":1,"hronika":2,"ostalo":1,"svet":3}
-Uncategorized sample:
-- Probudi se - Cela emisija - 18.12.2026. <https://nova.rs/emisije/probudi-se-cela-emisija-18122026/> tags=["Emisije","probudi se cela emisija"]
+Categories: {"sport":13,"hronika":3,"drustvo":9,"zabava":6,"ekonomija":1,"politika":10,"svet":7,"zivot":1}
 
 ### B92
-Categories: {"region":2,"sport":12,"zivot":20,"svet":11,"tehnologija":3,"ekonomija":9,"hronika":6,"ostalo":3,"drustvo":1,"kultura":5,"zabava":3,"zdravlje":3,"politika":2}
+Categories: {"sport":14,"svet":11,"kultura":3,"zivot":22,"ekonomija":7,"region":1,"hronika":2,"drustvo":5,"politika":4,"ostalo":3,"tehnologija":3,"zdravlje":4,"zabava":1}
 Uncategorized sample:
-- Danas je Sveti Nikola: Za decu spremite poklone, a ovaj običaj ne smete da preskočite <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/294915/koji-su-obicaji-na-svetog-nikolu/vest> tags=[]
-- Na današnji dan, 19. decembar <https://www.b92.net/info/razno/294901/na-danasnji-dan-19-decembar/vest> tags=["Info"]
-- Nega lica tokom trudnoće: Šta smete, a šta nikako ne bi trebalo da radite? <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/294843/kako-izgleda-nega-lica-tokom-trudnoce/vest> tags=[]
+- Kamenac i žutilo nestaju kao od šale: Jeftin trik za WC šolju koji radi noću umesto vas <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/294972/kako-najlakse-ocistiti-kamenac-i-zutilo-iz-wc-solje/vest> tags=[]
+- Da li deci treba dozvoliti da probaju alkohol? Naučnici otkrili šta se kasnije događa <https://superzena.b92.net/dom-i-porodica/roditeljstvo/294951/zasto-deci-ne-treba-dati-ni-gutljaj-alkohola/vest> tags=[]
+- Ovaj mali predmet iz kutije cipela može da vam reši veliki problem u kući <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/294984/zasto-ne-treba-bacati-kesice-silika-gela-iz-kutija-za-obucu/vest> tags=[]
 
 ### Blic
-Categories: {"zabava":15,"politika":4,"ekonomija":12,"drustvo":8,"svet":12,"kultura":3,"hronika":7,"zivot":6,"zdravlje":1,"tehnologija":1,"ostalo":1}
-Uncategorized sample:
-- Naslovna strana za 19.12. <https://www.blic.rs/print/naslovna-strana-za-1912/yke8nym> tags=[]
+Categories: {"politika":7,"svet":11,"zabava":20,"zivot":9,"zdravlje":1,"hronika":5,"drustvo":6,"ekonomija":6,"kultura":5}
 
 ### Politika
-Categories: {"politika":2,"hronika":4,"ostalo":5,"svet":7,"kultura":1,"sport":1}
+Categories: {"politika":2,"svet":3,"sport":3,"region":1,"drustvo":2,"kultura":1,"hronika":1,"ostalo":7}
 Uncategorized sample:
-- Počinje procena štete u Bariču: stručnjaci utvrđuju u koje kuće je bezbedan povratak <https://www.politika.rs/scc/clanak/812768/pocinje-procena-stete-u-baricu-strucnjaci-utvrduju-u-koje-kuce-je-bezbedan-povratak> tags=[]
-- Američki sud odbacio tužbu protiv predsednice Venecuele <https://www.politika.rs/scc/clanak/812781/americki-sud-odbacio-tuzbu-protiv-predsednice-venecuele> tags=[]
-- Ozbiljno ugrožen sistem daljinskog grejanja u zemlji <https://www.politika.rs/scc/clanak/812730/ozbiljno-ugrozen-sistem-daljinskog-grejanja-u-zemlji> tags=[]
-- Provocirao prolaznike, pa stigao do Jelisejske palate <https://www.politika.rs/scc/clanak/812766/provocirao-prolaznike-pa-stigao-do-jelisejske-palate> tags=[]
-- Lagumdžijino glasanje u UN revoltiralo Srpsku <https://www.politika.rs/scc/clanak/812719/lagumdzijino-glasanje-u-un-revoltiralo-srpsku> tags=[]
+- Posle Venecuele, na redu Kuba <https://www.politika.rs/scc/clanak/812935/posle-venecuele-na-redu-kuba> tags=[]
+- Živko je otišao u smrt uz svoje volove <https://www.politika.rs/scc/clanak/812697/zivko-je-otisao-u-smrt-uz-svoje-volove> tags=[]
+- Dolar jača osmu nedelju zaredom <https://www.politika.rs/scc/clanak/812934/dolar-jaca-osmu-nedelju-zaredom> tags=[]
+- Polomljena replika Nefertitine glave tokom uklanjanja sa postolja <https://www.politika.rs/scc/clanak/812933/polomljena-replika-nefertitine-glave-tokom-uklanjanja-sa-postolja> tags=[]
+- Kolovozi vlažni u nižim predelima, snega ima u raskvašenom stanju <https://www.politika.rs/scc/clanak/812932/kolovozi-vlazni-u-nizim-predelima-snega-ima-u-raskvasenom-stanju> tags=[]
+- Ruže za Radmilu <https://www.politika.rs/scc/clanak/812740/ruze-za-radmilu> tags=[]
 
 ### RTS
-Categories: {"drustvo":10,"politika":3,"ekonomija":2,"svet":3,"zivot":1,"hronika":1}
+Categories: {"politika":6,"zivot":1,"region":1,"svet":1,"ekonomija":3,"drustvo":7,"hronika":1}
