@@ -1,86 +1,101 @@
 # Vesti health report
 
-Run: 2026-12-20T09:36:49.202Z  |  items: 289  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-20T19:51:41.426Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **LOW** [B92] Possible ads NOT flagged: "Kamenac i žutilo nestaju kao od šale: Jeftin trik za WC šolju koji radi noću umesto vas"
+- All checks passed. Nothing to do.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 49 | 0.3h | 100% | 8% | 0 |
+| N1 | yes | 47 | 0.1h | 100% | 9% | 2 |
 | Nova.rs | yes | 50 | 0.0h | 100% | 0% | 0 |
-| B92 | yes | 80 | 0.1h | 95% | 3% | 0 |
-| Blic | yes | 70 | -0.1h | 100% | 0% | 0 |
+| B92 | yes | 80 | 0.1h | 95% | 4% | 0 |
+| Blic | yes | 70 | 0.4h | 100% | 1% | 0 |
 | Politika | yes | 20 | 0.1h | 100% | 25% | 0 |
-| RTS | yes | 20 | 0.4h | 100% | 0% | 0 |
+| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 59] Majkl Jang u Senatu izabran za američkog ambasadora u Srbiji
-   - also (rts): Ambasada SAD u Srbiji čestitala Majklu K. Jangu na potvrdi imenovanja za ambasadora u Beogradu
-   - also (nova): Majkl Jang u Senatu zvanično izabran za ambasadora SAD u Srbiji
-   - also (politika): Američka ambasada: Radujemo se dolasku Majkla Janga u Srbiju
-   - also (blic): Majkl Jang zvanično ambasador SAD u Srbiji, stigle čestitke iz Beograda: "Radujemo se njegovom dolasku"
-2. [multi, 4 outlets, score 49] UŽIVO Pratite sednicu Skupštine grada na kojoj se odlučuje o rebalansu: Budžet Beograda za 2027. pred odbornicima, grad duguje Beogradskim elektranama 5,5 milijardi
-   - also (n1): Odbornici u Beogradu danas raspravljaju o četvrtom rebalansu budžeta
-   - also (politika): Sednica Skupštine Beograda: odbornici razmatraju dva budžeta i 36 tačaka dnevnog reda
-   - also (blic): Počela sednica Skupštine grada o rebalansu budžeta za ovu i budžetu za narednu godinu
-   - also (blic): Danas sednica Skupštine Grada Beograda: Odbornici raspravljaju o dve najbitnije tačke za ovu i narednu godinu
-3. [multi, 4 outlets, score 44.4] VIDEO Snažan zemljotres pogodio Tursku, usledilo 39 naknadnih potresa
-   - also (rts): Jak zemljotres na istoku Turske
-   - also (b92): Dramatične scene posle zemljotresa u Turskoj: Ljudi bežali iz kuća, ima povređenih VIDEO
-   - also (b92): Jak zemljotres u Turskoj: Osetio se i u Jermeniji; Ljudi izašli na ulice VIDEO
-   - also (blic): (Video) Zemljotres jačine 5,7 stepeni pogodio Tursku: Zabeležena čak 74 naknadna potresa, ima povređenih
-4. [multi, 3 outlets, score 37.8] Danas su Detinjci – roditelji "vezuju" decu, a ona se "odvezuju" uz poklone
-   - also (b92): Danas su Detinjci: Evo zašto roditelji na ovaj praznik vezuju decu
-   - also (nova): Danas su Detinjci: Zašto roditelji na ovaj praznik vezuju decu
-5. [multi, 3 outlets, score 36.9] Evrodžast istražuje eksploziju u "Prvoj iskri"; Tri naselja bez vode, Na Sajmu smeštene 373 osobe VIDEO
-   - also (rts): Evrodžast se uključuje u istragu eksplozije u "Prvoj iskri"; Barič, Mala Moštanica i Duboko bez vode, Batut ne savetuje povratak
-   - also (blic): Šta će otkriti istraga eksplozije u "Prvoj iskri"? Tužilaštvo izuzelo važne tragove sa zgarišta u Bariču, a ovo bi moglo biti presudno u rešavanju nezapamćene tragedije
-6. [multi, 3 outlets, score 36.9] Američka vojska ubila četvoro ljudi u čamcu u Karipskom moru, sumnja se na trgovinu drogom
-   - also (politika): Četvoro mrtvih u američkom napadu u Karipskom moru, troje preživelo drugi udar
-   - also (nova): Novi smrtonosni napad američke vojske: Ubijeno četvoro u Karipskom moru, raste broj žrtava Trampovog rata protiv „narkoterorizma“
-7. [multi, 3 outlets, score 33.9] Glavaš: Sutra počinje prijava štete u Bariču, crvena zona i dalje zatvorena za građane
-   - also (nova): Glavaš: Devet trafo stanica u Bariču uništeno, deo meštana možda sutra dobije struju
-   - also (nova): Deo Bariča i idalje crvena zona, u ponedeljak počinje procena materijalne štete na objektima
-   - also (politika): Više od 700 volontera u Bariču, u ponedeljak počinje procena štete na kućama
-   - also (blic): "Crvena zona je opasna" Glavaš o situaciji kod fabrike "Prva iskra": Apelujem na građane da ne prilaze i ništa ne rade na svoju ruku! Struje nema, 9 trafoa je uništeno
-8. [multi, 2 outlets, score 29] "Zlostavljao me je od osme godine! Nove optužbe protiv Trampa, oglasila se Bela kuća VIDEO
-   - also (blic): "Bila sam žrtva Trampovog zlostavljanja od ranog detinjstva!" Isplivale nove, stravične optužbe protiv predsednika SAD, Bela kuća sve demantuje
-9. [multi, 2 outlets, score 25.9] Trivunac čitao spisak poslanika Studentske liste i poručio da "prate šta rade" i "čitaju šta pišu među sobom", reagovali studenti ETF
-   - also (blic): Studenti ETF-a reagovali na istup Ratibora Trivunca: Čitao spisak poslanika Studentske liste i rekao da ih "prate"
-10. [multi, 2 outlets, score 25.7] Vozilo iz Makronove pratnje usmrtilo pešaka u Versaju
-   - also (blic): Vozilo iz Makronove pratnje usmrtilo pešaka: Evo gde je bio predsednik Francuske - pokrenuta istraga
+1. [multi, 5 outlets, score 55.4] Protest meštana podavalskih naselja, traže izmeštanje fabrike raketa "Ede pro"
+   - also (rts): Protest meštana podavalskih naselja, traže izmeštanje fabrike raketa "Ede pro"
+   - also (politika): Meštani podavalskih naselja traže izmeštanje fabrike raketa
+   - also (n1): Protest meštana Zuca, Leštana i okolnih podavalskih naselja: Traže hitno i potpuno izmeštanje fabrike raketa
+   - also (nova): Meštani Leštana i podavalskih naselja protestovali, traže izmeštanje fabrike raketa „Ede pro“
+2. [multi, 5 outlets, score 53.5] Skupština Beograda usvojila rebalans budžeta za ovu i budžet za 2027. godinu, Ljubiša Ristić više nije na čelu Ateljea 212
+   - also (blic): Završena sednica Skupštine grada, usvojen rebalans i budžet Grada za 2027. godinu
+   - also (nova): UŽIVO Skupština Beograda usvojila rebalans budžeta za 2026. i budžet za 2027: Većina u Skupštini odbila da raspravlja o hitnim merama pomoći građanima Bariča
+   - also (n1): Skupština grada usvojila četvrti rebalans budžeta za 2026. i budžet za 2027. godinu
+   - also (n1): Smenjen Ljubiša Ristić sa mesta v.d. direktora Ateljea 212, imenovana nova v.d.
+   - also (nova): Skupština Beograda razrešila Ljubišu Ristića dužnosti v.d. direktora Ateljea 212: Imenovani i ostali direktori na period od pola godine
+   - also (b92): Ljubiša Ristić razrešen dužnosti u Ateljeu 212, ponovo direktor KPGT
+   - also (b92): Skupština grada: Usvojen rebalans budžeta za ovu i budžet za 2027.
+3. [multi, 4 outlets, score 49] Lančani sudar na auto-putu, jedna osoba povređena
+   - also (b92): Opšti kolaps na auto-putu: Lančani sudar u Beogradu; Kolona duga nekoliko kilometara FOTO
+   - also (blic): (Video) Niz smrskanih automobila kod Ikee! Lančani sudar na auto-putu kod Beograda: Kolone kilometarske, stvaraju se velike gužve
+   - also (politika): Lančani sudar na auto-putu Beograd-Niš, kolona duga nekoliko kilometara
+   - also (b92): Opšti kolaps na auto-putu: Lančani sudar u Beogradu; Kolona duga nekoliko kilometara FOTO
+4. [multi, 4 outlets, score 49] Ministar podneo neopozivu ostavku
+   - also (n1): Crnogorski ministar Slaven Radunović podneo ostavku, negirao krivicu za korupciju
+   - also (nova): Radunović podneo neopozivu ostavku na mesto ministra nakon hapšenja: Negirao krivicu za korupciju
+   - also (blic): Uhapšeni crnogorski ministar Slaven Radunović pred sudijom podneo ostavku: Oglasio se njegov advokat, traži puštanje iz pritvora zbog zdravstvenog stanja
+   - also (nova): Mandić se oglasio o uhapšenom ministru: On mi je prijatelj
+5. [multi, 4 outlets, score 43.9] Čupić u Novom Pazaru – susreti sa mitropolitom Teodosijem, muftijom Dudićem i novopazarskim studentima
+   - also (nova): FOTO Čupić u Novom Pazaru posetio crkvu i džamiju, razgovarao sa muftijom Dudićem
+   - also (n1): (VIDEO) Čupić u Novom Pazaru prisustvovao prazničnoj liturgiji povodom Detinjaca i posetio džamiju Altun-alem
+   - also (blic): Čupić posle liturgije posetio i Altun-alem džamiju: Sastao se sa muftijom Dudićem, pa razgovarao sa studentima u Novom Pazaru
+   - also (nova): Čupić i Teodosije na liturgiji
+   - also (blic): (Video) Aleksandar Čupić na liturgiji u Novom Pazaru: Zapevao sa pojcima na Detinjce
+6. [multi, 3 outlets, score 35.9] Francuska prvak Evrope u rukometu: Osveta Nemačkoj za poraz u grupi i zlato posle velike drame
+   - also (politika): Rukometašice Francuske savladale Nemačku i drugi put u istoriji osvojile EP
+   - also (b92): Dominacija – Francuskinje nove vladarke Evrope
+7. [multi, 3 outlets, score 35.2] Rusija je ipak umešana? Blumberg izneo šok tvrdnju: "Fabrika u Bariču na listi potencijalnih meta"
+   - also (n1): Blumberg: Fabrika "Prva iskra" u Bariču bila na spisku potencijalnih meta Rusije
+   - also (nova): Blumberg: Fabrika eksploziva u Bariču bila na spisku potencijalnih meta ruske obaveštajne službe
+8. [multi, 3 outlets, score 33.6] Studentski pokret: Radne akcije u Bariču nakon stručnih pregleda, bezbednost na prvom mestu
+   - also (nova): Studenti najavili radne akcije u Bariču: Traže da se pre početka ispuni važan uslov zbog bezbednosti
+   - also (blic): "Prvo mora da se utvrdi bezbednost objekata", Studenti traže odlaganje radnih akcija u Bariču: "Posledice eksplozija ne moraju biti vidljive golim okom"
+9. [multi, 2 outlets, score 28.4] ŠOK PROGNOZA ZA DOČEK 2027! Čubrilo otkrio šta nas čeka u novogodišnjoj noći: Tačno OVOG DATUMA sledi vremenski preokret
+   - also (rts): Vremenska prognoza 21. decembar 2026.
+10. [multi, 2 outlets, score 28.4] Kampanja za predsedničke izbore 20. decembar
+   - also (rts): Čupić zakazao konsultacije sa pravnicima o obavljanju funkcije predsednika posle 27. decembra
+   - also (blic): Za predsedničke izbore u Srbiji u Švajcarskoj odobreno otvaranje pet biračkih mesta
+   - also (blic): Ko će obavljati funkciju predsednika Srbije posle 27. decembra? Čupić za sutra zakazao konsultacije, rok od 3 meseca ističe
 
 ## Details
 ### N1
-Categories: {"ostalo":4,"zivot":11,"hronika":5,"svet":8,"politika":9,"ekonomija":8,"region":3,"drustvo":1}
+Categories: {"svet":11,"zivot":6,"hronika":5,"ostalo":4,"politika":11,"region":2,"ekonomija":3,"drustvo":2,"kultura":3}
+Flagged:
+- (self) Novi dan: Politička budućnost Srbije <https://n1info.rs/najave-emisija/novi-dan-politicka-buducnost-srbije/>
+- (self) N1 Studio Live: Internacionalizacija istrage <https://n1info.rs/najave-emisija/n1-studio-live-internacionalizacija-istrage/>
 Uncategorized sample:
-- Majkl Jang u Senatu izabran za američkog ambasadora u Srbiji <https://n1info.rs/vesti/majkl-jang-u-senatu-izabran-za-americkog-ambasadora-u-sad/> tags=["Vesti","majkl jang","sjedinjene američke države","američki ambasador"]
-- Odbornici u Beogradu danas raspravljaju o četvrtom rebalansu budžeta <https://n1info.rs/vesti/odbornici-u-beogradu-danas-raspravljaju-o-cetvrtom-rebalansu-budzeta/> tags=["Vesti","budžet grada","skupština grada beograda","budžet grada beograda","rebalans budžeta"]
-- Na današnji dan, 20. decembar: Umrli car Dušan, Risto Stijović, Džon Stajnbek... <https://n1info.rs/vesti/na-danasnji-dan-20-decembar-2026-godine/> tags=["Vesti","na današnji dan"]
-- Dnevnik u 19 (19.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-19122026/> tags=["Dnevnik","dnevnik n1","dnevnik","video","n1"]
+- Dnevnik u 19 (20.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-20122026/> tags=["Dnevnik","dnevnik","dnevnik u 19","dnevnik n1","video"]
+- Kantrimen za N1 posle pisanja NYT: U članku nisu predstavljeni dokazi, već samo zaključak <https://n1info.rs/vesti/kantrimen-za-n1-posle-pisanja-nyt-u-clanku-nisu-predstavljeni-dokazi-vec-samo-zakljucak/> tags=["Vesti","sad","eksplozija u bariču","barič","rusija","njujork tajms"]
+- Novi dan: Politička budućnost Srbije <https://n1info.rs/najave-emisija/novi-dan-politicka-buducnost-srbije/> tags=["Najave emisija","novi dan"]
+- N1 Studio Live: Internacionalizacija istrage <https://n1info.rs/najave-emisija/n1-studio-live-internacionalizacija-istrage/> tags=["Najave emisija"]
 
 ### Nova.rs
-Categories: {"politika":5,"svet":7,"zabava":6,"sport":15,"zivot":7,"drustvo":3,"ekonomija":3,"hronika":4}
+Categories: {"politika":7,"sport":14,"hronika":5,"zabava":4,"drustvo":4,"svet":11,"ekonomija":3,"zivot":2}
 
 ### B92
-Categories: {"zivot":24,"ostalo":2,"sport":12,"svet":8,"tehnologija":5,"kultura":3,"ekonomija":9,"hronika":4,"drustvo":2,"politika":4,"zdravlje":6,"zabava":1}
+Categories: {"ekonomija":8,"sport":15,"region":1,"zivot":18,"politika":2,"hronika":7,"zdravlje":3,"zabava":2,"kultura":4,"drustvo":8,"ostalo":3,"svet":6,"tehnologija":3}
 Uncategorized sample:
-- Ne morate da rušite i renovirate: Prava boja potpuno menja izgled malog kupatila FOTO <https://superzena.b92.net/dom-i-porodica/uredjenje-doma/295128/trikovi-za-uredjenje-malog-kupatila/vest> tags=["Najnovije"]
-- Kamenac i žutilo nestaju kao od šale: Jeftin trik za WC šolju koji radi noću umesto vas <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/294972/kako-najlakse-ocistiti-kamenac-i-zutilo-iz-wc-solje/vest> tags=[]
+- "Ne" znači "ne" – čak i kada smo u braku <https://superzena.b92.net/superstav/jana/294875/bracne-duznosti-ne-znaci-ne-cak-i-kada-smo-u-braku/vest> tags=[]
+- Džesika Alba otkrila trik za mladolik izgled: Potreban vam je samo jedan proizvod <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/295181/bjuti-trik-dzesike-albe-za-mladolik-izgled-treba-vam-samo-korektor/vest> tags=[]
+- Tri jednostavna načina kako da pomognete detetu koje se oseća usamljeno <https://superzena.b92.net/dom-i-porodica/roditeljstvo/295162/kako-pomoci-detetu-koje-se-oseca-usamljeno/vest> tags=[]
 
 ### Blic
-Categories: {"svet":12,"politika":9,"ekonomija":9,"zabava":15,"kultura":2,"hronika":6,"zivot":8,"drustvo":8,"zdravlje":1}
+Categories: {"zabava":13,"zivot":13,"svet":6,"hronika":11,"zdravlje":1,"politika":14,"ekonomija":6,"drustvo":3,"ostalo":1,"kultura":2}
+Uncategorized sample:
+- Od demonske koze do strašila koje jede ljudsko meso: Devet najstrašnijih bića iz zimskog narodnog predanja <https://www.blic.rs/bbc/od-demonske-koze-do-strasila-koje-jede-ljudsko-meso-devet-najstrasnijih-bica-iz/6hq7pxr> tags=[]
 
 ### Politika
-Categories: {"svet":6,"sport":2,"drustvo":2,"politika":2,"ostalo":5,"hronika":1,"region":1,"ekonomija":1}
+Categories: {"svet":3,"sport":6,"ostalo":5,"ekonomija":2,"hronika":3,"drustvo":1}
 Uncategorized sample:
-- Američka ambasada: Radujemo se dolasku Majkla Janga u Srbiju <https://www.politika.rs/scc/clanak/813025/americka-ambasada-radujemo-se-dolasku-majkla-janga-u-srbiju> tags=[]
-- Četvoro mrtvih u američkom napadu u Karipskom moru, troje preživelo drugi udar <https://www.politika.rs/scc/clanak/813021/cetvoro-mrtvih-u-americkom-napadu-u-karipskom-moru-troje-prezivelo-drugi-udar> tags=[]
-- Zima na severnoj Zemljinoj polulopti počinje sutra <https://www.politika.rs/scc/clanak/813018/zima-na-severnoj-zemljinoj-polulopti-pocinje-sutra> tags=[]
-- Kušner predložio preispitivanje evropskog bezbednosnog poretka <https://www.politika.rs/scc/clanak/813017/kusner-predlozio-preispitivanje-evropskog-bezbednosnog-poretka> tags=[]
-- Više od 700 volontera u Bariču, u ponedeljak počinje procena štete na kućama <https://www.politika.rs/scc/clanak/813002/vise-od-700-volontera-u-baricu-u-ponedeljak-pocinje-procena-stete-na-kucama> tags=[]
+- Dolazak na sahrane u SAD nedostižan za mnoge porodice bez političke podrške <https://www.politika.rs/scc/clanak/813179/dolazak-na-sahrane-u-sad-nedostizan-za-mnoge-porodice-bez-politicke-podrske> tags=[]
+- Predlog zabrane pet psihodelika mogao bi da ugrozi istraživanje novih lekova <https://www.politika.rs/scc/clanak/813177/predlog-zabrane-pet-psihodelika-mogao-bi-da-ugrozi-istrazivanje-novih-lekova> tags=[]
+- Lančani sudar na auto-putu Beograd-Niš, kolona duga nekoliko kilometara <https://www.politika.rs/scc/clanak/813176/lancani-sudar-na-auto-putu-beograd-nis-kolona-duga-nekoliko-kilometara> tags=[]
+- Meštani podavalskih naselja traže izmeštanje fabrike raketa <https://www.politika.rs/scc/clanak/813169/mestani-podavalskih-naselja-traze-izmestanje-fabrike-raketa> tags=[]
+- Radunović je nevin dok sud ne dokaže suprotno <https://www.politika.rs/scc/clanak/813090/radunovic-je-nevin-dok-sud-ne-dokaze-suprotno> tags=[]
 
 ### RTS
-Categories: {"svet":7,"drustvo":5,"politika":3,"region":1,"ekonomija":2,"zivot":2}
+Categories: {"hronika":5,"politika":7,"drustvo":6,"ekonomija":1,"zivot":1}
