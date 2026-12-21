@@ -1,94 +1,89 @@
 # Vesti health report
 
-Run: 2026-12-21T10:57:21.323Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-21T22:53:10.227Z  |  items: 285  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-- All checks passed. Nothing to do.
+1. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: realizovano(1), maskovo(1), obecanje(1), milioni(1), americke(1), dobili(1), akcije(1), spejseksa(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [B92] Possible ads NOT flagged: "Marathon dobija besplatnu verziju"
+3. **LOW** [RTS] 60% of stories landed in "politika": check the classifier is not over-matching.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 47 | 0.0h | 100% | 9% | 2 |
-| Nova.rs | yes | 50 | 0.0h | 100% | 0% | 0 |
-| B92 | yes | 80 | 0.1h | 95% | 4% | 0 |
-| Blic | yes | 70 | 0.1h | 100% | 3% | 0 |
-| Politika | yes | 20 | 0.0h | 100% | 10% | 0 |
-| RTS | yes | 20 | 0.0h | 100% | 0% | 0 |
+| N1 | yes | 45 | 0.1h | 100% | 11% | 1 |
+| Nova.rs | yes | 50 | 0.3h | 100% | 2% | 0 |
+| B92 | yes | 80 | 0.1h | 95% | 0% | 0 |
+| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.0h | 100% | 30% | 0 |
+| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 59] (BLOG) Inženjeri procenjuju stanje objekata u Bariču i okolini, još jedna žrtva eksplozija
-   - also (n1): Direktor Zemunske bolnice: Preminuo jedan pacijent iz Bariča, petoro na intenzivnoj nezi
-   - also (b92): Još jedna žrtva eksplozije u Bariču
-   - also (nova): Preminula još jedna žrtva eksplozije u Bariču, oglasio se direktor KBC Zemun
-   - also (rts): U KBC "Zemun" preminuo pacijent iz Bariča; na terenu inženjeri procenjuju stanje oštećenih objekata
-   - also (blic): NOVA ŽRTVA EKSPLOZIJA U BARIČU! Teško povređeni pacijent preminuo u KBC Zemun
-   - also (blic): "Ne pamtim toliki priliv pacijenata, vazdušni talas je nosio sve pred sobom": U KBC Zemun 38 povređenih iz Bariča, petoro i dalje na intenzivnoj nezi
-2. [multi, 4 outlets, score 49] Administrativni odbor konstatovao ostavku narodnog poslanika Zorana Đajića
-   - also (blic): Administrativni odbor konstatovao ostavku narodnog poslanika Zorana Đajića
-   - also (n1): Skupštinski odbor usvojio ostavku poslanika Studentske liste Zorana Đajića
-   - also (nova): Skupštinski odbor usvojio ostavku poslanika Studentske liste Zorana Đajića
-3. [multi, 4 outlets, score 45.4] Čučković: Komisije će zapisati svaki objekat u Bariču, danas javni poziv za prijavu štete
-   - also (n1): Čučković: Komisije će zapisati svaki objekat u Bariču, danas javni poziv za prijavu štete
-   - also (b92): Rok 60 dana: Objavljen javni poziv za prijavu štete nastale u Bariču
-   - also (blic): Robot na bini, AI na telefonu: Kako je jedan poziv bio dovoljan za prijavu štete, šlep i zamenski auto
-4. [multi, 4 outlets, score 44.4] Odloženo suđenje u slučaju "Generalštab"
-   - also (n1): Odloženo ročište u slučaju Generalštab zbog hapšenja Miloša Vučevića
-   - also (nova): Odloženo suđenje za "Generalštab": Advokat tražio odlaganje zbog hapšenja drugog klijenta, Miloša Vučevića
-   - also (n1): Nastavak suđenja Nikoli Selakoviću i drugima u slučaju "Generalštab"
-   - also (blic): Odloženo suđenje u slučaju "Generalštab": Advokat optuženih mora u Novi Sad zbog hapšenja Vučevića
-   - also (nova): Nastavlja se suđenje Nikoli Selakoviću u predmetu "Generalštab"
-5. [multi, 4 outlets, score 43.9] Poverenik za zaštitu ravnopravnosti osudio Dačićevu izjavu o navodnoj promeni polova deci
-   - also (rts): Kampanja za predsedničke izbore 20. decembar
-   - also (n1): Poverenik za zaštitu ravnopravnosti osudio Dačićevu izjavu o navodnoj promeni polova deci
-   - also (blic): Poverenik Antonijević izdao upozorenje zbog Dačićeve izjave o "promeni polova deci": Nedopustiva diskriminatorna retorika u izbornoj kampanji
-6. [multi, 3 outlets, score 37.4] Nastavlja se suđenje optuženima za ubistvo dvogodišnje Danke Ilić
-   - also (politika): Nastavlja se suđenje optuženima za ubistvo dvogodišnje Danke Ilić
-   - also (blic): Optuženi dovedeni sa lisicama na rukama, stigli i roditelji Danke Ilić! Nastavlja se suđenje za ubistvo devojčice (2), evo šta se do sada dešavalo na ročištima
-   - also (blic): Danas će u sudu biti pušteni snimci rekonstrukcije na kojima je Danka Ilić? Nastavlja se suđenje za ubistvo devojčice (2) iz Bora, majka pozvana da prisustvuje
-7. [multi, 3 outlets, score 36.8] Da li Vučević može da se pozove na poslanički imunitet? Evo za koja dela ne važi zaštita narodnih poslanika
-   - also (n1): Hapšenje Vučevića: Šta kaže Ustav - za koja dela se može ukinuti imunitet narodnom poslaniku?
-   - also (blic): Miloš Vučević je uhapšen, može li da se se pozove na poslanički imunitet? Vučić otkrio kakav je njegov stav
-8. [multi, 3 outlets, score 35.4] Uhapšen bivši gradonačelnik Novog Sada Miloš Vučević i još osam osumnjičenih za korupciju
-   - also (blic): Uhapšen Miloš Vučević i još osam osoba: Oglasilo se Više javno tužilaštvo u Novom Sadu
-   - also (n1): Uhapšen Miloš Vučević i još osam osoba
-9. [multi, 2 outlets, score 29] Uhapšen zbog sumnje da je prevarom oštetio Agenciju za osiguranje i finansiranje izvoza za 23,7 miliona dinara
-   - also (nova): Uhapšen zbog prevare: Falsifikovanom dokumentacijom od državne agencije pribavio više od 23 miliona dinara
-10. [multi, 2 outlets, score 28] TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije
-   - also (n1): TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije
+1. [multi, 5 outlets, score 59] Konstruktivan razgovor i predstavljanje kandidata: Sastanak Studentske liste i Studentskog pokreta o budućem mandataru
+   - also (b92): Završen sastanak poslanika Studentske liste i studenata u Metropolu VIDEO
+   - also (nova): Sastanak Studentskog pokreta i Studentske liste: Predstavljaju se kandidati koji su ušli u uži krug za izbora mandatara
+   - also (blic): Završen sastanak poslanika Studentske liste i studenata oko izbora mandatara! "Blic" ispred "Metropola": Izašli Šoškić, Bakić, Srdanović... (Foto, Video)
+   - also (blic): "Za sve koje zanima kako protiče..." Poslanik Studentske liste se oglasio tokom sastanka sa predstavnicima Studentskog pokreta na kom je ključna tema izbor mandatara
+   - also (rts): Bogoljub Karić – predstavljanje kandidata za predsedničke izbore
+   - also (rts): Studenti povukli amandman, izbor kandidata za mandatara po ranije utvrđenom modelu
+   - also (n1): Sastanak Studentskog pokreta i Studentske liste: Predstavljaju se kandidati koji su ušli u uži krug za izbora mandatara
+   - also (rts): Poslanik SL: Ako večeras ne bude dogovora Studentskog pokreta i poslanika, mandatar tek posle Nove godine
+   - also (blic): (Foto, Video) Šoškić prvi stigao, Jovo Bakić mahao reporterima, prisustvuje i Saičić! "Blic" ispred Metropola: Počeo sastanak poslanika Studentske liste i studenata, ključna tema - izbor mandatara
+2. [multi, 3 outlets, score 39] Sirene za vazdušnu opasnost u Kuvajtu zbog pretnje raketama i dronovima
+   - also (b92): Sirene odjekuju Kuvajtom: Vojska reagovala na pretnju iz vazduha
+   - also (politika): Sirene za vazdušnu opasnost oglasile se širom Kuvajta
+3. [multi, 3 outlets, score 35.5] Preporuka stručnjaka za ustavno pravo: Čupić da obavlja funkciju predsednika dok novoizabrani ne stupi na dužnost
+   - also (blic): Poznato šta se dešava nakon što Čupiću istekne rok za vršenje dužnosti predsednika Srbije: Ovo su detalji konsultacija sa sudijama
+   - also (n1): Čupić na konsultacijama sa sudijama Ustavnog suda: Koje su ingerencije v.d. predsednika
+   - also (blic): Završene konsultacije Čupića sa sudijama u vezi sa obavljanjem funkcije predsednika
+4. [multi, 3 outlets, score 33.6] Čupić ostaje v.d. predsednika Srbije i posle 27. decembra – do stupanja na dužnost novog predsednika
+   - also (nova): Šta posle 27. decembra? "Čupić da ostane v.d. predsednika republike do stupanja na dužnost novog"
+   - also (n1): Skupština Srbije: Čupić nastavlja da vrši funkciju v.d. predsednika Republike do izbora novog šefa države
+5. [multi, 3 outlets, score 33.5] Radić: "Ako je zaista GRU to uradio, Srbija bi mogla biti prinuđena na radikalan zaokret"
+   - also (nova): Radić: Ako se potvrde navodi Njujork tajmsa o Bariču, Srbija bi mogla biti pred radikalnim spoljnopolitičkim zaokretom
+   - also (n1): Radić: Ako se potvrde navodi Njujork tajmsa o Bariču, Srbija bi mogla biti pred radikalnim spoljnopolitičkim zaokretom
+6. [multi, 2 outlets, score 29] Evropa strahuje da će je Amerika izigrati
+   - also (blic): AMERIKA POSLALA MISTERIOZNI DOKUMENT BRISELU Evropa na mukama zbog Trampovog zahteva
+7. [multi, 2 outlets, score 28.4] Haos u Mostaru: Poplavljene ulice i kuće, voda blokirala magistralu VIDEO
+   - also (politika): Voda poplavila ulice i objekte u Mostaru
+8. [multi, 2 outlets, score 28.3] Savet bezbednosti UN imenovao Ketrin Polard za privremenu generalnu sekretarku
+   - also (politika): Ketrin Polard privremena generalna sekretarka UN
+9. [multi, 2 outlets, score 26.8] Ruski ministar o eksploziji u Bariču i umešanosti Moskve: "Ovo liči na isplaniranu akciju"
+   - also (blic): "Ovo liči na isplaniranu akciju!" Ruski ministar o eksploziji u Bariču i tvrdnjama o diverziji: "Odjednom su se pojavili neki stručnjaci..."
+10. [multi, 2 outlets, score 26.3] Velika radna akcija u Bariču; Hrvatska šalje stručnjake u Barič; Još jedna žrtva FOTO/VIDEO
+   - also (politika): Velika radna akcija u Bariču u organizaciji Arhiepiskopije beogradsko-karlovačke
 
 ## Details
 ### N1
-Categories: {"hronika":10,"zdravlje":1,"zivot":7,"politika":9,"drustvo":4,"svet":4,"ostalo":4,"ekonomija":5,"region":2,"kultura":1}
+Categories: {"zivot":5,"svet":16,"kultura":1,"ostalo":5,"hronika":4,"politika":9,"ekonomija":4,"sport":1}
 Flagged:
-- (sponsored) Godine prolaze, Bosch mašine za veš ostaju: Kupci ostvaruju pravo na pet godina garancije <https://n1info.rs/magazin/lifestyle/godine-prolaze-bosch-masine-za-ves-ostaju-kupci-ostvaruju-pravo-na-pet-godina-garancije/>
-- (self) Dan uživo: Kuda vode tragovi iz Bariča? <https://n1info.rs/najave-emisija/dan-uzivo-kuda-vode-tragovi-iz-barica/>
+- (betting) Sjedinjene Države na putu da uvedu zabranu klađenja na ratove <https://n1info.rs/svet/sjedinjene-drzave-zabrana-kladjenje-na-ratove/>
 Uncategorized sample:
-- Čučković: Komisije će zapisati svaki objekat u Bariču, danas javni poziv za prijavu štete <https://n1info.rs/vesti/cuckovic-komisije-ce-zapisati-svaki-objekat-u-baricu/> tags=["Vesti","prva iskra","miroslav čučković","eksplozija u bariču","barič","obrenovac"]
-- Preteći grafiti na kapiji mesdžida u Bajmoku, Islamska zajednica traži hitnu istragu <https://n1info.rs/vesti/preteci-grafiti-na-kapiji-mesdzida-u-bajmoku-islamska-zajednica-trazi-hitnu-istragu/> tags=["Vesti","bajmok","grafiti","islamska zajednica","mešihat islamske zajednice","preteći grafit"]
-- Učenici sedmog razreda u Kraljevu psu ubacili petarde u uši i teško ga povredili <https://n1info.rs/vesti/ucenici-sedmog-razreda-u-kraljevu-psu-ubacili-petarde-u-usi/> tags=["Vesti","kraljevo","životinje","osnovna škola","deca","policija"]
-- AMSS: Očekuje se pojačan saobraćaj zbog predstojećih praznika <https://n1info.rs/vesti/ocekuje-se-pojacan-saobracaj-zbog-praznika/> tags=["Vesti","gužva","gužva u saobraćaju","amss","granični prelazi","saobraćajna gužva"]
+- Kostić: Moguće je da i domaći i strani akteri pokušavaju da iskoriste period tranzicije vlasti u Srbiji <https://n1info.rs/vesti/kostic-moguce-je-da-i-domaci-i-strani-akteri-pokusavaju-da-iskoriste-period-tranzicije-vlasti-u-srbiji/> tags=["Vesti","barič","eksplozija u bariču","tragedija u bariču","ekplozija u bariču","eu"]
+- Štab za vanredne situacije GO Obrenovac demantuje navode o ukidanju vanredne situacije <https://n1info.rs/vesti/stab-za-vanredne-situacije-go-obrenovac-demantuje-navode-o-ukidanju-vanredne-situacije/> tags=["Vesti","obrenovac","opština obrenovac","go obrenovac"]
+- Banac o spasavanju životinja iz Bariča: Oko 160 pasa i mačaka smešteno u privremene domove, nečipovanje otežava pronalaženje vlasnika <https://n1info.rs/vesti/spasavanje-zivotinja-baric-160-pasa-i-macaka-privremeni-domovi-vlasnici/> tags=["Vesti","udomljavanje životinja","prva iskra","eksplozija","životinje","humanitarna pomoć"]
+- ASP upozorava na produbljivanje kadrovske krize u sudovima i traži hitno produženje ugovora <https://n1info.rs/vesti/asp-upozorava-na-produbljivanje-kadrovske-krize-u-sudovima-i-trazi-hitno-produzenje-ugovora/> tags=["Vesti","asocijacija sudijskih pomoćnika","sudijski pomoćnici","ugovori o radu","sudovi"]
+- Radić: Ako se potvrde navodi Njujork tajmsa o Bariču, Srbija bi mogla biti pred radikalnim spoljnopolitičkim zaokretom <https://n1info.rs/vesti/radic-eksplozija-baric-gru-rusija-njujork-tajms/> tags=["Vesti","aleksandar radić","rusija","prva iskra","gru","njujork tajms"]
 
 ### Nova.rs
-Categories: {"zabava":8,"hronika":11,"politika":8,"zivot":4,"drustvo":5,"ekonomija":4,"sport":4,"svet":4,"kultura":2}
+Categories: {"politika":11,"sport":19,"hronika":4,"drustvo":3,"zabava":7,"zivot":1,"ostalo":1,"ekonomija":1,"kultura":3}
+Uncategorized sample:
+- Dnevnik - Cela emisija - 20.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-20122026/> tags=["Emisije","dnevnik cela emisija"]
 
 ### B92
-Categories: {"politika":5,"sport":11,"zivot":19,"hronika":6,"ekonomija":11,"tehnologija":3,"svet":9,"ostalo":3,"region":2,"zdravlje":5,"zabava":2,"drustvo":2,"kultura":2}
-Uncategorized sample:
-- Another victim of the Barič explosion dies <https://www.b92.net/english/society/295395/another-patient-injured-in-baric-dies-at-kbc-zemun/vest> tags=["Najnovije"]
-- Najbolji trik za čišćenje ogledala – uklanja sve mrlje i dlačice od krpe <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/295373/najbolji-trik-za-ciscenje-ogledala/vest> tags=[]
-- Dženifer Garner progovorila o problemima sa kojima se majke suočavaju <https://superzena.b92.net/dom-i-porodica/roditeljstvo/295328/dzenifer-garner-o-zdravlju-majki-i-problemima-nakon-porodjaja/vest> tags=[]
+Categories: {"svet":10,"sport":14,"zivot":20,"region":1,"politika":5,"hronika":6,"drustvo":2,"tehnologija":2,"ekonomija":10,"zdravlje":4,"zabava":3,"kultura":3}
 
 ### Blic
-Categories: {"hronika":13,"zabava":11,"ekonomija":14,"politika":9,"zivot":12,"svet":4,"kultura":2,"drustvo":3,"ostalo":2}
-Uncategorized sample:
-- All-inclusive bez kompromisa: Kako Park Hyatt menja pravila luksuza <https://www.blic.rs/good-life/hedonizam/park-hyatt-riviera-maya-podize-luksuzni-all-inclusive-na-novi-nivo/wym4cpr> tags=[]
-- Farmaceut osvojio luksuzno imanje vredno četiri miliona funti. Nije imao vremena da preuzme nagradu jer je radio <https://www.blic.rs/good-life/enterijer-i-dizajn/farmaceut-iz-londona-osvojio-luksuzno-imanje-od-4-miliona-funti/pc6btwh> tags=[]
+Categories: {"zabava":29,"politika":16,"hronika":4,"zivot":10,"svet":3,"ekonomija":2,"drustvo":6}
 
 ### Politika
-Categories: {"politika":3,"svet":6,"drustvo":2,"sport":2,"ekonomija":1,"ostalo":2,"hronika":4}
+Categories: {"svet":7,"ostalo":6,"hronika":2,"politika":2,"region":1,"sport":2}
 Uncategorized sample:
-- Počeo sastanak srpsko-ruskog komiteta u Beogradu, odata pošta stradalima u Bariču <https://www.politika.rs/scc/clanak/813275/poceo-sastanak-srpsko-ruskog-komiteta-u-beogradu-odata-posta-stradalima-u-baricu> tags=[]
-- Milivojević: SAD žele da kroz saradnju sa Srbijom ojačaju svoj uticaj u regionu <https://www.politika.rs/scc/clanak/813294/milivojevic-sad-zele-da-kroz-saradnju-sa-srbijom-ojacaju-svoj-uticaj-u-regionu> tags=[]
+- Realizovano Maskovo obećanje: milioni američke dece dobili akcije „SpejsEksa” <https://www.politika.rs/scc/clanak/813517/realizovano-maskovo-obecanje-milioni-americke-dece-dobili-akcije-spejseksa> tags=[]
+- Baucal: Nikome funkcija nije na prvom mestu <https://www.politika.rs/scc/clanak/813516/baucal-nikome-funkcija-nije-na-prvom-mestu> tags=[]
+- Sirene za vazdušnu opasnost oglasile se širom Kuvajta <https://www.politika.rs/scc/clanak/813514/sirene-za-vazdusnu-opasnost-oglasile-se-sirom-kuvajta> tags=[]
+- Opasna dečja igra na krovu tramvaja <https://www.politika.rs/scc/clanak/813511/opasna-decja-igra-na-krovu-tramvaja> tags=[]
+- Velika radna akcija u Bariču u organizaciji Arhiepiskopije beogradsko-karlovačke <https://www.politika.rs/scc/clanak/813509/velika-radna-akcija-u-baricu-u-organizaciji-arhiepiskopije-beogradsko-karlovacke> tags=[]
+- Ketrin Polard privremena generalna sekretarka UN <https://www.politika.rs/scc/clanak/813507/ketrin-polard-privremena-generalna-sekretarka-un> tags=[]
 
 ### RTS
-Categories: {"ekonomija":4,"hronika":4,"drustvo":6,"region":2,"politika":2,"zivot":1,"svet":1}
+Categories: {"svet":3,"politika":12,"drustvo":2,"ekonomija":1,"zivot":1,"hronika":1}
