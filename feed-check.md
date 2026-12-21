@@ -1,90 +1,87 @@
 # Feed check
 
-Run: 2026-12-20T19:51:13.872Z
+Run: 2026-12-21T10:56:44.937Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
 | N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 2 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +82) | 76 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +81) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"svet":11,"zivot":6,"hronika":5,"ostalo":4,"politika":11,"region":2,"ekonomija":3,"drustvo":2,"kultura":3}
-- [svet] Policijski foto-robot izazvao salve smeha na internetu: Sama će se javiti da se žali
-- [zivot] Uloga iz 1994. koju je Džodi Foster godinama želela ponovo da odigra
-- [hronika] (BLOG) Moguće još četiri žrtve tragedije u Bariču, inostrani timovi civilne zaštite na terenu
-- [ostalo] Dnevnik u 19 (20.12.2026)
-- [ostalo] Kantrimen za N1 posle pisanja NYT: U članku nisu predstavljeni dokazi, već samo zaključak
-- [politika] Vujović u KIDA Show: Pogledajte ko je bio uz studente, a ko uz bivši režim
-  - flagged (self): Novi dan: Politička budućnost Srbije https://n1info.rs/najave-emisija/novi-dan-politicka-buducnost-srbije/
-  - flagged (self): N1 Studio Live: Internacionalizacija istrage https://n1info.rs/najave-emisija/n1-studio-live-internacionalizacija-istrage/
+Categories: {"hronika":10,"zdravlje":1,"zivot":7,"politika":9,"drustvo":4,"svet":4,"ostalo":4,"ekonomija":5,"region":2,"kultura":1}
+- [hronika] (BLOG) Inženjeri procenjuju stanje objekata u Bariču i okolini, još jedna žrtva eksplozija
+- [zdravlje] Direktor Zemunske bolnice: Preminuo jedan pacijent iz Bariča, petoro na intenzivnoj nezi
+- [zivot] Preminuo Lens Henriksen, zvezda filma "Osmi putnik" i serije "Milenijum"
+- [politika] Skupštinski odbor usvojio ostavku poslanika Studentske liste Zorana Đajića
+- [drustvo] Francuska škola pred iseljenjem: Roditelji protestuju, 500 učenika moglo bi da ostane bez učionica
+- [politika] Stranke o hapšenju Vučevića: To je samo početak
+  - flagged (sponsored): Godine prolaze, Bosch mašine za veš ostaju: Kupci ostvaruju pravo na pet godina garancije https://n1info.rs/magazin/lifestyle/godine-prolaze-bosch-masine-za-ves-ostaju-kupci-ostvaruju-pravo-na-pet-godina-garancije/
+  - flagged (self): Dan uživo: Kuda vode tragovi iz Bariča? https://n1info.rs/najave-emisija/dan-uzivo-kuda-vode-tragovi-iz-barica/
 
 Uncategorized sample (for tuning):
-- Dnevnik u 19 (20.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-20122026/ | tags: ["Dnevnik","dnevnik","dnevnik u 19","dnevnik n1","video"]
-- Kantrimen za N1 posle pisanja NYT: U članku nisu predstavljeni dokazi, već samo zaključak | https://n1info.rs/vesti/kantrimen-za-n1-posle-pisanja-nyt-u-clanku-nisu-predstavljeni-dokazi-vec-samo-zakljucak/ | tags: ["Vesti","sad","eksplozija u bariču","barič","rusija","njujork tajms"]
-- Novi dan: Politička budućnost Srbije | https://n1info.rs/najave-emisija/novi-dan-politicka-buducnost-srbije/ | tags: ["Najave emisija","novi dan"]
-- N1 Studio Live: Internacionalizacija istrage | https://n1info.rs/najave-emisija/n1-studio-live-internacionalizacija-istrage/ | tags: ["Najave emisija"]
+- Čučković: Komisije će zapisati svaki objekat u Bariču, danas javni poziv za prijavu štete | https://n1info.rs/vesti/cuckovic-komisije-ce-zapisati-svaki-objekat-u-baricu/ | tags: ["Vesti","prva iskra","miroslav čučković","eksplozija u bariču","barič","obrenovac"]
+- Preteći grafiti na kapiji mesdžida u Bajmoku, Islamska zajednica traži hitnu istragu | https://n1info.rs/vesti/preteci-grafiti-na-kapiji-mesdzida-u-bajmoku-islamska-zajednica-trazi-hitnu-istragu/ | tags: ["Vesti","bajmok","grafiti","islamska zajednica","mešihat islamske zajednice","preteći grafit"]
+- Učenici sedmog razreda u Kraljevu psu ubacili petarde u uši i teško ga povredili | https://n1info.rs/vesti/ucenici-sedmog-razreda-u-kraljevu-psu-ubacili-petarde-u-usi/ | tags: ["Vesti","kraljevo","životinje","osnovna škola","deca","policija"]
+- AMSS: Očekuje se pojačan saobraćaj zbog predstojećih praznika | https://n1info.rs/vesti/ocekuje-se-pojacan-saobracaj-zbog-praznika/ | tags: ["Vesti","gužva","gužva u saobraćaju","amss","granični prelazi","saobraćajna gužva"]
 
 ## Nova.rs
-Categories: {"politika":7,"sport":14,"hronika":5,"zabava":4,"drustvo":4,"svet":11,"ekonomija":3,"zivot":2}
-- [politika] Češki analitičari: Srbija ne bi mogla da zbog Bariča odmah okrene leđa Rusiji
-- [sport] Partizan vodi, Mega se ne predaje
-- [sport] Navijači Dinama brutalno zbog Srba isprozivali „Torcidu“, haos u Hrvatskoj zbog „delija“
-- [hronika] Bivši američki zvaničnik o eksploziji u Bariču: Istraga bi mogla da traje godinama, ruske službe imale olakšan posao u Srbiji
-- [politika] "Zašto sam napustio Skupštinu i šta mislim nakon svega": Prvi intervju Zorana Đajića posle ostavke na mesto poslanika
-- [hronika] Bivši potpukovnik pravne službe Vojske Srbije objašnjava zašto direktor VBA Đuro Jovanić i komandant "Kobri" nisu mogli biti penzionisani
+Categories: {"hronika":11,"politika":8,"zivot":4,"drustvo":6,"ekonomija":4,"zabava":7,"sport":4,"svet":4,"kultura":2}
+- [hronika] Preko Apotekarske ustanove "Ignjatović" nabavili 631.200 psihoaktivnih tableta, pa ih prodavali: Uhapše šest osoba, jedna u bekstvu
+- [politika] TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije
+- [zivot] Koji se automobili najviše kradu u Evropi? Ovi podaci će vas možda iznenaditi
+- [politika] Skupštinski odbor usvojio ostavku poslanika Studentske liste Zorana Đajića
+- [drustvo] "Trenutno na Sajmu 370 meštana Bariča, zabrabnjen ulazak u crvenu zonu zbog istrage"
+- [hronika] Preminula još jedna žrtva eksplozije u Bariču, oglasio se direktor KBC Zemun
 
 ## B92
-Categories: {"ekonomija":8,"sport":15,"region":1,"zivot":18,"politika":2,"hronika":7,"zdravlje":3,"zabava":2,"kultura":4,"drustvo":8,"ostalo":3,"svet":6,"tehnologija":3}
-- [ekonomija] Balkanske nekretnine: Samo u Beogradu teže do stana nego u Budvi, na trećem mestu iznenađenje
-- [sport] Partizan održava veliku prednost
-- [region] Ministar podneo neopozivu ostavku
-- [zivot] Glumica progovorila o neprijatnom iskustvu u Holivudu: "Nisam smela da pokažem nadlaktice"
-- [zivot] Rimac završio proizvodnju Nevere: Umesto 190, napravljen samo 71 primerak
-- [sport] Gudelj se radovao u LaLigi posle 50 dana
+Categories: {"politika":5,"sport":11,"zivot":19,"hronika":6,"ekonomija":11,"tehnologija":3,"svet":9,"ostalo":3,"region":2,"zdravlje":5,"zabava":2,"drustvo":2,"kultura":2}
+- [politika] Administrativni odbor konstatovao ostavku narodnog poslanika Zorana Đajića
+- [sport] Fudbal pred zimski san: Lacio sanja titulu, Bajern juri lidera, Barselona nezaustavljiva!
+- [zivot] Jedan detalj menja sve: Samo ovako će debeli džemperi izgledati elegantno i ženstveno FOTO
+- [hronika] Gotovo 200 kuća uništeno u Bariču; Crvena zona i dalje opasna; Preminuo još jedan povređeni FOTO/VIDEO
+- [ekonomija] Eks-ju država proglašena ekonomski najuspešnijom: Začelje liste iznenađuje
+- [zivot] Ovaj austrijski gradić je najbolje posetiti za vreme adventa: Mnogi nisu čuli za njega FOTO
 
 Uncategorized sample (for tuning):
-- "Ne" znači "ne" – čak i kada smo u braku | https://superzena.b92.net/superstav/jana/294875/bracne-duznosti-ne-znaci-ne-cak-i-kada-smo-u-braku/vest | tags: []
-- Džesika Alba otkrila trik za mladolik izgled: Potreban vam je samo jedan proizvod | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/295181/bjuti-trik-dzesike-albe-za-mladolik-izgled-treba-vam-samo-korektor/vest | tags: []
-- Tri jednostavna načina kako da pomognete detetu koje se oseća usamljeno | https://superzena.b92.net/dom-i-porodica/roditeljstvo/295162/kako-pomoci-detetu-koje-se-oseca-usamljeno/vest | tags: []
+- Another victim of the Barič explosion dies | https://www.b92.net/english/society/295395/another-patient-injured-in-baric-dies-at-kbc-zemun/vest | tags: ["Najnovije"]
+- Najbolji trik za čišćenje ogledala – uklanja sve mrlje i dlačice od krpe | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/295373/najbolji-trik-za-ciscenje-ogledala/vest | tags: []
+- Dženifer Garner progovorila o problemima sa kojima se majke suočavaju | https://superzena.b92.net/dom-i-porodica/roditeljstvo/295328/dzenifer-garner-o-zdravlju-majki-i-problemima-nakon-porodjaja/vest | tags: []
 
 ## Blic
-Categories: {"zabava":13,"zivot":13,"svet":6,"hronika":11,"zdravlje":1,"politika":14,"ekonomija":6,"drustvo":3,"ostalo":1,"kultura":2}
-- [zabava] Najlepše dekorisana kuća u celom Novom Sadu! Udovica Đorđa Balaševića pokazala nestvarne prizore iz doma i dvorišta: Jelka usred imanja ne može biti veća (FOTO
-- [zivot] ŠOK PROGNOZA ZA DOČEK 2027! Čubrilo otkrio šta nas čeka u novogodišnjoj noći: Tačno OVOG DATUMA sledi vremenski preokret
-- [zabava] "GUBE SE PRAVE VREDNOSTI U OVOJ DRŽAVI" Sin Dragane Mirković je dugo razočaran okruženjem, a evo da li bi se selio: "Žene se ugledaju na influenserke", ne može da podnese stanje u Austriji
-- [svet] "Oni nas muče, imamo problema!" Hitno se oglasio Zelenski, otkrio najnovije detalje stravičnih napada (Video)
-- [hronika] (Video) Niz smrskanih automobila kod Ikee! Lančani sudar na auto-putu kod Beograda: Kolone kilometarske, stvaraju se velike gužve
-- [zdravlje] Bol u plućima: Njegov izvor može biti sa skroz drugog mesta
+Categories: {"hronika":13,"zabava":11,"ekonomija":14,"politika":9,"zivot":12,"svet":4,"kultura":2,"drustvo":3,"ostalo":2}
+- [hronika] Ministar pod istragom zbog mita od 600.000 evra, afera trese Crnu Goru: "Ja bih najradije da mi ostanu stanovi"
+- [zabava] KAKAV BLAM! Anđela Đuričić nije umela da izračuna koliko je 5+5×2! Dva puta dala pogrešan odgovor: "Izvini, izvini, je l' mogu opet? Deset"
+- [ekonomija] Srbija od 1. januara bez novog budžeta, prvi put posle 20 godina: Evo šta to znači za građane i šta država neće smeti da radi
+- [politika] Administrativni odbor konstatovao ostavku narodnog poslanika Zorana Đajića
+- [zivot] AMC TV zimski filmski maraton "Priče koje ostavljaju trag"
+- [zabava] (FOTO) Jovana Jeremić provocira u studiju Pinka, u čarapama i sandalama - pokazala zategnute noge: "Da li biste voleli da vas sačeka ovakav novogodišnji paketić ispod jelke?"
 
 Uncategorized sample (for tuning):
-- Od demonske koze do strašila koje jede ljudsko meso: Devet najstrašnijih bića iz zimskog narodnog predanja | https://www.blic.rs/bbc/od-demonske-koze-do-strasila-koje-jede-ljudsko-meso-devet-najstrasnijih-bica-iz/6hq7pxr | tags: []
+- All-inclusive bez kompromisa: Kako Park Hyatt menja pravila luksuza | https://www.blic.rs/good-life/hedonizam/park-hyatt-riviera-maya-podize-luksuzni-all-inclusive-na-novi-nivo/wym4cpr | tags: []
+- Farmaceut osvojio luksuzno imanje vredno četiri miliona funti. Nije imao vremena da preuzme nagradu jer je radio | https://www.blic.rs/good-life/enterijer-i-dizajn/farmaceut-iz-londona-osvojio-luksuzno-imanje-od-4-miliona-funti/pc6btwh | tags: []
 
 ## Politika
-Categories: {"ostalo":6,"ekonomija":2,"hronika":3,"sport":5,"svet":3,"drustvo":1}
-- [ostalo] Dolazak na sahrane u SAD nedostižan za mnoge porodice bez političke podrške
-- [ekonomija] Srbija u vrhu regiona po privrednom rastu
-- [ostalo] Predlog zabrane pet psihodelika mogao bi da ugrozi istraživanje novih lekova
-- [ostalo] Lančani sudar na auto-putu Beograd-Niš, kolona duga nekoliko kilometara
-- [ekonomija] Jemenski Huti pogodili saudijsku gasnu kompaniju u napadu dronom
-- [hronika] Jedna osoba poginula u saobraćajnoj nesreći na Glasinačkom polju
+Categories: {"svet":6,"politika":3,"drustvo":2,"sport":2,"ekonomija":1,"ostalo":2,"hronika":4}
+- [svet] El Sisi i novi izraelski premijer Ajzenkot razgovarali o Gazi
+- [politika] Glamočić: Kokanović zabranio moj dolazak na sednicu Odbora za poljoprivredu
+- [svet] Nevreme u Italiji, zatvorene škole
+- [drustvo] Porodice sa decom iz Bariča dobijaju novi dom na Avali, obezbeđeni i škola i vrtići
+- [svet] Baro nakratko ušao u Pojas Gaze, prvi put od početka rata 2023. godine
+- [sport] Mali Aradac ponovo zasenio velike centre
 
 Uncategorized sample (for tuning):
-- Dolazak na sahrane u SAD nedostižan za mnoge porodice bez političke podrške | https://www.politika.rs/scc/clanak/813179/dolazak-na-sahrane-u-sad-nedostizan-za-mnoge-porodice-bez-politicke-podrske | tags: []
-- Predlog zabrane pet psihodelika mogao bi da ugrozi istraživanje novih lekova | https://www.politika.rs/scc/clanak/813177/predlog-zabrane-pet-psihodelika-mogao-bi-da-ugrozi-istrazivanje-novih-lekova | tags: []
-- Lančani sudar na auto-putu Beograd-Niš, kolona duga nekoliko kilometara | https://www.politika.rs/scc/clanak/813176/lancani-sudar-na-auto-putu-beograd-nis-kolona-duga-nekoliko-kilometara | tags: []
-- Meštani podavalskih naselja traže izmeštanje fabrike raketa | https://www.politika.rs/scc/clanak/813169/mestani-podavalskih-naselja-traze-izmestanje-fabrike-raketa | tags: []
-- Radunović je nevin dok sud ne dokaže suprotno | https://www.politika.rs/scc/clanak/813090/radunovic-je-nevin-dok-sud-ne-dokaze-suprotno | tags: []
-- Zrnca mudrosti sa idvorskih pašnjaka | https://www.politika.rs/scc/clanak/812981/zrnca-mudrosti-sa-idvorskih-pasnjaka | tags: []
+- Počeo sastanak srpsko-ruskog komiteta u Beogradu, odata pošta stradalima u Bariču | https://www.politika.rs/scc/clanak/813275/poceo-sastanak-srpsko-ruskog-komiteta-u-beogradu-odata-posta-stradalima-u-baricu | tags: []
+- Milivojević: SAD žele da kroz saradnju sa Srbijom ojačaju svoj uticaj u regionu | https://www.politika.rs/scc/clanak/813294/milivojevic-sad-zele-da-kroz-saradnju-sa-srbijom-ojacaju-svoj-uticaj-u-regionu | tags: []
 
 ## RTS
-Categories: {"hronika":5,"politika":7,"drustvo":6,"ekonomija":1,"zivot":1}
-- [hronika] Lančani sudar na auto-putu, jedna osoba povređena
-- [politika] Čupić u Novom Pazaru – susreti sa mitropolitom Teodosijem, muftijom Dudićem i novopazarskim studentima
-- [politika] Kampanja za predsedničke izbore 20. decembar
-- [drustvo] Humanost u pokretu – Nišlije pešačile, Piroćanci i Kruševljani trčali za Barič
-- [ekonomija] Slučaj "Telekom" – državni gigant na ivici provalije duboke 5 milijardi evra
-- [drustvo] Protest meštana podavalskih naselja, traže izmeštanje fabrike raketa "Ede pro"
+Categories: {"ekonomija":4,"hronika":4,"drustvo":6,"region":2,"politika":2,"zivot":1,"svet":1}
+- [ekonomija] Poskupljenja prete da pojedu rast plata i penzija – šta nas čeka u 2027. godini
+- [hronika] Uhapšen zbog sumnje da je prevarom oštetio Agenciju za osiguranje i finansiranje izvoza za 23,7 miliona dinara
+- [drustvo] U KBC "Zemun" preminuo pacijent iz Bariča; na terenu inženjeri procenjuju stanje oštećenih objekata
+- [region] Pupovac za RTS: Spor oko spomen-parka porodici Zec pokazao koliko je antisrpska retorika prisutna u Hrvatskoj
+- [hronika] Uhapšen bivši gradonačelnik Novog Sada Miloš Vučević i još osam osumnjičenih za korupciju
+- [drustvo] Evrodžast, FBI i britanski stručnjaci u istrazi u Bariču - ko je odgovoran za tragediju
