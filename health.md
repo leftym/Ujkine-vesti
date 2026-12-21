@@ -1,6 +1,6 @@
 # Vesti health report
 
-Run: 2026-12-20T19:51:41.426Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-21T10:57:21.323Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
 - All checks passed. Nothing to do.
@@ -8,94 +8,87 @@ Run: 2026-12-20T19:51:41.426Z  |  items: 287  |  front-page clusters: 10 (10 mul
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 47 | 0.1h | 100% | 9% | 2 |
+| N1 | yes | 47 | 0.0h | 100% | 9% | 2 |
 | Nova.rs | yes | 50 | 0.0h | 100% | 0% | 0 |
 | B92 | yes | 80 | 0.1h | 95% | 4% | 0 |
-| Blic | yes | 70 | 0.4h | 100% | 1% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 25% | 0 |
-| RTS | yes | 20 | 0.2h | 100% | 0% | 0 |
+| Blic | yes | 70 | 0.1h | 100% | 3% | 0 |
+| Politika | yes | 20 | 0.0h | 100% | 10% | 0 |
+| RTS | yes | 20 | 0.0h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 55.4] Protest meštana podavalskih naselja, traže izmeštanje fabrike raketa "Ede pro"
-   - also (rts): Protest meštana podavalskih naselja, traže izmeštanje fabrike raketa "Ede pro"
-   - also (politika): Meštani podavalskih naselja traže izmeštanje fabrike raketa
-   - also (n1): Protest meštana Zuca, Leštana i okolnih podavalskih naselja: Traže hitno i potpuno izmeštanje fabrike raketa
-   - also (nova): Meštani Leštana i podavalskih naselja protestovali, traže izmeštanje fabrike raketa „Ede pro“
-2. [multi, 5 outlets, score 53.5] Skupština Beograda usvojila rebalans budžeta za ovu i budžet za 2027. godinu, Ljubiša Ristić više nije na čelu Ateljea 212
-   - also (blic): Završena sednica Skupštine grada, usvojen rebalans i budžet Grada za 2027. godinu
-   - also (nova): UŽIVO Skupština Beograda usvojila rebalans budžeta za 2026. i budžet za 2027: Većina u Skupštini odbila da raspravlja o hitnim merama pomoći građanima Bariča
-   - also (n1): Skupština grada usvojila četvrti rebalans budžeta za 2026. i budžet za 2027. godinu
-   - also (n1): Smenjen Ljubiša Ristić sa mesta v.d. direktora Ateljea 212, imenovana nova v.d.
-   - also (nova): Skupština Beograda razrešila Ljubišu Ristića dužnosti v.d. direktora Ateljea 212: Imenovani i ostali direktori na period od pola godine
-   - also (b92): Ljubiša Ristić razrešen dužnosti u Ateljeu 212, ponovo direktor KPGT
-   - also (b92): Skupština grada: Usvojen rebalans budžeta za ovu i budžet za 2027.
-3. [multi, 4 outlets, score 49] Lančani sudar na auto-putu, jedna osoba povređena
-   - also (b92): Opšti kolaps na auto-putu: Lančani sudar u Beogradu; Kolona duga nekoliko kilometara FOTO
-   - also (blic): (Video) Niz smrskanih automobila kod Ikee! Lančani sudar na auto-putu kod Beograda: Kolone kilometarske, stvaraju se velike gužve
-   - also (politika): Lančani sudar na auto-putu Beograd-Niš, kolona duga nekoliko kilometara
-   - also (b92): Opšti kolaps na auto-putu: Lančani sudar u Beogradu; Kolona duga nekoliko kilometara FOTO
-4. [multi, 4 outlets, score 49] Ministar podneo neopozivu ostavku
-   - also (n1): Crnogorski ministar Slaven Radunović podneo ostavku, negirao krivicu za korupciju
-   - also (nova): Radunović podneo neopozivu ostavku na mesto ministra nakon hapšenja: Negirao krivicu za korupciju
-   - also (blic): Uhapšeni crnogorski ministar Slaven Radunović pred sudijom podneo ostavku: Oglasio se njegov advokat, traži puštanje iz pritvora zbog zdravstvenog stanja
-   - also (nova): Mandić se oglasio o uhapšenom ministru: On mi je prijatelj
-5. [multi, 4 outlets, score 43.9] Čupić u Novom Pazaru – susreti sa mitropolitom Teodosijem, muftijom Dudićem i novopazarskim studentima
-   - also (nova): FOTO Čupić u Novom Pazaru posetio crkvu i džamiju, razgovarao sa muftijom Dudićem
-   - also (n1): (VIDEO) Čupić u Novom Pazaru prisustvovao prazničnoj liturgiji povodom Detinjaca i posetio džamiju Altun-alem
-   - also (blic): Čupić posle liturgije posetio i Altun-alem džamiju: Sastao se sa muftijom Dudićem, pa razgovarao sa studentima u Novom Pazaru
-   - also (nova): Čupić i Teodosije na liturgiji
-   - also (blic): (Video) Aleksandar Čupić na liturgiji u Novom Pazaru: Zapevao sa pojcima na Detinjce
-6. [multi, 3 outlets, score 35.9] Francuska prvak Evrope u rukometu: Osveta Nemačkoj za poraz u grupi i zlato posle velike drame
-   - also (politika): Rukometašice Francuske savladale Nemačku i drugi put u istoriji osvojile EP
-   - also (b92): Dominacija – Francuskinje nove vladarke Evrope
-7. [multi, 3 outlets, score 35.2] Rusija je ipak umešana? Blumberg izneo šok tvrdnju: "Fabrika u Bariču na listi potencijalnih meta"
-   - also (n1): Blumberg: Fabrika "Prva iskra" u Bariču bila na spisku potencijalnih meta Rusije
-   - also (nova): Blumberg: Fabrika eksploziva u Bariču bila na spisku potencijalnih meta ruske obaveštajne službe
-8. [multi, 3 outlets, score 33.6] Studentski pokret: Radne akcije u Bariču nakon stručnih pregleda, bezbednost na prvom mestu
-   - also (nova): Studenti najavili radne akcije u Bariču: Traže da se pre početka ispuni važan uslov zbog bezbednosti
-   - also (blic): "Prvo mora da se utvrdi bezbednost objekata", Studenti traže odlaganje radnih akcija u Bariču: "Posledice eksplozija ne moraju biti vidljive golim okom"
-9. [multi, 2 outlets, score 28.4] ŠOK PROGNOZA ZA DOČEK 2027! Čubrilo otkrio šta nas čeka u novogodišnjoj noći: Tačno OVOG DATUMA sledi vremenski preokret
-   - also (rts): Vremenska prognoza 21. decembar 2026.
-10. [multi, 2 outlets, score 28.4] Kampanja za predsedničke izbore 20. decembar
-   - also (rts): Čupić zakazao konsultacije sa pravnicima o obavljanju funkcije predsednika posle 27. decembra
-   - also (blic): Za predsedničke izbore u Srbiji u Švajcarskoj odobreno otvaranje pet biračkih mesta
-   - also (blic): Ko će obavljati funkciju predsednika Srbije posle 27. decembra? Čupić za sutra zakazao konsultacije, rok od 3 meseca ističe
+1. [multi, 5 outlets, score 59] (BLOG) Inženjeri procenjuju stanje objekata u Bariču i okolini, još jedna žrtva eksplozija
+   - also (n1): Direktor Zemunske bolnice: Preminuo jedan pacijent iz Bariča, petoro na intenzivnoj nezi
+   - also (b92): Još jedna žrtva eksplozije u Bariču
+   - also (nova): Preminula još jedna žrtva eksplozije u Bariču, oglasio se direktor KBC Zemun
+   - also (rts): U KBC "Zemun" preminuo pacijent iz Bariča; na terenu inženjeri procenjuju stanje oštećenih objekata
+   - also (blic): NOVA ŽRTVA EKSPLOZIJA U BARIČU! Teško povređeni pacijent preminuo u KBC Zemun
+   - also (blic): "Ne pamtim toliki priliv pacijenata, vazdušni talas je nosio sve pred sobom": U KBC Zemun 38 povređenih iz Bariča, petoro i dalje na intenzivnoj nezi
+2. [multi, 4 outlets, score 49] Administrativni odbor konstatovao ostavku narodnog poslanika Zorana Đajića
+   - also (blic): Administrativni odbor konstatovao ostavku narodnog poslanika Zorana Đajića
+   - also (n1): Skupštinski odbor usvojio ostavku poslanika Studentske liste Zorana Đajića
+   - also (nova): Skupštinski odbor usvojio ostavku poslanika Studentske liste Zorana Đajića
+3. [multi, 4 outlets, score 45.4] Čučković: Komisije će zapisati svaki objekat u Bariču, danas javni poziv za prijavu štete
+   - also (n1): Čučković: Komisije će zapisati svaki objekat u Bariču, danas javni poziv za prijavu štete
+   - also (b92): Rok 60 dana: Objavljen javni poziv za prijavu štete nastale u Bariču
+   - also (blic): Robot na bini, AI na telefonu: Kako je jedan poziv bio dovoljan za prijavu štete, šlep i zamenski auto
+4. [multi, 4 outlets, score 44.4] Odloženo suđenje u slučaju "Generalštab"
+   - also (n1): Odloženo ročište u slučaju Generalštab zbog hapšenja Miloša Vučevića
+   - also (nova): Odloženo suđenje za "Generalštab": Advokat tražio odlaganje zbog hapšenja drugog klijenta, Miloša Vučevića
+   - also (n1): Nastavak suđenja Nikoli Selakoviću i drugima u slučaju "Generalštab"
+   - also (blic): Odloženo suđenje u slučaju "Generalštab": Advokat optuženih mora u Novi Sad zbog hapšenja Vučevića
+   - also (nova): Nastavlja se suđenje Nikoli Selakoviću u predmetu "Generalštab"
+5. [multi, 4 outlets, score 43.9] Poverenik za zaštitu ravnopravnosti osudio Dačićevu izjavu o navodnoj promeni polova deci
+   - also (rts): Kampanja za predsedničke izbore 20. decembar
+   - also (n1): Poverenik za zaštitu ravnopravnosti osudio Dačićevu izjavu o navodnoj promeni polova deci
+   - also (blic): Poverenik Antonijević izdao upozorenje zbog Dačićeve izjave o "promeni polova deci": Nedopustiva diskriminatorna retorika u izbornoj kampanji
+6. [multi, 3 outlets, score 37.4] Nastavlja se suđenje optuženima za ubistvo dvogodišnje Danke Ilić
+   - also (politika): Nastavlja se suđenje optuženima za ubistvo dvogodišnje Danke Ilić
+   - also (blic): Optuženi dovedeni sa lisicama na rukama, stigli i roditelji Danke Ilić! Nastavlja se suđenje za ubistvo devojčice (2), evo šta se do sada dešavalo na ročištima
+   - also (blic): Danas će u sudu biti pušteni snimci rekonstrukcije na kojima je Danka Ilić? Nastavlja se suđenje za ubistvo devojčice (2) iz Bora, majka pozvana da prisustvuje
+7. [multi, 3 outlets, score 36.8] Da li Vučević može da se pozove na poslanički imunitet? Evo za koja dela ne važi zaštita narodnih poslanika
+   - also (n1): Hapšenje Vučevića: Šta kaže Ustav - za koja dela se može ukinuti imunitet narodnom poslaniku?
+   - also (blic): Miloš Vučević je uhapšen, može li da se se pozove na poslanički imunitet? Vučić otkrio kakav je njegov stav
+8. [multi, 3 outlets, score 35.4] Uhapšen bivši gradonačelnik Novog Sada Miloš Vučević i još osam osumnjičenih za korupciju
+   - also (blic): Uhapšen Miloš Vučević i još osam osoba: Oglasilo se Više javno tužilaštvo u Novom Sadu
+   - also (n1): Uhapšen Miloš Vučević i još osam osoba
+9. [multi, 2 outlets, score 29] Uhapšen zbog sumnje da je prevarom oštetio Agenciju za osiguranje i finansiranje izvoza za 23,7 miliona dinara
+   - also (nova): Uhapšen zbog prevare: Falsifikovanom dokumentacijom od državne agencije pribavio više od 23 miliona dinara
+10. [multi, 2 outlets, score 28] TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije
+   - also (n1): TAZ: Nova vlast u Srbiji moraće da bira između Moskve i Evropske unije
 
 ## Details
 ### N1
-Categories: {"svet":11,"zivot":6,"hronika":5,"ostalo":4,"politika":11,"region":2,"ekonomija":3,"drustvo":2,"kultura":3}
+Categories: {"hronika":10,"zdravlje":1,"zivot":7,"politika":9,"drustvo":4,"svet":4,"ostalo":4,"ekonomija":5,"region":2,"kultura":1}
 Flagged:
-- (self) Novi dan: Politička budućnost Srbije <https://n1info.rs/najave-emisija/novi-dan-politicka-buducnost-srbije/>
-- (self) N1 Studio Live: Internacionalizacija istrage <https://n1info.rs/najave-emisija/n1-studio-live-internacionalizacija-istrage/>
+- (sponsored) Godine prolaze, Bosch mašine za veš ostaju: Kupci ostvaruju pravo na pet godina garancije <https://n1info.rs/magazin/lifestyle/godine-prolaze-bosch-masine-za-ves-ostaju-kupci-ostvaruju-pravo-na-pet-godina-garancije/>
+- (self) Dan uživo: Kuda vode tragovi iz Bariča? <https://n1info.rs/najave-emisija/dan-uzivo-kuda-vode-tragovi-iz-barica/>
 Uncategorized sample:
-- Dnevnik u 19 (20.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-20122026/> tags=["Dnevnik","dnevnik","dnevnik u 19","dnevnik n1","video"]
-- Kantrimen za N1 posle pisanja NYT: U članku nisu predstavljeni dokazi, već samo zaključak <https://n1info.rs/vesti/kantrimen-za-n1-posle-pisanja-nyt-u-clanku-nisu-predstavljeni-dokazi-vec-samo-zakljucak/> tags=["Vesti","sad","eksplozija u bariču","barič","rusija","njujork tajms"]
-- Novi dan: Politička budućnost Srbije <https://n1info.rs/najave-emisija/novi-dan-politicka-buducnost-srbije/> tags=["Najave emisija","novi dan"]
-- N1 Studio Live: Internacionalizacija istrage <https://n1info.rs/najave-emisija/n1-studio-live-internacionalizacija-istrage/> tags=["Najave emisija"]
+- Čučković: Komisije će zapisati svaki objekat u Bariču, danas javni poziv za prijavu štete <https://n1info.rs/vesti/cuckovic-komisije-ce-zapisati-svaki-objekat-u-baricu/> tags=["Vesti","prva iskra","miroslav čučković","eksplozija u bariču","barič","obrenovac"]
+- Preteći grafiti na kapiji mesdžida u Bajmoku, Islamska zajednica traži hitnu istragu <https://n1info.rs/vesti/preteci-grafiti-na-kapiji-mesdzida-u-bajmoku-islamska-zajednica-trazi-hitnu-istragu/> tags=["Vesti","bajmok","grafiti","islamska zajednica","mešihat islamske zajednice","preteći grafit"]
+- Učenici sedmog razreda u Kraljevu psu ubacili petarde u uši i teško ga povredili <https://n1info.rs/vesti/ucenici-sedmog-razreda-u-kraljevu-psu-ubacili-petarde-u-usi/> tags=["Vesti","kraljevo","životinje","osnovna škola","deca","policija"]
+- AMSS: Očekuje se pojačan saobraćaj zbog predstojećih praznika <https://n1info.rs/vesti/ocekuje-se-pojacan-saobracaj-zbog-praznika/> tags=["Vesti","gužva","gužva u saobraćaju","amss","granični prelazi","saobraćajna gužva"]
 
 ### Nova.rs
-Categories: {"politika":7,"sport":14,"hronika":5,"zabava":4,"drustvo":4,"svet":11,"ekonomija":3,"zivot":2}
+Categories: {"zabava":8,"hronika":11,"politika":8,"zivot":4,"drustvo":5,"ekonomija":4,"sport":4,"svet":4,"kultura":2}
 
 ### B92
-Categories: {"ekonomija":8,"sport":15,"region":1,"zivot":18,"politika":2,"hronika":7,"zdravlje":3,"zabava":2,"kultura":4,"drustvo":8,"ostalo":3,"svet":6,"tehnologija":3}
+Categories: {"politika":5,"sport":11,"zivot":19,"hronika":6,"ekonomija":11,"tehnologija":3,"svet":9,"ostalo":3,"region":2,"zdravlje":5,"zabava":2,"drustvo":2,"kultura":2}
 Uncategorized sample:
-- "Ne" znači "ne" – čak i kada smo u braku <https://superzena.b92.net/superstav/jana/294875/bracne-duznosti-ne-znaci-ne-cak-i-kada-smo-u-braku/vest> tags=[]
-- Džesika Alba otkrila trik za mladolik izgled: Potreban vam je samo jedan proizvod <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/295181/bjuti-trik-dzesike-albe-za-mladolik-izgled-treba-vam-samo-korektor/vest> tags=[]
-- Tri jednostavna načina kako da pomognete detetu koje se oseća usamljeno <https://superzena.b92.net/dom-i-porodica/roditeljstvo/295162/kako-pomoci-detetu-koje-se-oseca-usamljeno/vest> tags=[]
+- Another victim of the Barič explosion dies <https://www.b92.net/english/society/295395/another-patient-injured-in-baric-dies-at-kbc-zemun/vest> tags=["Najnovije"]
+- Najbolji trik za čišćenje ogledala – uklanja sve mrlje i dlačice od krpe <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/295373/najbolji-trik-za-ciscenje-ogledala/vest> tags=[]
+- Dženifer Garner progovorila o problemima sa kojima se majke suočavaju <https://superzena.b92.net/dom-i-porodica/roditeljstvo/295328/dzenifer-garner-o-zdravlju-majki-i-problemima-nakon-porodjaja/vest> tags=[]
 
 ### Blic
-Categories: {"zabava":13,"zivot":13,"svet":6,"hronika":11,"zdravlje":1,"politika":14,"ekonomija":6,"drustvo":3,"ostalo":1,"kultura":2}
+Categories: {"hronika":13,"zabava":11,"ekonomija":14,"politika":9,"zivot":12,"svet":4,"kultura":2,"drustvo":3,"ostalo":2}
 Uncategorized sample:
-- Od demonske koze do strašila koje jede ljudsko meso: Devet najstrašnijih bića iz zimskog narodnog predanja <https://www.blic.rs/bbc/od-demonske-koze-do-strasila-koje-jede-ljudsko-meso-devet-najstrasnijih-bica-iz/6hq7pxr> tags=[]
+- All-inclusive bez kompromisa: Kako Park Hyatt menja pravila luksuza <https://www.blic.rs/good-life/hedonizam/park-hyatt-riviera-maya-podize-luksuzni-all-inclusive-na-novi-nivo/wym4cpr> tags=[]
+- Farmaceut osvojio luksuzno imanje vredno četiri miliona funti. Nije imao vremena da preuzme nagradu jer je radio <https://www.blic.rs/good-life/enterijer-i-dizajn/farmaceut-iz-londona-osvojio-luksuzno-imanje-od-4-miliona-funti/pc6btwh> tags=[]
 
 ### Politika
-Categories: {"svet":3,"sport":6,"ostalo":5,"ekonomija":2,"hronika":3,"drustvo":1}
+Categories: {"politika":3,"svet":6,"drustvo":2,"sport":2,"ekonomija":1,"ostalo":2,"hronika":4}
 Uncategorized sample:
-- Dolazak na sahrane u SAD nedostižan za mnoge porodice bez političke podrške <https://www.politika.rs/scc/clanak/813179/dolazak-na-sahrane-u-sad-nedostizan-za-mnoge-porodice-bez-politicke-podrske> tags=[]
-- Predlog zabrane pet psihodelika mogao bi da ugrozi istraživanje novih lekova <https://www.politika.rs/scc/clanak/813177/predlog-zabrane-pet-psihodelika-mogao-bi-da-ugrozi-istrazivanje-novih-lekova> tags=[]
-- Lančani sudar na auto-putu Beograd-Niš, kolona duga nekoliko kilometara <https://www.politika.rs/scc/clanak/813176/lancani-sudar-na-auto-putu-beograd-nis-kolona-duga-nekoliko-kilometara> tags=[]
-- Meštani podavalskih naselja traže izmeštanje fabrike raketa <https://www.politika.rs/scc/clanak/813169/mestani-podavalskih-naselja-traze-izmestanje-fabrike-raketa> tags=[]
-- Radunović je nevin dok sud ne dokaže suprotno <https://www.politika.rs/scc/clanak/813090/radunovic-je-nevin-dok-sud-ne-dokaze-suprotno> tags=[]
+- Počeo sastanak srpsko-ruskog komiteta u Beogradu, odata pošta stradalima u Bariču <https://www.politika.rs/scc/clanak/813275/poceo-sastanak-srpsko-ruskog-komiteta-u-beogradu-odata-posta-stradalima-u-baricu> tags=[]
+- Milivojević: SAD žele da kroz saradnju sa Srbijom ojačaju svoj uticaj u regionu <https://www.politika.rs/scc/clanak/813294/milivojevic-sad-zele-da-kroz-saradnju-sa-srbijom-ojacaju-svoj-uticaj-u-regionu> tags=[]
 
 ### RTS
-Categories: {"hronika":5,"politika":7,"drustvo":6,"ekonomija":1,"zivot":1}
+Categories: {"ekonomija":4,"hronika":4,"drustvo":6,"region":2,"politika":2,"zivot":1,"svet":1}
