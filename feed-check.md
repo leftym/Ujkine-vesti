@@ -1,85 +1,101 @@
 # Feed check
 
-Run: 2026-12-21T22:52:46.093Z
+Run: 2026-12-22T10:32:53.899Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 45 | https://n1info.rs/feed/ | 45 | 1 |
-| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +83) | 76 | 0 |
+| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 1 |
+| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 1 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +84) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"zivot":5,"svet":16,"kultura":1,"ostalo":5,"hronika":4,"politika":9,"ekonomija":4,"sport":1}
-- [zivot] Dugotrajna tuga u detinjstvu povezana sa manjim zadovoljstvom ljubavnim vezama u odraslom dobu
-- [svet] Šef francuske diplomatije kratko boravio u Gazi: Simboličan gest, uz dozvolu Izraela
-- [svet] Nigerija zatvorila granične prelaze sa Nigerom zbog priliva arapskih nomada
-- [kultura] (VIDEO) Egipatski arheolozi pronašli sarkofage povezane s princom Ramzesom II
-- [svet] (FOTO) Kimi Antoneli poklonio papi svoju kacigu
-- [svet] Češki istražitelj: Evrodžast može da pomogne da srpska policija odbije političke pritiske
-  - flagged (betting): Sjedinjene Države na putu da uvedu zabranu klađenja na ratove https://n1info.rs/svet/sjedinjene-drzave-zabrana-kladjenje-na-ratove/
+Categories: {"politika":15,"hronika":5,"ostalo":7,"svet":4,"zivot":10,"ekonomija":4,"kultura":1,"region":1}
+- [politika / AD:self] Dan uživo: Sad je tužilačkih 5 minuta
+- [hronika] Uhapšeno osam osoba zbog sumnje na zloupotrebu službenog položaja na Kosovu
+- [politika] Dačić: Nisam poslušnik nove vlasti, očekujem bolji rezultat i ulazak u drugi krug predsedničkih izbora
+- [ostalo] Press: Božidar Andrejić (22.12.2026)
+- [politika] Radar: Uhapšen Aleksandar Šapić
+- [politika] (BLOG) Broj žrtava porastao na 20, timovi za procenu štete na terenu, Crveni krst prikupio milijardu i 900 miliona dinara
+  - flagged (self): Dan uživo: Sad je tužilačkih 5 minuta https://n1info.rs/najave-emisija/dan-uzivo-sad-je-tuzilackih-5-minuta/
 
 Uncategorized sample (for tuning):
-- Kostić: Moguće je da i domaći i strani akteri pokušavaju da iskoriste period tranzicije vlasti u Srbiji | https://n1info.rs/vesti/kostic-moguce-je-da-i-domaci-i-strani-akteri-pokusavaju-da-iskoriste-period-tranzicije-vlasti-u-srbiji/ | tags: ["Vesti","barič","eksplozija u bariču","tragedija u bariču","ekplozija u bariču","eu"]
-- Štab za vanredne situacije GO Obrenovac demantuje navode o ukidanju vanredne situacije | https://n1info.rs/vesti/stab-za-vanredne-situacije-go-obrenovac-demantuje-navode-o-ukidanju-vanredne-situacije/ | tags: ["Vesti","obrenovac","opština obrenovac","go obrenovac"]
-- Banac o spasavanju životinja iz Bariča: Oko 160 pasa i mačaka smešteno u privremene domove, nečipovanje otežava pronalaženje vlasnika | https://n1info.rs/vesti/spasavanje-zivotinja-baric-160-pasa-i-macaka-privremeni-domovi-vlasnici/ | tags: ["Vesti","udomljavanje životinja","prva iskra","eksplozija","životinje","humanitarna pomoć"]
-- ASP upozorava na produbljivanje kadrovske krize u sudovima i traži hitno produženje ugovora | https://n1info.rs/vesti/asp-upozorava-na-produbljivanje-kadrovske-krize-u-sudovima-i-trazi-hitno-produzenje-ugovora/ | tags: ["Vesti","asocijacija sudijskih pomoćnika","sudijski pomoćnici","ugovori o radu","sudovi"]
-- Radić: Ako se potvrde navodi Njujork tajmsa o Bariču, Srbija bi mogla biti pred radikalnim spoljnopolitičkim zaokretom | https://n1info.rs/vesti/radic-eksplozija-baric-gru-rusija-njujork-tajms/ | tags: ["Vesti","aleksandar radić","rusija","prva iskra","gru","njujork tajms"]
+- Press: Božidar Andrejić (22.12.2026) | https://n1info.rs/video/novi-dan/press-bozidar-andrejic-22122026/ | tags: ["Novi dan","božidar andrejić","video","press"]
+- Poverenik Antonijević: Ove godine objavljeno više od 60 saopštenja i reakcija i izdato 16 upozorenja | https://n1info.rs/vesti/poverenik-antonijevic-ove-godine-objavljeno-vise-od-60-saopstenja-i-reakcija-i-izdato-16-upozorenja/ | tags: ["Vesti","poverenik za ravnopravnost","milan antonijević"]
+- Dekan Građevinskog: Oko 100 inženjera u 30 timova prvog dana u Bariču pregledalo oko 350 objekata | https://n1info.rs/vesti/dekan-gradjevinskog-oko-100-inzenjera-u-30-timova-prvog-dana-u-baricu-pregledalo-oko-350-objekata/ | tags: ["Vesti","procena štete","građevinski fakultet","pregled","branislav bajat","eksplozija u bariču"]
+- (VIDEO) Izgoreli kamioni u magacinskom prostoru Univereksporta u Novom Sadu | https://n1info.rs/vesti/video-izgoreli-kamioni-u-univereksportu-u-novom-sadu/ | tags: ["Vesti","kamioni","univereksport","magacini","požar"]
+- I dalje na snazi vanredna situacija u Obrenovcu i Čukarici, u petak i subotu čarter letovi za strane radnike | https://n1info.rs/vesti/i-dalje-na-snazi-vanredna-situacija-u-obrenovci-i-cukarici-za-vikend-carter-letovi-za-strane-radnike/ | tags: ["Vesti","darko glavaš","vanredna situacija","beogradski sajam","eksplozija u bariču"]
+- Istanbulska konvencija u Srbiji važi 13 godina, a sudije je gotovo ne koriste | https://n1info.rs/vesti/istanbulska-konvencija-u-srbiji-vazi-13-godina-a-sudije-je-gotovo-ne-koriste/ | tags: ["Vesti","istanbulska konvencija","sudije","sudovi","udruženje fenomena","istraživanje"]
+- Porodice iz Bariča koje su bile na sajmu, prebačene u Šuplju stenu, ekipi N1 nije omogućeno snimanje kompleksa | https://n1info.rs/vesti/porodice-iz-barica-koje-su-bile-na-sajmu-prebacene-u-suplju-stenu-ekipi-n1-nije-omoguceno-snimanje-kompleksa/ | tags: ["Vesti","porodice","barič","beogradski sajam","šuplja stena"]
 
 ## Nova.rs
-Categories: {"politika":11,"sport":19,"hronika":4,"drustvo":3,"zabava":7,"zivot":1,"ostalo":1,"ekonomija":1,"kultura":3}
-- [politika] Konstruktivan razgovor i predstavljanje kandidata: Sastanak Studentske liste i Studentskog pokreta o budućem mandataru
-- [sport] Predsednik Barselone spasao Sekulića, još uvek neće dobiti otkaz
-- [sport] "Na treningu ja stajala kofa...": Igrao sa Jokićem u Denveru, sada udario na Nagetse
-- [politika] Sastanak Studentskog pokreta i Studentske liste: Predstavljaju se kandidati koji su ušli u uži krug za izbora mandatara
-- [hronika] Šarić, balkanski kartel, lažni kol centri... Evrodžast stiže u Srbiju zbog eksplozije u Bariču i to nije prvi put da učestvuju u velikim istragama
-- [sport] Prošle godine igrali Premijer ligu, sada imaju zabranu registracije novih igrača
+Categories: {"hronika":7,"ekonomija":3,"politika":7,"zabava":5,"kultura":3,"svet":7,"sport":7,"drustvo":6,"ostalo":3,"zivot":2}
+- [hronika] Poznato zbog čega je uhapšen Aleksandar Šapić: Novi detalji privođenja gradonačelnika Beograda
+- [ekonomija] Novac za tunel od Karađorđeve do Bulevara despota Stefana prebačen na socijalna davanja
+- [politika] Studenti objavili zajedničku fotografiju četvoro kandidata za mandatara i poslali poruku pred konačnu odluku
+- [zabava] Marija Šerifović otkazala sve nastupe u decembru: Evo šta je sa dočekom Nove godine i reprizom
+- [kultura] Dijana Milošević: Dočekali smo prvi put u istoriji da živimo i radimo u slobodnoj zemlji
+- [politika] Studenti PMF Niš obratili se svim kolegama u vezi sa izborom mandatara
+  - flagged (sponsored): Dukat jogurt za uravnoteženu ishranu - domaće poreklo i izuzetan kvalitet https://nova.rs/vesti/biznis/dukat-jogurt-za-uravnotezenu-ishranu-domace-poreklo-i-izuzetan-kvalitet/
 
 Uncategorized sample (for tuning):
-- Dnevnik - Cela emisija - 20.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-20122026/ | tags: ["Emisije","dnevnik cela emisija"]
+- Mentalno razgibavanje: Stiglo je vreme odgovornosti | https://nova.rs/emisije/mentalno-razgibavanje-stiglo-je-vreme-odgovornosti/ | tags: ["Emisije","mentalno razgibavanje cela emisija"]
+- Slavske svađe i ostale priče: Piše Ivan Mrđen | https://nova.rs/kolumne/slavske-svadje-i-ostale-price-pise-ivan-mrdjen/ | tags: ["Kolumne","kolumne","sveti nikola","ivan mrđen","klinički centar","eksplozija u bariču"]
+- Probudi se - Cela emisija - 21.12.2026. | https://nova.rs/emisije/probudi-se-cela-emisija-21122026/ | tags: ["Emisije","probudi se cela emisija"]
 
 ## B92
-Categories: {"svet":10,"sport":14,"zivot":20,"region":1,"politika":5,"hronika":6,"drustvo":2,"tehnologija":2,"ekonomija":10,"zdravlje":4,"zabava":3,"kultura":3}
-- [svet] Rat – dan 1.761: Ukrajinci razorili rusku železnicu; Amerikanci oduševili Putina; "Rusija sprema nove napade"
-- [sport] "Broni je u Los Anđelesu popularniji nego što je Lebron ikada bio"
-- [zivot] Er Srbija uvodi dodatni let na popularnoj liniji
-- [zivot] Srpska kuhinja među 25 najboljih na svetu: Evo koja jela i restorani su u vrhu
-- [sport] "Mirčetić možda previše igra GTA?"
-- [region] Haos u Mostaru: Poplavljene ulice i kuće, voda blokirala magistralu VIDEO
-
-## Blic
-Categories: {"zabava":29,"politika":16,"hronika":4,"zivot":10,"svet":3,"ekonomija":2,"drustvo":6}
-- [zabava] "MOJE DETE NIJE SAMO, SVE PRETNJE SAM SAČUVALA!" Majka Sanje Grujić se hitno oglasila i žestoko obratila Marku Stefanoviću: "Dok smo ti bili potrebni, svoje roditelje si blatio"
-- [politika] Novi udarac za Nestorovića! Bivši funkcioneri pokreta Mi - snaga naroda pristupili SPS-u: Dačić im uručio pristupnice
-- [hronika] Šta je crvena zona u Bariču: Tužilac ne dozvoljava ulazak, obezbeđuje je policija
-- [zabava] Pevačica (55) u jakni i trenerci pokidala trening na otvorenom usred zime: U top je formi i hladnoća joj ne može ništa, kadrovima oduševila sve
-- [politika] Završen sastanak poslanika Studentske liste i studenata oko izbora mandatara! "Blic" ispred "Metropola": Izašli Šoškić, Bakić, Srdanović... (Foto, Video)
-- [zabava] U ZLATNOJ HALJINI BEZ BRETELA UŽIVA U LONDONU Poznata Srpkinja (55) raspametila stajlingom: Šljokice, crveni karmin i noge od milion dolara (Foto)
-
-## Politika
-Categories: {"svet":7,"ostalo":6,"hronika":2,"politika":2,"region":1,"sport":2}
-- [svet] Evropa strahuje da će je Amerika izigrati
-- [ostalo] Realizovano Maskovo obećanje: milioni američke dece dobili akcije „SpejsEksa”
-- [ostalo] Baucal: Nikome funkcija nije na prvom mestu
-- [hronika] Voda poplavila ulice i objekte u Mostaru
-- [ostalo] Sirene za vazdušnu opasnost oglasile se širom Kuvajta
-- [politika] Vučić: Spreman sam da stupim u štrajk glađu, razgovarao sam i sa patrijarhom
+Categories: {"sport":12,"svet":13,"tehnologija":4,"zivot":22,"ostalo":5,"hronika":7,"politika":4,"ekonomija":6,"kultura":3,"region":1,"drustvo":1,"zabava":1,"zdravlje":1}
+- [sport] Nejmar ostaje tamo gde je sve počelo: Brazilac kreće po podvig kojim bi dostigao Pelea
+- [svet] Oglasio se Valerij Zalužni, po prvi put nakon što je podneo ostavku
+- [tehnologija] "Ne ubij čovečanstvo": Anthropic postavio "sedam zapovesti" za svoj AI model
+- [zivot] Jutjuberka osuđena zbog teškog zlostavljanja dece: Odbijen uslovni otpust, u zatvoru će biti najmanje do 2032.
+- [zivot] Pelikan koji je osvojio ceo svet: Kako je Petros postao omiljeni simbol grčkog ostrva FOTO
+- [ostalo] Čupić to remain Serbia's Acting President after December 27 until his successor takes office
 
 Uncategorized sample (for tuning):
-- Realizovano Maskovo obećanje: milioni američke dece dobili akcije „SpejsEksa” | https://www.politika.rs/scc/clanak/813517/realizovano-maskovo-obecanje-milioni-americke-dece-dobili-akcije-spejseksa | tags: []
-- Baucal: Nikome funkcija nije na prvom mestu | https://www.politika.rs/scc/clanak/813516/baucal-nikome-funkcija-nije-na-prvom-mestu | tags: []
-- Sirene za vazdušnu opasnost oglasile se širom Kuvajta | https://www.politika.rs/scc/clanak/813514/sirene-za-vazdusnu-opasnost-oglasile-se-sirom-kuvajta | tags: []
-- Opasna dečja igra na krovu tramvaja | https://www.politika.rs/scc/clanak/813511/opasna-decja-igra-na-krovu-tramvaja | tags: []
-- Velika radna akcija u Bariču u organizaciji Arhiepiskopije beogradsko-karlovačke | https://www.politika.rs/scc/clanak/813509/velika-radna-akcija-u-baricu-u-organizaciji-arhiepiskopije-beogradsko-karlovacke | tags: []
-- Ketrin Polard privremena generalna sekretarka UN | https://www.politika.rs/scc/clanak/813507/ketrin-polard-privremena-generalna-sekretarka-un | tags: []
+- Čupić to remain Serbia's Acting President after December 27 until his successor takes office | https://www.b92.net/english/politics/295704/meeting-participants-cupic-should-remain-acting-president-until-his-successor-takes-office/vest | tags: ["Najnovije"]
+- Trial of those accused of murdering two-year-old Danka Ilić continues | https://www.b92.net/english/society/295702/the-trial-of-those-accused-of-murdering-two-year-old-danka-ilic-continues/vest | tags: ["Najnovije"]
+- Šest sela i deo Čačka ostaje bez struje: Evo do kada | https://www.b92.net/lokal/cacak/servisne-informacije/295689/sest-sela-i-deo-cacka-ostaje-bez-struje-evo-do-kada/vest | tags: ["Najnovije"]
+- Šoškić: "The Government will be formed by the end of the year or in early January" | https://www.b92.net/english/politics/295690/dejan-soskic-on-the-formation-of-the-government-and-potential-prime-ministerial-candidates/vest | tags: ["Najnovije"]
+- Pune ruke posla za kragujevačku Hitnu pomoć | https://www.b92.net/lokal/kragujevac/servisne-informacije/295659/pune-ruke-posla-za-kragujevacku-hitnu-pomoc/vest | tags: []
+
+## Blic
+Categories: {"zabava":14,"hronika":9,"ekonomija":12,"kultura":4,"drustvo":7,"zivot":7,"svet":6,"politika":8,"ostalo":2,"zdravlje":1}
+- [zabava] Sergeja Ćetkovića i njegovu suprugu Kristinu je jedna pesma ponovo spojila: "Život te odnese na neku stranu, ali te kasnije ponovo vrati"
+- [hronika] Samohrani otac iznenada preminuo pomažući kolegi posle eksplozije u Bariču: Draganovo humano srce nije izdržalo, četvoro dece ostalo bez oba roditelja
+- [ekonomija] Veliko ukrupnjavanje banaka: Rajfajzen pred preuzimanjem Adiko banke, a čeka i 3,2 milijarde evra od ruske imovine
+- [kultura] "Danas, kada ga više nema, taj snimak za mene predstavlja nešto neprocenjivo": Aleksandra Kovač posle 24 godine objavila pesmu koju je spontano snimila sa svojim ocem
+- [hronika] Uhapšen Aleksandar Šapić
+- [drustvo] Zabranjene posete na VMA
+
+Uncategorized sample (for tuning):
+- Providan liker od kafe stiže iz Bordoa. Otkrijte šta ga čini posebnim. | https://www.blic.rs/good-life/hedonizam/francuska-destilerija-lansira-prvi-providni-liker-od-kafe/phzcqyh | tags: []
+- Psi, magarci i farmerke: Praznične čestitke evropskih kraljevskih porodica | https://www.blic.rs/bbc/psi-magarci-i-farmerke-praznicne-cestitke-evropskih-kraljevskih-porodica/0fr791b | tags: []
+
+## Politika
+Categories: {"zdravlje":1,"ostalo":6,"sport":2,"politika":2,"svet":4,"hronika":3,"region":1,"ekonomija":1}
+- [zdravlje] Zabranjene posete pacijentima na VMA zbog širenja respiratornih infekcija
+- [ostalo] Pantić Pilja: Postupak protiv Miloša Vučevića je sramotan
+- [sport] Nejmar potpisao novi ugovor sa Santosom do kraja 2027. godine
+- [politika] Dačić: Broj žrtava tragedije u Bariču porastao na 20, istragu neće voditi stranci
+- [ostalo] Zaplena oružja i narkotika u Kragujevcu
+- [svet] Berlinu dostavljena ruska dokumentacija o neonacizmu u Ukrajini
+
+Uncategorized sample (for tuning):
+- Pantić Pilja: Postupak protiv Miloša Vučevića je sramotan | https://www.politika.rs/scc/clanak/813588/pantic-pilja-postupak-protiv-milosa-vucevica-je-sramotan | tags: []
+- Zaplena oružja i narkotika u Kragujevcu | https://www.politika.rs/scc/clanak/813586/zaplena-oruzja-i-narkotika-u-kragujevcu | tags: []
+- „Intel” blizu sklapanja velikog posla u Kini | https://www.politika.rs/scc/clanak/813584/intel-blizu-sklapanja-velikog-posla-u-kini | tags: []
+- Sedam velikih naučnih otkrića koja su obeležila 2026. godinu | https://www.politika.rs/scc/clanak/813582/sedam-velikih-naucnih-otkrica-koja-su-obelezila-2026-godinu | tags: []
+- Tanker pogođen sa dva neidentifikovana projektila kod iračke luke Fav | https://www.politika.rs/scc/clanak/813580/tanker-pogoden-sa-dva-neidentifikovana-projektila-kod-iracke-luke-fav | tags: []
+- Hiljade posetilaca kod Stounhendža pozdravilo povratak Sunca i duže dane | https://www.politika.rs/scc/clanak/813576/hiljade-posetilaca-kod-stounhendza-pozdravilo-povratak-sunca-i-duze-dane | tags: []
 
 ## RTS
-Categories: {"svet":3,"politika":12,"drustvo":2,"ekonomija":1,"zivot":1,"hronika":1}
-- [svet] Sirene za vazdušnu opasnost u Kuvajtu zbog pretnje raketama i dronovima
-- [svet] Savet bezbednosti UN imenovao Ketrin Polard za privremenu generalnu sekretarku
-- [politika] Rešetnjikov za RTS: Pokušaji da se udari klin u odnosima Rusije i Srbije, sačekao bih istragu u Bariču
-- [politika] Preporuka stručnjaka za ustavno pravo: Čupić da obavlja funkciju predsednika dok novoizabrani ne stupi na dužnost
-- [politika] Studenti povukli amandman, izbor kandidata za mandatara po ranije utvrđenom modelu
-- [drustvo] Novinari RTS-a, Željko Stefanović i Višnja Višnjić Milić među laureatima UNS-a
+Categories: {"hronika":5,"svet":3,"politika":6,"drustvo":4,"ekonomija":1,"zivot":1}
+- [hronika] Radar: Uhapšen Aleksandar Šapić
+- [hronika] Izgoreli kamioni u magacinskom prostoru "Univereksporta" u Novom Sadu
+- [svet] Kušner: Evropa mora da postigne dogovor sa Rusijom o bezbednosti; Zelenski: Oštećeno više od polovine stambenih zgrada u Zaporožju
+- [politika] Baucal o izboru mandatara: Treba da se zapitamo koliko smo svojim odlukama doprineli zabrinutosti građana
+- [drustvo] Broj stradalih u ekploziji u Bariču porastao na 20; timovi popisuju štetu i procenjuju bezbednost objekata
+- [hronika] Miloš Vučević na saslušanju u Višem javnom tužilaštvu u Novom Sadu
