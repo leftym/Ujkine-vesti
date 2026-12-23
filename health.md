@@ -1,89 +1,100 @@
 # Vesti health report
 
-Run: 2026-12-22T21:16:54.438Z  |  items: 234  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-23T10:33:01.421Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **HIGH** [Nova.rs] No working feed. Tried: https://nova.rs/feed/ (HTTP_502). Find the current RSS URL (page source: link rel=alternate) and put it first in lib/sources.js.
-2. **MED** [Politika] 45% of stories are uncategorized ("Ostalo"). Common words in them: dolara(2), orbitalno(1), lansirno(1), vozilo(1), spejseksa(1), vraceno(1), istoriji(1), skulpture(1). Add section names / keyword stems in lib/classify.js.
-3. **LOW** [N1] Possible ads NOT flagged: "Analiza mađarskog portala: Zašto jeftinija srpska struja sve teže nalazi put do Mađarske?"
-4. **LOW** [B92] Possible ads NOT flagged: "Sindikat GSP traži kraj besplatnog prevoza u Beogradu: Neplaćanje ugrožava opstanak preduzeća"
+1. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: mestani(2), ukrasi(1), dobrote(1), novom(1), atina(1), guzve(1), najbolje(1), evropske(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [Nova.rs] Possible ads NOT flagged: "Sindikat GSP-a traži da se preispita odluka o besplatnom prevozu i vrati naplata karata po pristupačnim cenama"
+3. **LOW** [Blic] Possible ads NOT flagged: ""Ako želite garanciju, kupite toster": Ovako je govorio Klint Istvud koji je ceo život odbijao da igra po tuđim pravilima"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 44 | 0.2h | 100% | 11% | 1 |
-| Nova.rs | **NO** | 0 | - | 0% | 0% | 0 |
-| B92 | yes | 80 | 0.0h | 95% | 3% | 0 |
+| N1 | yes | 47 | 0.0h | 100% | 11% | 1 |
+| Nova.rs | yes | 50 | 0.0h | 100% | 4% | 0 |
+| B92 | yes | 80 | 0.0h | 95% | 1% | 0 |
 | Blic | yes | 70 | 0.0h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.3h | 100% | 45% | 0 |
-| RTS | yes | 20 | 0.2h | 100% | 5% | 0 |
+| Politika | yes | 20 | 0.1h | 100% | 35% | 0 |
+| RTS | yes | 20 | 0.1h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 4 outlets, score 47.8] VJT Novi Sad: Pritvor određen za još 5 osoba pored Vučevića; Zbog neodređivanja pritvora slede žalbe
-   - also (rts): Sud odredio pritvor bivšem premijeru Milošu Vučeviću
-   - also (blic): Tužilaštvo sprema žalbu zbog pritvora Milošu Vučeviću: Tvrde da nije određen po svim predloženim osnovima
-   - also (n1): Slučaj Vučević: VJT će se žaliti jer pritvor osumnjičenima nije određen po svim razlozima
-   - also (b92): Sud odredio Vučeviću pritvor od 30 dana
-   - also (blic): "Okolnosti ukazuju da može da ometa postupak uticanjem na svedoke!" Oglasio se Viši sud u Novom Sadu, evo zašto je Vučeviću određen pritvor
-   - also (n1): Viši sud odredio pritvor Milošu Vučeviću
-   - also (blic): Milošu Vučeviću određen pritvor do 30 dana
-2. [multi, 4 outlets, score 45.7] Čupić sa šefom ODIHR-a: Legat novih vlasti biće da omoguće da svi budući izbori budu pravedniji
-   - also (b92): Čupić sa šefom Misije ODIHR: "Cilj je da svi budući izbori u Srbiji budu pravedniji"
-   - also (n1): Čupić: Legat novih vlasti biće da omogući da svi budući izbori budu pravedniji
-   - also (blic): Čupić sa šefom Misije ODIHR: Cilj je da budući izbori u Srbiji budu pravedniji
-3. [multi, 3 outlets, score 38.9] Dačić: "Svi koji bojkotuju izbore su slabići"
-   - also (rts): Ivica Dačić – predstavljanje kandidata za predsedničke izbore
-   - also (n1): Dačić: Svi koji bojkotuju izbore su slabići, a policija postupa po nalogu tužilaštva
-4. [multi, 2 outlets, score 28.4] Vlada preporučuje poslodavcima da 24. decembar i 6. januar budu neradni dani
-   - also (b92): Slobodan dan 24. decembra i 6. januara: Vlada Srbije uputila preporuku poslodavcima
-5. [multi, 2 outlets, score 27.3] Vitezi: Putnički saobraćaj na mađarskom delu železničke pruge Budimpešta-Beograd kreće 9. januara
-   - also (politika): Putnički saobraćaj na mađarskom delu pruge Beograd–Budimpešta od 9. januara
-6. [multi, 2 outlets, score 26.2] Njujork tajms: "Dronovi napali fabriku u Bariču po nalogu Rusije"
-   - also (blic): Njujork tajms: Naoružani dronovi po nalogu Moskve navodno gađali fabriku u Bariču
-7. [multi, 2 outlets, score 25.8] Svetska meteorološka organizacija upozorila: Vrhunac u januaru – tako nešto nije zabeleženo od 1950. godine
-   - also (blic): Meteorolozi izdali alarmantno upozorenje! Ugroženi hrana, voda i zdravlje ljudi, a najgore tek dolazi: El Ninjo u januaru dostiže vrhunac, očekuje se pakao tokom 2027. godine
-8. [multi, 2 outlets, score 23.8] Hiljade korisnika prijavile probleme u radu platforme Iks
-   - also (blic): Korisnici masovno prijavljuju probleme sa mrežom X! Evo na šta se najviše žale
-9. [multi, 2 outlets, score 23.8] Vojni tehničari u Batajnici na obuci za održavanje aviona „lasta“
-   - also (b92): Na vojnom aerodromu u Batajnici u toku obuka oficira i podoficira za održavanje aviona
-10. [multi, 2 outlets, score 23.7] Zelenski smatra da Kina može da zaustavi rat
-   - also (politika): Zelenski: Kina ima uticaj i kapacitet da zaustavi rat u Ukrajini
+1. [multi, 5 outlets, score 59] Bačeno pirotehničko sredstvo pored ograde skladišta Vojske kod Valjeva
+   - also (b92): Bačeno pirotehničko sredstvo kod skladišta Vojske Srbije
+   - also (nova): Ministarstvo odbrane: Bačeno pirotehničko sredstvo pored ograde skladišta Vojske Srbije kod Valjeva
+   - also (blic): BAČENO PIROTEHNIČKO SREDSTVO KOD SKLADIŠTA VOJSKE SRBIJE! Tu se čuvaju ubojna sredstva, oglasilo se Ministarstvo odbrane
+   - also (n1): Ministarstvo odbrane: Bačeno pirotehničko sredstvo pored ograde skladišta Vojske Srbije kod Valjeva
+2. [multi, 5 outlets, score 58.4] Vanredno u Crnoj Gori: Pretresi u više opština; Uhapšen predsednik Opštine Pljevlja
+   - also (n1): Uhapšen predsednik Opštine Pljevlja Dario Vraneš
+   - also (nova): Uhapšen predsednik Opštine Pljevlja
+   - also (politika): Uhapšen predsednik Opštine Pljevlja Dario Vraneš
+   - also (blic): Uhapšen predsednik Opštine Pljevlja Dario Vraneš! Opsadno stanje u Crnoj Gori, pretresa se zgrada opštine: Na meti istrage zbog visoke korupcije!
+3. [multi, 5 outlets, score 58] Ministarstvo naložolo pojačane mere u energetskom sektoru
+   - also (n1): Ministarstvo traži pojačan nadzor nad energetskom infrastrukturom, ne navodi razlog za odluku
+   - also (nova): Ministarstvo rudarstva i energetike: Pojačati mere nadzora nad objektima u energetskom sektoru, da se uključe i bezbednosne službe
+   - also (blic): Pojačava se nadzor nad strujom i gasom: Resorno ministarstvo poslalo nalog energetskim kompanijama
+   - also (b92): Srbija pojačava nadzor nad energetskim objektima: Oglasilo se Ministarstvo
+4. [multi, 5 outlets, score 57.4] Šapić doveden u tužilaštvo na saslušanje
+   - also (b92): Priveden na saslušanje u tužilaštvo; Objavljena fotografija Šapića s lisicama FOTO
+   - also (n1): Počelo saslušanje Aleksandra Šapića u tužilaštvu
+   - also (nova): Počelo saslušanje Aleksandra Šapića u tužilaštvu: Gradonačelnik doveden sa lisicama na rukama
+   - also (blic): Šapić doveden na saslušanje: Gradonačelnik Beograda sa lisicama na rukama
+5. [multi, 4 outlets, score 46.8] Šoškić izabran za mandatara; Sutra novi sastanak Studentske liste i studenata – ovo je tema
+   - also (n1): Baucal nakon izbora mandatara: Ljudski je da se posle odluke osećamo različito
+   - also (nova): Oglasio se Baucal nakon izbora Šoškića za mandatara: Ako bi neko od nas pobedio nekog od nas, svi bismo zapravo izgubili
+   - also (blic): "Kada oni budu osuđeni, tada ćemo reći da smo pobedili" Baucal otkrio ciljeve Studentske liste nakon izbora Šoškića za mandatara i šta će se desiti ako ih ne ispune
+6. [multi, 4 outlets, score 46.2] Čupić zakazao konsultacije o mandataru od 16 časova
+   - also (b92): Čupić danas održava konsultacije o predlaganju mandatara za novu Vladu
+   - also (n1): Čupić danas održava konsultacije o kandidatu za predsednika vlade
+   - also (blic): Danas konsultacije o mandataru za sastav nove Vlade: Čupić pozvao na razgovor, sve se dešava na Andrićevom vencu
+7. [multi, 3 outlets, score 38.9] Ana Brnabić prijavila imovinu: Evo šta sve poseduje i koliko zarađuje
+   - also (blic): Tri izvora prihoda, šume i motori: Koliko zarađuje i šta sve poseduje Ilija Srdanović, poslanik Studentske liste
+   - also (nova): Koliku platu sada prima Ana Brnabić: Ovo je njena prijava Agenciji za sprečavanje korupcije
+   - also (blic): Plata joj je smanjena: Ana Brnabić prijavila imovinu, evo šta sve poseduje i koliko zarađuje
+8. [multi, 3 outlets, score 38] Poštanska štedionica isplatila više od 312 miliona evra deponentima Alta banke
+   - also (politika): Poštanska štedionica isplatila 312,45 miliona evra klijentima Alta banke
+   - also (b92): Banka Poštanska štedionica isplatila dividende Telekoma za 4.713.862 građana
+9. [multi, 3 outlets, score 35.4] Sutra u ponoć počinje izborna tišina
+   - also (politika): Sutra u ponoć počinje izborna tišina i traje do nedelje u 20 časova
+   - also (blic): Izborna tišina uoči predsedničkih izbora počinje sutra u ponoć, trajaće do nedelje do 20 sati
+10. [multi, 3 outlets, score 34.4] Srdanović o konsultacijama za mandatara: "Biće dobro"
+   - also (n1): Srdanović o konsultacijama sa Čupićem: Sve će biti rešeno u najboljem interesu
+   - also (nova): Srdanović o konsultacijama sa Čupićem: Biće dobro i sve će biti rešeno u najboljem interesu
 
 ## Details
 ### N1
-Categories: {"hronika":4,"politika":19,"svet":8,"region":2,"zivot":4,"ostalo":5,"ekonomija":2}
+Categories: {"ostalo":5,"svet":4,"politika":18,"region":3,"ekonomija":5,"hronika":5,"zivot":7}
 Flagged:
-- (self) N1 Studio live: Mandatar <https://n1info.rs/najave-emisija/n1-studio-live-mandatar/>
+- (self) Dan uživo: Šoškićeva vlada <https://n1info.rs/najave-emisija/dan-uzivo-soskiceva-vlada/>
 Uncategorized sample:
-- N1 i danas u Bariču: Počela prijava štete, popravke na gotovo svakoj kući - već u toku <https://n1info.rs/vesti/baric-ostecenja-stanovnici-22-decembar-2026-godine/> tags=["Vesti","oštećenja","stanovnici","eksplozija u bariču","barič","prva iskra"]
-- UNS traži da nadležni pronađu i kazne odgovorne za pretnje redakciji nedeljnika Radar <https://n1info.rs/vesti/uns-trazi-da-nadlezni-pronadju-i-kazne-odgovorne-za-pretnje-redakciji-nedeljnika-radar/> tags=["Vesti","udruženje novinara srbije","pretnje","radar","uns"]
-- Dnevnik u 19 (21.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-21122026/> tags=["Dnevnik","dnevnik","video","vesti","dnevnik u 19"]
-- Dan uživo: Kuda vode tragovi iz Bariča? (21.12.2026) <https://n1info.rs/video/dan-uzivo/dan-uzivo-kuda-vode-tragovi-iz-barica-21122026/> tags=["Dan uživo","emisija","video","dan uživo"]
-- "Najznačajnija lekcija - iz empatije i humanosti": Humanitarni novogodišnji bazar OŠ "Branko Radičević" za Barič <https://n1info.rs/vesti/najznacajnija-lekcija-iz-empatije-i-humanosti-humanitarni-novogodisnji-bazar-os-branko-radicevic-za-baric/> tags=["Vesti","pomoć","barič","novogodišnji bazar","humanitarni bazar"]
+- Goran Vasić podneo ostavku na mesto v. d. direktora Zavoda za zaštitu spomenika kulture <https://n1info.rs/vesti/goran-vasic-podneo-ostavku-na-mesto-v-d-direktora-zavoda-za-zastitu-spomenika-kulture/> tags=["Vesti","estela radonjić živkov","goran vasić","generalštab","zavod za zaštitu spomenika kutlure"]
+- Inženjerska komora nudi pomoć nadležnima u obnovi Bariča <https://n1info.rs/vesti/inzenjerska-komora-nudi-pomoc-nadleznima-u-obnovi-barica/> tags=["Vesti","pomoć","obnova","inženjerska komora srbije","barič","eksplozija u bariču"]
+- Inženjeri pregledali više od 900 objekata u Bariču: Oko 25 odsto neupotrebljivo, crvena zona i dalje nedostupna <https://n1info.rs/vesti/inzenjeri-pregledali-vise-od-900-objekata-u-baricu-oko-25-odsto-neupotrebljivo-crvena-zona-i-dalje-nedostupna/> tags=["Vesti","komisija","građevinski fakultet","šteta","eksplozija u bariču"]
+- Idemo dalje: Aleksandar Srećković Kubura i Dijana Milašinović Marić <https://n1info.rs/video/idemo-dalje/idemo-dalje-aleksandar-sreckovic-kubura-i-dijana-milasinovic-maric/> tags=["Idemo dalje","aleksandar srećković kubura","video","dijana milašinović marić","emisija","idemo dalje"]
+- Kakvo je stanje u Bariču: Uništene vodovodne i elektro-mreže, sanacija će dugo trajati <https://n1info.rs/vesti/kakvo-je-stanje-u-baricu-unistene-vodovodne-i-elektro-mreze-sanacija-ce-dugo-trajati/> tags=["Vesti","eksplozija u bariču","darko glavaš","grad beograd"]
 
 ### Nova.rs
-Categories: {}
+Categories: {"hronika":11,"sport":6,"svet":8,"ekonomija":2,"zivot":3,"drustvo":3,"zabava":6,"kultura":1,"politika":8,"ostalo":2}
+Uncategorized sample:
+- Mentalno razgibavanje: Samo neka ide redom <https://nova.rs/emisije/mentalno-razgibavanje-samo-neka-ide-redom/> tags=["Emisije","mentalno razgibavanje cela emisija"]
+- Probudi se - Cela emisija - 22.12.2026. <https://nova.rs/emisije/probudi-se-cela-emisija-22122026/> tags=["Emisije","probudi se cela emisija"]
 
 ### B92
-Categories: {"sport":12,"zivot":16,"zabava":3,"ekonomija":10,"politika":8,"svet":11,"hronika":4,"zdravlje":4,"drustvo":5,"ostalo":2,"kultura":3,"tehnologija":2}
+Categories: {"zivot":21,"tehnologija":3,"sport":11,"hronika":6,"svet":9,"ekonomija":9,"politika":9,"region":1,"kultura":3,"drustvo":3,"zabava":2,"ostalo":1,"zdravlje":2}
 Uncategorized sample:
-- Preskačete istezanje nakon treninga? Evo zašto je to najveća greška koju pravite <https://superzena.b92.net/lepa-i-zdrava/fitnes-i-dijeta/295840/zasto-ne-smete-da-preskacete-istezanje-nakon-treninga/vest> tags=[]
-- Žene nakon 40. imaju nešto što se ne kupuje – i zbog toga su privlačnije nego ikada pre <https://superzena.b92.net/lepa-i-zdrava/zdrav-duh/295794/zasto-su-zene-nakon-40-godine-lepse-nego-ikada-pre/vest> tags=[]
+- Kako su naše bake i deke nedeljom smanjivali stres – i šta možemo da naučimo od njih <https://superzena.b92.net/dom-i-porodica/roditeljstvo/295950/kako-su-nase-bake-i-deke-nedeljom-smanjivali-stres/vest> tags=[]
 
 ### Blic
-Categories: {"zabava":25,"region":1,"svet":7,"politika":13,"drustvo":3,"ekonomija":3,"zivot":8,"hronika":8,"zdravlje":1,"kultura":1}
+Categories: {"ekonomija":15,"svet":9,"politika":15,"zabava":10,"hronika":6,"zivot":7,"kultura":3,"drustvo":5}
 
 ### Politika
-Categories: {"ostalo":9,"ekonomija":1,"drustvo":1,"svet":5,"tehnologija":1,"hronika":2,"politika":1}
+Categories: {"hronika":1,"ostalo":7,"svet":8,"politika":1,"drustvo":2,"ekonomija":1}
 Uncategorized sample:
-- Celo orbitalno lansirno vozilo „Spejseksa” vraćeno nakon leta, prvi put u istoriji <https://www.politika.rs/scc/clanak/813777/celo-orbitalno-lansirno-vozilo-spejseksa-vraceno-nakon-leta-prvi-put-u-istoriji> tags=[]
-- Skulpture inspirisane prirodom i životinjskim svetom <https://www.politika.rs/scc/clanak/813767/skulpture-inspirisane-prirodom-i-zivotinjskim-svetom> tags=[]
-- Mickoski: Prijateljstvo Srba i Makedonaca trajnije je od svakog mandata <https://www.politika.rs/scc/clanak/813741/mickoski-prijateljstvo-srba-i-makedonaca-trajnije-je-od-svakog-mandata> tags=[]
-- Žig „Čuvarkuća” zadržalo 97 domaćih proizvoda <https://www.politika.rs/scc/clanak/813754/zig-cuvarkuca-zadrzalo-97-domacih-proizvoda> tags=[]
-- Hiljade korisnika prijavile probleme u radu platforme Iks <https://www.politika.rs/scc/clanak/813751/hiljade-korisnika-prijavile-probleme-u-radu-platforme-iks> tags=[]
-- Cena nafte Brent premašila 93 dolara zbog eskalacije tenzija na Bliskom istoku <https://www.politika.rs/scc/clanak/813748/cena-nafte-brent-premasila-93-dolara-zbog-eskalacije-tenzija-na-bliskom-istoku> tags=[]
+- „Ukrasi Dobrote” u Novom Sadu <https://www.politika.rs/scc/clanak/813871/ukrasi-dobrote-u-novom-sadu> tags=[]
+- Atina bez gužve: najbolje evropske destinacije za januar <https://www.politika.rs/scc/clanak/813866/atina-bez-guzve-najbolje-evropske-destinacije-za-januar> tags=[]
+- Vadeful: Mirovni pregovori neće početi u skorije vreme <https://www.politika.rs/scc/clanak/813865/vadeful-mirovni-pregovori-nece-poceti-u-skorije-vreme> tags=[]
+- Stručni timovi nastavljaju pregled kuća u Bariču, meštani i volonteri pomažu u obnovi <https://www.politika.rs/scc/clanak/813864/strucni-timovi-nastavljaju-pregled-kuca-u-baricu-mestani-i-volonteri-pomazu-u-obnovi> tags=[]
+- Glavaš: Svi evakuisani meštani Bariča preseljeni sa Sajma, u Hali 2 ostala 283 stranca <https://www.politika.rs/scc/clanak/813837/glavas-svi-evakuisani-mestani-barica-preseljeni-sa-sajma-u-hali-2-ostala-283-stranca> tags=[]
+- Supermesec će noćas biti najbliži Zemlji ove godine <https://www.politika.rs/scc/clanak/813855/supermesec-ce-nocas-biti-najblizi-zemlji-ove-godine> tags=[]
 
 ### RTS
-Categories: {"svet":2,"drustvo":3,"politika":6,"region":2,"hronika":5,"zivot":1,"ostalo":1}
-Uncategorized sample:
-- Zatvaranje fabrike "Eurotay" u Kraljevu <https://www.rts.rs/vesti/srbija-danas/6112360/zatvaranje-fabrike-eurotay-u-kraljevu.html> tags=["Srbija danas"]
+Categories: {"drustvo":7,"svet":3,"politika":5,"hronika":2,"ekonomija":2,"zivot":1}
