@@ -1,94 +1,94 @@
 # Feed check
 
-Run: 2026-12-24T10:43:55.479Z
+Run: 2026-12-24T21:07:59.382Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 4 |
+| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 1 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net (homepage, +101) | 76 | 2 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +78) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"hronika":8,"region":5,"ekonomija":5,"politika":9,"ostalo":5,"zivot":6,"svet":6,"kultura":1,"drustvo":2}
-- [hronika] U Viši sud stigao optužni predlog protiv Krička, Sekulovića i Otović Pjanović
-- [region] Muškarac u Srpcu u RS ubio suprugu, pa pokušao da izvrši samoubistvo
-- [ekonomija] Privrednici o prioritetima nove vlade: Reforma javnih preduzeća, drugačije subvencije i veći izvoz
-- [politika] TS: Na kampanju za predsedničke izbore utrošeno 10 odsto od opredeljenih 12,6 miliona evra iz budžeta
-- [hronika] U Pazaru uhapšena osmorica policajaca zbog prebijanja muškarca koji je kasnije podlegao povredama
-- [politika] Štrajk upozorenja nastavljen, Skupština sindikata "Zastava oružja" danas odlučuje o narednim aktivnostima
-  - flagged (sponsored): Godina dobrih dela Fondacije Mozzart: Humanost koja ne prestaje https://n1info.rs/vesti/godina-dobrih-dela-fondacije-mozzart-humanost-koja-ne-prestaje/
-  - flagged (self): N1 Direktno od 20h: U nedelju predsednički izbori https://n1info.rs/najave-emisija/n1-direktno-u-20h-u-nedelju-predsednicki-izbori/
-  - flagged (self): Dan uživo: Barič kao svetska tema https://n1info.rs/najave-emisija/dan-uzivo-baric-kao-svetska-tema/
-  - flagged (sponsored): UEPS proglasio McCann Beograd za Agenciju godine: Kreativnost koja povezuje različite industrije https://n1info.rs/biznis/ueps-proglasio-mccann-beograd-za-agenciju-godine-kreativnost-koja-povezuje-razlicite-industrije/
+Categories: {"svet":7,"politika":11,"kultura":1,"zivot":3,"ostalo":6,"hronika":8,"ekonomija":4,"drustvo":5,"region":1,"sport":1}
+- [svet] (BLOG) U Bariču se nastavlja procena štete, u nedelju se najveći broj stranih državljana vraća u Indiju
+- [politika] "Knjiga spala na jedno slovo": Kolika će biti izlaznost u nedelju i kakvog ćemo predsednika dobiti
+- [politika] Čupić obustavio postupak izbora Poverenika za informacije od javnog značaja
+- [kultura] "BAND AID ZA BARIČ": Muzičari samostalno organizuju humanitarni koncert za sve pogođene tragedijom
+- [politika] Šapić ostaje gradonačelnik uprkos optužnici, opozicija traži nove izbore
+- [zivot] Kako da pečenje dobije savršeno hrskavu koricu? Tajna je u jednom jednostavnom triku
+  - flagged (self): Studio Live: Svakodnevna hapšenja https://n1info.rs/najave-emisija/studio-live-svakodnevna-hapsenja/
 
 Uncategorized sample (for tuning):
-- Godina dobrih dela Fondacije Mozzart: Humanost koja ne prestaje | https://n1info.rs/vesti/godina-dobrih-dela-fondacije-mozzart-humanost-koja-ne-prestaje/ | tags: ["Vesti","pr tekst","fondacija mozzart","humanitarne akcije"]
-- Radar: Agencija koja je bila u vlasništvu Nebojše Krstića od Telekoma u 2025. dobila skoro 5 miliona evra | https://n1info.rs/vesti/agencija-nebojse-krstica-telekom-srbija/ | tags: ["Vesti","nova komjunikejšns","nebojša krstić","telekom srbija","nova communications"]
-- RSE: Zvonko Veselinović nakon odlaska iz Srbije boravio u Kirgistanu, potom otputovao u Kazahstan | https://n1info.rs/vesti/rse-zvonko-veselinovic-nakon-odlaska-iz-srbije-boravio-u-kirgistanu-potom-otputovao-u-kazahstan/ | tags: ["Vesti","bekstvo","organizovani kriminal","milan radoičić","kirgistan","zvonko veselinović"]
-- Kokanović: Problem sa aflatoksinom ne može da se reši za šest meseci, 60 odsto mleka nije u skladu sa evropskim standardom | https://n1info.rs/vesti/kokanovic-problem-sa-aflatoksinom-mleko/ | tags: ["Vesti","evropski standardi","aflatoksin u mleku","poljoprivreda","subvencije","mleko"]
-- Glavaš: Opasno boraviti u crvenoj zoni, velika količina nafte u Eko-Dunavu - kad tužilac dozvoli prevozi se na dalje lokacije | https://n1info.rs/vesti/darko-glavas-baric-crvena-zona-eko-dunav-nafta/ | tags: ["Vesti","eko-dunav","barič","prva iskra","eksplozija u bariču","crvena zona"]
+- Karić: Mi smo Teslina deca i ne postoji ništa što ne možemo | https://n1info.rs/vesti/karic-mi-smo-teslina-deca-i-ne-postoji-nista-sto-ne-mozemo/ | tags: ["Vesti","izbori 2026","bogoljub karić","predsednički izbori 2026","predsednički izbori","pokret snaga srbije"]
+- Minobacačka mina 82 mm pronađena u centru Kragujevca biće uništena u petak | https://n1info.rs/vesti/minobacacka-mina-82-mm-pronadjena-u-centru-kragujevca-bice-unistena-u-petak/ | tags: ["Vesti","kragujevac","minobacačka mina","minobacač","minobacačke mine","uništenje"]
+- Dnevnik u 19 (23.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-23122026/ | tags: ["Dnevnik","dnevnik u 19","vesti","dnevnik","video"]
+- Advokat direktora „Prve iskre“: Ne može odgovornost pre uzroka, mislim da Biočanin nije kriv | https://n1info.rs/vesti/advokat-direktora-prve-iskre-ne-moze-odgovornost-pre-uzroka-mislim-da-biocanin-nije-kriv/ | tags: ["Vesti","prva iskra barič","sead spahović","eksplozija","rusija","prva iskra"]
+- Mihić: Bez sednice proširenog Senata zbog opstrukcije dela članova Saveta iz redova osnivača i tzv. predstavnika studenata | https://n1info.rs/vesti/mihic-bez-sednice-prosirenog-senata-zbog-opstrukcije-dela-clanova-saveta-iz-redova-osnivaca-i-tzv-predstavnika-studenata/ | tags: ["Vesti","jelena kleut","sednica senata","vladimir mihić","univerzitet u novom sadu"]
+- "Krivci nisu zle sudije ili policajci, već sistem": Sagovornici N1 objašnjavaju zašto je potrebna puna primena Istanbulske konvencije | https://n1info.rs/vesti/jovana-gligorijevic-zasto-je-potrebna-puna-primena-istanbulske-konvencije/ | tags: ["Vesti","femicid","jovana gligorijević","nasilje nad ženama","istanbulska konvencija"]
 
 ## Nova.rs
-Categories: {"kultura":2,"zivot":3,"drustvo":9,"ekonomija":3,"politika":8,"hronika":8,"zabava":5,"svet":5,"sport":5,"ostalo":2}
-- [kultura] Kako je jedna knjiga iz 1843. godine zauvek promenila Božić
-- [zivot] Šveđani su čak 19 godina kopali planinu kako bi u njoj sakrili ratne brodove, a unutra je čitav podzemni grad
-- [drustvo] Postavljen za direktora da bi skinuo zaštitu sa Generalštaba, sudi mu se sa Nikolom Selakovićem: Ko je Goran Vasić, koji je podneo ostavku na direktorsku funkciju u Zavodu za zaštitu spomenika kulture
-- [ekonomija] Privrednici: Prioriteti nove vlade EPS, borba protiv korupcije, podrška domaćoj privredi
-- [politika] Dragan Glamočić se učlanio u SNS
-- [hronika] Marko Kričak, Boško Sekulović i Bojana Otović Pjanović optuženi za slučaj "Senjak"
+Categories: {"zabava":7,"sport":13,"zivot":1,"politika":11,"ostalo":2,"svet":2,"kultura":2,"ekonomija":1,"hronika":8,"drustvo":3}
+- [zabava] Od ispovesti o zlostavljanju u detinjstvu do detalja veze sa Britni Spirs: Šta nam je sve otkrio dokumentarac o Džastinu Timberlejku
+- [sport] Arsenal sprema novogodišnju "bombu", kreće po jednu od najvećih zvezda Real Madrida
+- [zivot] Hotel na Kosovu koji je trebalo da bude najveća turistička atrakcija bivše Juge, a nikad nije doživeo svog prvog gosta: Evo kako danas izgleda
+- [sport] Kevin Durent "udario nisko", ovo u u Klivlendu neće oprostiti - podsetio na jedan od najbizarnijih poteza u istoriji NBA (VIDEO)
+- [politika] Tepić pozvala tužilaštvo da reaguje: Ispitajte ko je dodeljivao državljanstva problematičnim Rusima
+- [zabava] Namenili joj milione, a onda su je građani oterali: Da li je Jelena Karleuša zahvaljujući SNS-u zaradila i od koncerata koje nije održala?
 
 Uncategorized sample (for tuning):
-- Mentalno razgibavanje: Zanimljiva vremena | https://nova.rs/emisije/mentalno-razgibavanje-zanimljiva-vremena/ | tags: ["Emisije","mentalno razgibavanje cela emisija"]
-- Probudi se - Cela emisija - 23.12.2026. | https://nova.rs/emisije/probudi-se-cela-emisija-23122026/ | tags: ["Emisije","probudi se cela emisija"]
+- Dnevnik - Cela emisija - 23.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-23122026/ | tags: ["Emisije","dnevnik cela emisija"]
+- Među nama - Cela emisija - 23.12.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-23122026/ | tags: ["Emisije","među nama cela emisija"]
 
 ## B92
-Categories: {"zivot":20,"sport":11,"svet":7,"ekonomija":8,"zdravlje":7,"tehnologija":6,"hronika":4,"region":1,"drustvo":5,"zabava":2,"politika":5,"ostalo":2,"kultura":2}
-- [zivot] Od januara stižu velike promene na granicama
-- [zivot] Evropske destinacije koje vredi posetiti u januaru 2027. godine
-- [zivot] Božićna putovanja pod ozbiljnom pretnjom: 300 miliona ljudi u problemu
-- [zivot] Avioni leteli poluprazni, putnici propuštaju letove zbog novog sistema: "EU će se ugušiti u birokratiji"
-- [sport] Dubai pokazao veliko srce – pomoć za ugrožene u Bariču FOTO
-- [zivot] Zaboravili su na sebe: Ova dva horoskopska znaka hitno moraju na pauzu
-  - flagged (sponsored): Skenirajte bar-kod u marketu i uporedite cene: Nova opcija u KupujemProdajem aplikaciji https://www.b92.net/tehnopolis/promo/296324/skenirajte-bar-kod-u-marketu-i-uporedite-cene-nova-opcija-u-kupujemprodajem-aplikaciji/vest
-  - flagged (sponsored): Transparentno od samog početka: Bonus nije uvek ono što izgleda na prvi pogled https://www.b92.net/sport/promo/promo/295757/transparentno-od-samog-pocetka-bonus-nije-uvek-ono-sto-izgleda-na-prvi-pogled/vest
+Categories: {"zivot":20,"zdravlje":4,"sport":13,"politika":7,"ekonomija":9,"zabava":3,"svet":10,"kultura":3,"hronika":5,"ostalo":2,"drustvo":3,"tehnologija":1}
+- [zivot] Žene rođene u ova tri horoskopska znaka ne opraštaju neverstvo
+- [zdravlje] Smrtonosni virus odneo nove žrtve u Evropi: Napada mozak, prvi simptomi često se kasno prepoznaju
+- [sport] Bonuči izabran pre Stankovića
+- [politika] Čupić sa ambasadorom Japana: Razgovarali o daljem unapređenju odnosa dve zemlje
+- [ekonomija] Turska povećava minimalac za 30 odsto: Poznato koliko će iznositi od januara
+- [politika] Novine: "Zašto stranci istražuju Barič"; "Dva modela za izbor ministara"
 
 Uncategorized sample (for tuning):
-- Suva i zategnuta koža nije slučajnost: Pet grešaka koje pravimo čim počne zima | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/296294/nega-koze-zimi-zahteva-drugaciju-rutinu-ovo-su-najcesce-greske/vest | tags: []
-- Deca koja su odrasla uz muziku imaju 7 posebnih navika: Jedna ih izdvaja od svih ostalih | https://superzena.b92.net/dom-i-porodica/roditeljstvo/296271/deca-koja-su-odrastala-uz-muziku-steknu-ovih-7-navika/vest | tags: []
+- Kako da kore za tortu ne splasnu nakon pečenja? Ovih 8 sitnica prave razliku | https://superzena.b92.net/kuhinja/prakticni-saveti/296229/kako-da-kore-za-tortu-ne-splasnu-nakon-pecenja/vest | tags: []
+- Trendovi za kosu koji će obeležiti 2027. godinu: Ove frizure biće pravi hit FOTO | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/296208/najpopularnije-frizure-i-boje-za-kosu-za-2027-godinu/vest | tags: []
 
 ## Blic
-Categories: {"zabava":11,"ekonomija":13,"drustvo":7,"kultura":3,"svet":9,"hronika":10,"politika":9,"zivot":6,"tehnologija":2}
-- [zabava] NAKON RASKIDA SA MUKIJEM TANJA SAVIĆ NAPUSTILA SRBIJU Pevačica otkrila gde se nalazi
-- [ekonomija] Putnici uoči praznika na meti sajberprevara - podaci o pasošima i ličnim dokumentima mogu biti zloupotrebljeni: Evo kako da se zaštitite
-- [drustvo] Vredna donacija "Blic fondacije" najmlađima: Institut za majku i dete dobio savremeni ultrazvučni aparat (video)
-- [kultura] Ukrajina sklanja kulturno blago od ruskih napada: 783 muzejska predmeta tajno prebačena u Evropu
-- [svet] KRVAVI NAPAD NA SAHRANI! Bombaš samoubica se razneo među ožalošćenima: Najmanje 14 mrtvih, strahuje se da će broj rasti! (foto, video)
-- [ekonomija] "Da se krene od njive do stočara!" Kokanović: Usklađivanje sa novom granicom za aflatoksin da se odloži za šest meseci
-
-## Politika
-Categories: {"hronika":6,"politika":5,"ostalo":5,"sport":1,"svet":3}
-- [hronika] Tužilaštvo u Kraljevu istražuje teško povređivanje psa petardama
-- [hronika] Osam policajaca u Novom Pazaru uhapšeno zbog smrti Samira Dolovca
-- [politika] Broj poginulih u napadu bombaša-samoubice na sahrani u Pakistanu porastao na 14
-- [politika] Prijave za predsednika ili člana Komisije za hartije od vrednosti do 8. januara
-- [ostalo] Nataša Pirc Musar najavila kandidaturu za drugi predsednički mandat
-- [ostalo] Kokanović i Krizmanić reagovali zbog sumnje da predstavnica plenuma snima sednicu i dokumentaciju
+Categories: {"politika":15,"hronika":10,"zabava":15,"svet":7,"zivot":9,"ekonomija":6,"drustvo":3,"zdravlje":1,"ostalo":1,"region":1,"kultura":2}
+- [politika] Evo o su raspravljali studenti i poslanici Studentske liste: Ovo je ključna tema sastanka u Sava Centru
+- [hronika] "Kada je policija zakucala na vrata, pomolio se i krenuo sa njima", Oglasio se sin Miloša Vučevića: "Nije se pozivao na imunitet"
+- [zabava] "DOĐOH NA ŠAR PLANINU" Srpski glumac se oglasio iz zavejane šume na Kosovu i Metohiji: Ovde je sreo medveda (FOTO)
+- [svet] Za nedelju dana 33 osobe preminule od gripa ili kovida! Očekuje se porast obolelih nakon praznika: Alarmantno stanje u Grčkoj
+- [politika] "Da li ste i Evropljane pitali za trag u Bariču?" Ruski ministar o eksplozijama i tvrdnjama diverziji: "Zapadni mediji ubacuju izmišljene informacije"
+- [zabava] Emir Habibović postao deda! Dobio unuku i objavio sliku iz porodilišta: Roditelji devojčici dali moćno ime
 
 Uncategorized sample (for tuning):
-- Nataša Pirc Musar najavila kandidaturu za drugi predsednički mandat | https://www.politika.rs/scc/clanak/814160/natasa-pirc-musar-najavila-kandidaturu-za-drugi-predsednicki-mandat | tags: []
-- Kokanović i Krizmanić reagovali zbog sumnje da predstavnica plenuma snima sednicu i dokumentaciju | https://www.politika.rs/scc/clanak/814159/kokanovic-i-krizmanic-reagovali-zbog-sumnje-da-predstavnica-plenuma-snima-sednicu-i-dokumentaciju | tags: []
-- Promenu posla u Srbiji planira 38,5 odsto zaposlenih | https://www.politika.rs/scc/clanak/814158/promenu-posla-u-srbiji-planira-38-5-odsto-zaposlenih | tags: []
-- Dva tankera pogođena kod obale Omana, prijavljeno više žrtava | https://www.politika.rs/scc/clanak/814150/dva-tankera-pogodena-kod-obale-omana-prijavljeno-vise-zrtava | tags: []
-- Na VMA primljeno šestoro ljudi zbog padova sa krovova u Bariču | https://www.politika.rs/scc/clanak/814151/na-vma-primljeno-sestoro-ljudi-zbog-padova-sa-krovova-u-baricu | tags: []
+- U poteri za Mesijem i 'devetkom': Blistavi Rafinja i moćna Barselona | https://www.blic.rs/bbc/u-poteri-za-mesijem-i-devetkom-blistavi-rafinja-i-mocna-barselona/0sykz04 | tags: []
+
+## Politika
+Categories: {"drustvo":3,"svet":7,"ostalo":6,"sport":1,"politika":2,"ekonomija":1}
+- [drustvo] Blokade puteva uz rasističke povike
+- [svet] Izvori: Turska večeras započinje prebacivanje ruskih sistema S-400 u Indoneziju
+- [svet] Finska oborila ukrajinski dron, prvi put dejstvovala od Drugog svetskog rata
+- [ostalo] Crvena zona i dalje zatvorena
+- [sport] Olimpijakos zainteresovan za košarkaša Efesa Džordana Lojda
+- [drustvo] Vujić najavio sanaciju crkve u Bariču koja je oštećena u eksploziji
+
+Uncategorized sample (for tuning):
+- Crvena zona i dalje zatvorena | https://www.politika.rs/scc/clanak/814322/crvena-zona-i-dalje-zatvorena | tags: []
+- Medvedev: Srpsko-ruski odnosi izdržaće sva iskušenja | https://www.politika.rs/scc/clanak/814318/medvedev-srpsko-ruski-odnosi-izdrzace-sva-iskusenja | tags: []
+- „Eurostar” greškom obavestio 1.800 putnika da su im rezervacije otkazane | https://www.politika.rs/scc/clanak/814316/eurostar-greskom-obavestio-1-800-putnika-da-su-im-rezervacije-otkazane | tags: []
+- Jezera u Amazoniji presušuju usled suše izazvane fenomenom El Ninjo | https://www.politika.rs/scc/clanak/814314/jezera-u-amazoniji-presusuju-usled-suse-izazvane-fenomenom-el-ninjo | tags: []
+- Kalifa Haftar predao komandu sinu Sadamu | https://www.politika.rs/scc/clanak/814315/kalifa-haftar-predao-komandu-sinu-sadamu | tags: []
+- Kosmonauti na orbiti jedu po meniju koji se ponavlja svakih 16 dana | https://www.politika.rs/scc/clanak/814311/kosmonauti-na-orbiti-jedu-po-meniju-koji-se-ponavlja-svakih-16-dana | tags: []
 
 ## RTS
-Categories: {"hronika":7,"ekonomija":2,"svet":1,"drustvo":5,"region":2,"politika":2,"zivot":1}
-- [hronika] Optužni predlog protiv Krička, Sekulovića i Pjanović zbog slučaja "Senjak"
-- [ekonomija] Poštanska štedionica isplatila oko 93 odsto osiguranih depozita Alta banke
-- [hronika] Uhapšen predsednik opštine Dimitrovgrad i gotovo celo lokalno rukovodstvo
-- [hronika] Dvojici optuženih u slučaju Senjak pritvor zamenjen kućnim
-- [ekonomija] Kursna lista za 24. decembar 2026.
-- [svet] Božićno primirje; Tramp: Važan korak ka miru; SAD rade na povratku 1.400 zarobljenika tokom praznika
+Categories: {"ekonomija":3,"politika":8,"drustvo":4,"svet":1,"hronika":3,"zivot":1}
+- [ekonomija] Hiljade radnika u javnom sektoru strepe za posao – kolika je stvarna cena zabrane zapošljavanja
+- [politika] Optuženo pet službenika katastra u Gračanici zbog primanja mita
+- [ekonomija] "Tojota" i "Nisan" prvi put zajedno, veliki rivali protiv naleta kineskih kompanija
+- [drustvo] Milenijum tim: Hapšenje opasan presedan, radovi nisu izvođeni mimo postojećih dozvola
+- [politika] Vučić: Srbija u opasnosti, vode je oni koji žele samo obračun sa neistomišljenicima
+- [politika] Marinika Tepić: Ispitati ko je odobravao dodelu srpskih pasoša ruskim državljanima i da li je od toga imao koristi
