@@ -1,96 +1,112 @@
 # Vesti health report
 
-Run: 2026-12-23T21:08:51.286Z  |  items: 286  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2026-12-24T10:45:40.070Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [Politika] 35% of stories are uncategorized ("Ostalo"). Common words in them: mesta(2), politike(2), tuzba(1), protiv(1), tesle(1), autopilot(1), video(1), opasnost(1). Add section names / keyword stems in lib/classify.js.
-2. **LOW** [Blic] Possible ads NOT flagged: "Da li je jeftinije da grejanje radi na minimumu ceo dan ili da ga uključujete po potrebi? Stručnjaci rešili večitu dilemu"
+1. **MED** [Politika] 30% of stories are uncategorized ("Ostalo"). Common words in them: srbiji(2), sutra(1), oblacno(1), hladno(1), natasa(1), musar(1), najavila(1), kandidaturu(1). Add section names / keyword stems in lib/classify.js.
+2. **LOW** [Blic] Possible ads NOT flagged: "Badnje veče nikad skuplje: Cena omiljene praznične ribe skočila i do 100 evra, mnogi traže jeftiniju zamenu"
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 46 | 0.1h | 100% | 11% | 0 |
-| Nova.rs | yes | 50 | 0.1h | 100% | 4% | 0 |
-| B92 | yes | 80 | 0.0h | 98% | 3% | 1 |
-| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
-| Politika | yes | 20 | 0.1h | 100% | 35% | 0 |
-| RTS | yes | 20 | 0.2h | 100% | 5% | 0 |
+| N1 | yes | 47 | 0.0h | 100% | 11% | 4 |
+| Nova.rs | yes | 50 | 0.0h | 100% | 4% | 0 |
+| B92 | yes | 80 | 0.0h | 95% | 3% | 2 |
+| Blic | yes | 70 | 0.0h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.0h | 100% | 30% | 0 |
+| RTS | yes | 20 | 0.3h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 5 outlets, score 58.4] RIK: Usvojeno uputstvo za glasanje van biračkih mesta
-   - also (b92): Oglasio se RIK; Usvojeno uputstvo za glasanje van biračkih mesta
-   - also (n1): Članovi RIK-a doneli Uputstvo o postupanju u vezi glasanja van biračkog mesta
-   - also (politika): RIK usvojio novo uputstvo za glasanje van biračkog mesta
-   - also (blic): RIK: Usvojeno uputstvo za glasanje van biračkih mesta
-2. [multi, 5 outlets, score 56.8] Čupić poverio mandat za sastav Vlade Šoškiću: "Očekivanja građana su velika i opravdana"
-   - also (rts): Čupić poverio mandat Šoškiću: Značiće nam finansijski stručnjak na čelu Vlade
-   - also (blic): Studentski pokret se oglasio prvi put nakon zvaničnog predstavljanja mandatara Dejana Šoškića (Foto)
-   - also (nova): Čupić zvanično predložio Dejana Šoškića za mandatara
-   - also (n1): Dejan Šoškić zvanično mandatar za sastav nove vlade Srbije
-   - also (blic): "Poštovaćemo vladu, ali ćemo je i proveravati!" Čupić predložio Dejana Šoškića za mandatara ovim rečima: "Očekivanja građana su velika i opravdana" (Video)
-3. [multi, 4 outlets, score 49] Saslušan Aleksandar Šapić, tužilaštvo zatražilo pritvor
-   - also (nova): Šapić saslušan u Tužilaštvu: Negirao krivicu, predložen mu pritvor
-   - also (blic): Saslušan Aleksandar Šapić! Tužilaštvo traži pritvor, gradonačelnik Beograda negirao krivično delo
-   - also (b92): Šapić saslušan, negirao krivicu; Tužilaštvo traži pritvor
-4. [multi, 4 outlets, score 49] Uhapšena odgovorna lica "Milenijum tima" i "Denjub riversajda", sumnja se da su bez dozvole gradili na mestu hotela "Jugoslavija"
-   - also (politika): Tužilaštvo: uhapšeni rukovodioci „Milenijum tima” i „Denjub riversajda”
-   - also (b92): Uhapšen vlasnik "Milenijum tima"; Oglasilo se tužilaštvo
-   - also (nova): Uhapšeni Stojan Vujko i Andreja Đulić iz Milenijum tima, Bošnjak nedostupan organima gonjenja
-5. [multi, 4 outlets, score 44.8] Čupić: Prioritet su vladavina prava i borba protiv korupcije, EU ne treba da uslovljava Srbiju spoljnom politikom
-   - also (n1): Čupić: EU ne bi trebalo sada da uslovljava Srbiju usklađivanjem spoljne politike, prioritet unutrašnje reforme
-   - also (politika): Čupić traži od EU da odloži uslovljavanje Srbije usklađivanjem spoljne politike
-   - also (blic): "Evropska unija ne treba da uslovljava Srbiju" Čupić se obratio evropskim partnerima: Ovo su prioriteti Studentske liste
-6. [multi, 4 outlets, score 43.5] MUP: Uhapšen osumnjičeni za teško ubistvo na Vračaru
-   - also (nova): Uhapšen osumnjičeni za ubistvo mladića na Vračaru
-   - also (blic): (video) Ovako je uhapšen osumnjičeni (20) za ubistvo na Vračaru! Policija mu upala u stan, odmah je legao na pod: Sa više projektila izrešetao mladića (22)
-   - also (b92): Uhapšen mladić zbog sumnje da je ubio drugog mladića na Vračaru
-7. [multi, 2 outlets, score 28.5] "Naš napad je bio loš": Željko Obradović pričao o porazu od Dubaija, istakao šta očekuje do kraja sezone
-   - also (b92): Abaligaš bolji od Željka Obradovića
-8. [multi, 2 outlets, score 28.4] Šef kabineta ministra odbrane pozvan na informativni razgovor zbog eksplozije u Bariču
-   - also (blic): Šef kabineta ministra odbrane pozan na informativni razgovor: Nikola Matović saslušan u JTOK-u zbog eksplozije u Bariču
-9. [multi, 2 outlets, score 27.5] SVM u Kuli zatražio formiranje samostalne odborničke grupe, ostaje u koaliciji sa SNS
-   - also (n1): Slobodna reč: SVM predao zahtev za formiranje samostalne odborničke grupe u Kuli
-10. [multi, 2 outlets, score 27] Italijanski mediji: Izabrani srpski premijer Šoškić znalac kako iznutra rade javne ustanove
-   - also (n1): Italijanski mediji: Izabrani srpski premijer Šoškić znalac kako iznutra rade javne ustanove
+1. [multi, 6 outlets, score 69] U Viši sud stigao optužni predlog protiv Krička, Sekulovića i Otović Pjanović
+   - also (rts): Optužni predlog protiv Krička, Sekulovića i Pjanović zbog slučaja "Senjak"
+   - also (rts): Dvojici optuženih u slučaju Senjak pritvor zamenjen kućnim
+   - also (b92): Stefanović potvrdio: "Optužni predlog protiv Krička, Sekulovića i Pjanović zbog slučaja 'Senjak'"
+   - also (nova): Marko Kričak, Boško Sekulović i Bojana Otović Pjanović optuženi za slučaj "Senjak"
+   - also (politika): Kričak, Sekulović i Otović Pjanovićeva optuženi zbog slučaja „Senjak”
+   - also (blic): PODIGNUTA OPTUŽNICA PROTIV KRIČKA I BOJANE OTOVIĆ PJANOVIĆ! Nova odluka u slučaju "Senjak", oglasilo se VJT
+2. [multi, 6 outlets, score 68] Uhapšen predsednik opštine Dimitrovgrad i gotovo celo lokalno rukovodstvo
+   - also (b92): Veliko hapšenje u Dimitrovgradu; "Pao" predsednik opštine i još 27 lica
+   - also (blic): UHAPŠENO 28 OSOBA U DIMITROVGRADU! Među njima i gradonačelnik: Sumnja se da su oštetili budžet za više od 11 miliona!
+   - also (nova): Sa gradonačelnikom Dimitrovgrada uhapšeno 27 osoba, oštetili budžet za 11 miliona dinara: Novi detalji velike akcije
+   - also (politika): Uhapšeno 28 osoba u Dimitrovgradu zbog zloupotrebe službenog položaja
+   - also (n1): U Dimitrovgradu uhapšeno 28 osoba: Predsednik Opštine, Opštinsko veće, načelnik Opštinske uprave, bivša direktorka Predškolske ustanove...
+   - also (n1): Uhapšen predsednik opštine Dimitrovgrad i celo opštinsko veće
+   - also (blic): Uhapšen gradonačelnik Dimitrovgrada! Velika akcija policije zbog sumnje na korupciju: Pored njega privedeno više desetina drugih članova gradske uprave, načelnici...
+   - also (nova): Uhapšen gradonačelnik Dimitrovgrada Vladica Dimitrov, član SNS i dvadesetak njegovih saradnika
+   - also (blic): Ko je Vladica Dimitrov, uhapšeni gradonačelnik Dimitrovgrada
+3. [multi, 5 outlets, score 56.9] Produžen pritvor Naseru Oriću
+   - also (b92): Produžen pritvor Naseru Oriću
+   - also (nova): Naseru Oriću i bivšoj poslanici Nikolini Šljivić produžen pritvor za dva meseca
+   - also (politika): Produžen pritvor Oriću, Šljivićevoj i ostalima uhapšenim u akciji „Emisar”
+   - also (n1): Produžen pritvor Naseru Oriću i ostalim uhapšenima u akciji "Emisar"
+4. [multi, 5 outlets, score 55.7] Milenijum tim: Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima
+   - also (b92): Oglasio se "Milenijum tim": Bošnjak se vratio; Mediji: Odmah priveden
+   - also (n1): Milenijum tim: Ivan Bošnjak se vratio sa službenog puta i uredno javio nadležnim organima
+   - also (nova): Ivan Bošnjak se vratio u zemlju: Na pasoškoj kontroli se javio nadležnima, odmah priveden
+   - also (blic): Milenijum tim: Ivan Bošnjak se vratio u Srbiju sa službenog puta i uredno se javio nadležnim organima
+5. [multi, 4 outlets, score 47.5] Broj poginulih u napadu bombaša-samoubice na sahrani u Pakistanu porastao na 14
+   - also (blic): KRVAVI NAPAD NA SAHRANI! Bombaš samoubica se razneo među ožalošćenima: Najmanje 14 mrtvih, strahuje se da će broj rasti! (foto, video)
+   - also (b92): Puklo je; Najmanje 13 mrtvih u bombaškom napadu VIDEO
+   - also (n1): Bomba eksplodirala na sahrani, poginulo najmanje 10 osoba u Pakistanu
+6. [multi, 4 outlets, score 46.5] Apel sa VMA: Šestoro ljudi iz Bariča povređeno pri padu sa krovova, budite oprezni prilikom popravki
+   - also (b92): Šestoro iz Bariča završilo u bolnici: Greška prilikom popravke krova može biti kobna
+   - also (n1): VMA: Šestoro ljudi iz Bariča povređeno pri padu sa krovova prilikom popravki
+   - also (politika): Na VMA primljeno šestoro ljudi zbog padova sa krovova u Bariču
+7. [multi, 3 outlets, score 36] Dragan Glamočić se učlanio u SNS
+   - also (politika): Dragan Glamočić postao član Srpske napredne stranke
+   - also (blic): Glamočić postao član SNS-a, dočekao ga Vučić: "Na muci se poznaju junaci" (Video)
+8. [multi, 3 outlets, score 35.4] Promenu posla u Srbiji planira 38,5 odsto zaposlenih
+   - also (nova): Istraživanje u regionu: Samo četvrtina zaposlenih u Srbiji ne planira da menja radno mesto, kod Srba naizraženiji strah od gubitka posla
+   - also (n1): Istraživanje: Promenu posla u Srbiji planira za trećinu manje zaposlenih nego 2025.
+9. [multi, 3 outlets, score 35.3] Predstavnici Studentske liste i Studentskog pokreta sastaju se danas; Otkriveno kada i gde
+   - also (nova): Večeras sastanak o formiranju Vlade: Sastaju se Studentski pokret i Studentska lista
+   - also (n1): Studentska lista i studentski pokret večeras o formiranju nove vlade
+10. [multi, 3 outlets, score 34.7] Kokanović za RTS: Problem sa aflatoksinom ne može da se reši za šest meseci, 60 odsto mleka nije u skladu sa evropskim standardom
+   - also (n1): Kokanović: Problem sa aflatoksinom ne može da se reši za šest meseci, 60 odsto mleka nije u skladu sa evropskim standardom
+   - also (nova): Kokanović: 60 odsto mleka nije u skladu sa evropskim standardom, problem sa aflatoksinom ne može da se reši za šest meseci
 
 ## Details
 ### N1
-Categories: {"hronika":2,"politika":15,"drustvo":2,"zivot":3,"ostalo":5,"svet":16,"region":2,"ekonomija":1}
+Categories: {"hronika":8,"region":5,"ekonomija":5,"politika":9,"ostalo":5,"zivot":6,"svet":6,"kultura":1,"drustvo":2}
+Flagged:
+- (sponsored) Godina dobrih dela Fondacije Mozzart: Humanost koja ne prestaje <https://n1info.rs/vesti/godina-dobrih-dela-fondacije-mozzart-humanost-koja-ne-prestaje/>
+- (self) N1 Direktno od 20h: U nedelju predsednički izbori <https://n1info.rs/najave-emisija/n1-direktno-u-20h-u-nedelju-predsednicki-izbori/>
+- (self) Dan uživo: Barič kao svetska tema <https://n1info.rs/najave-emisija/dan-uzivo-baric-kao-svetska-tema/>
+- (sponsored) UEPS proglasio McCann Beograd za Agenciju godine: Kreativnost koja povezuje različite industrije <https://n1info.rs/biznis/ueps-proglasio-mccann-beograd-za-agenciju-godine-kreativnost-koja-povezuje-razlicite-industrije/>
 Uncategorized sample:
-- Članovi RIK-a doneli Uputstvo o postupanju u vezi glasanja van biračkog mesta <https://n1info.rs/vesti/clanovi-rik-a-doneli-uputstvo-o-postupanju-u-vezi-glasanja-van-birackog-mesta/> tags=["Vesti","predsednički izbori 2026","izbori 2026","glasanje","republička izborna komisija","glasanje u inostranstvu"]
-- AMSS upozorio vozače na maglu <https://n1info.rs/vesti/amss-upozorio-vozace-na-maglu/> tags=["Vesti","stanje na graničnim prelazima","zadržavanja na granici","amss","stanje na putevima","auto-moto savez srbije"]
-- Dnevnik u 19 (22.12.2026) <https://n1info.rs/video/dnevnik/dnevnik-u-19-22122026/> tags=["Dnevnik","dnevnik","video","dnevnik u 19","vesti"]
-- United Grupa donirala 500.000 evra za pomoć Bariču <https://n1info.rs/vesti/united-grupa-donirala-500000-evra-za-pomoc-baricu/> tags=["Vesti","crveni krst","donacija","united group","humanitarna pomoć","barič"]
-- Slobodna reč: SVM predao zahtev za formiranje samostalne odborničke grupe u Kuli <https://n1info.rs/vesti/slobodna-rec-svm-predao-zahtev-za-formiranje-samostalne-odbornicke-grupe-u-kuli/> tags=["Vesti","kula","odbornička grupa","skupština opštine kula","savez vojvođanskih mađara","svm"]
+- Godina dobrih dela Fondacije Mozzart: Humanost koja ne prestaje <https://n1info.rs/vesti/godina-dobrih-dela-fondacije-mozzart-humanost-koja-ne-prestaje/> tags=["Vesti","pr tekst","fondacija mozzart","humanitarne akcije"]
+- Radar: Agencija koja je bila u vlasništvu Nebojše Krstića od Telekoma u 2025. dobila skoro 5 miliona evra <https://n1info.rs/vesti/agencija-nebojse-krstica-telekom-srbija/> tags=["Vesti","nova komjunikejšns","nebojša krstić","telekom srbija","nova communications"]
+- RSE: Zvonko Veselinović nakon odlaska iz Srbije boravio u Kirgistanu, potom otputovao u Kazahstan <https://n1info.rs/vesti/rse-zvonko-veselinovic-nakon-odlaska-iz-srbije-boravio-u-kirgistanu-potom-otputovao-u-kazahstan/> tags=["Vesti","bekstvo","organizovani kriminal","milan radoičić","kirgistan","zvonko veselinović"]
+- Kokanović: Problem sa aflatoksinom ne može da se reši za šest meseci, 60 odsto mleka nije u skladu sa evropskim standardom <https://n1info.rs/vesti/kokanovic-problem-sa-aflatoksinom-mleko/> tags=["Vesti","evropski standardi","aflatoksin u mleku","poljoprivreda","subvencije","mleko"]
+- Glavaš: Opasno boraviti u crvenoj zoni, velika količina nafte u Eko-Dunavu - kad tužilac dozvoli prevozi se na dalje lokacije <https://n1info.rs/vesti/darko-glavas-baric-crvena-zona-eko-dunav-nafta/> tags=["Vesti","eko-dunav","barič","prva iskra","eksplozija u bariču","crvena zona"]
 
 ### Nova.rs
-Categories: {"hronika":5,"sport":15,"zabava":5,"politika":12,"svet":2,"drustvo":8,"ostalo":2,"kultura":1}
+Categories: {"politika":9,"svet":5,"kultura":2,"zivot":3,"drustvo":9,"ekonomija":3,"hronika":8,"zabava":5,"sport":4,"ostalo":2}
 Uncategorized sample:
-- Dnevnik - Cela emisija - 22.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-22122026/> tags=["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 22.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-22122026/> tags=["Emisije","među nama cela emisija"]
+- Mentalno razgibavanje: Zanimljiva vremena <https://nova.rs/emisije/mentalno-razgibavanje-zanimljiva-vremena/> tags=["Emisije","mentalno razgibavanje cela emisija"]
+- Probudi se - Cela emisija - 23.12.2026. <https://nova.rs/emisije/probudi-se-cela-emisija-23122026/> tags=["Emisije","probudi se cela emisija"]
 
 ### B92
-Categories: {"hronika":9,"ekonomija":8,"svet":11,"sport":11,"zivot":20,"zdravlje":4,"politika":8,"tehnologija":3,"kultura":2,"ostalo":2,"drustvo":1,"zabava":1}
+Categories: {"svet":10,"sport":11,"zivot":19,"ekonomija":7,"tehnologija":4,"hronika":4,"zdravlje":5,"region":3,"drustvo":6,"zabava":2,"politika":6,"ostalo":2,"kultura":1}
 Flagged:
-- (sponsored) Dačić: "Idemo na produžetke! Ne se znaje – Dačić igra" FOTO <https://www.b92.net/info/promo/296186/dacic-idemo-na-produzetke-ne-se-znaje-dacic-igra-foto/vest>
+- (sponsored) Skenirajte bar-kod u marketu i uporedite cene: Nova opcija u KupujemProdajem aplikaciji <https://www.b92.net/tehnopolis/promo/296324/skenirajte-bar-kod-u-marketu-i-uporedite-cene-nova-opcija-u-kupujemprodajem-aplikaciji/vest>
+- (sponsored) Transparentno od samog početka: Bonus nije uvek ono što izgleda na prvi pogled <https://www.b92.net/sport/promo/promo/295757/transparentno-od-samog-pocetka-bonus-nije-uvek-ono-sto-izgleda-na-prvi-pogled/vest>
 Uncategorized sample:
-- Zaboravite na klasično ukrašavanje jelke – "maglovita" je novi hit ove godine VIDEO <https://superzena.b92.net/dom-i-porodica/uredjenje-doma/296192/novi-nacin-ukrasavanja-jelke-za-novu-godinu-2027/vest> tags=["Najnovije"]
-- Nameštate krevet čim ustanete? Ova navika može da stvori idealne uslove za razvoj grinja <https://superzena.b92.net/dom-i-porodica/prakticni-saveti/296147/jutarnja-navika-koja-moze-da-stvori-idealne-uslove-za-razvoj-grinja/vest> tags=["Najnovije"]
+- Suva i zategnuta koža nije slučajnost: Pet grešaka koje pravimo čim počne zima <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/296294/nega-koze-zimi-zahteva-drugaciju-rutinu-ovo-su-najcesce-greske/vest> tags=[]
+- Deca koja su odrasla uz muziku imaju 7 posebnih navika: Jedna ih izdvaja od svih ostalih <https://superzena.b92.net/dom-i-porodica/roditeljstvo/296271/deca-koja-su-odrastala-uz-muziku-steknu-ovih-7-navika/vest> tags=[]
 
 ### Blic
-Categories: {"drustvo":5,"hronika":6,"zabava":26,"zivot":7,"politika":15,"ekonomija":5,"svet":4,"zdravlje":1,"kultura":1}
+Categories: {"ekonomija":14,"zabava":11,"drustvo":7,"kultura":3,"svet":9,"hronika":9,"politika":9,"zivot":6,"tehnologija":2}
 
 ### Politika
-Categories: {"svet":6,"ostalo":7,"hronika":2,"ekonomija":3,"drustvo":1,"sport":1}
+Categories: {"ostalo":6,"hronika":5,"politika":5,"sport":1,"svet":3}
 Uncategorized sample:
-- Tužba protiv „Tesle”: autopilot video opasnost, ali nije sprečio smrtonosni sudar <https://www.politika.rs/scc/clanak/814054/tuzba-protiv-tesle-autopilot-video-opasnost-ali-nije-sprecio-smrtonosni-sudar> tags=[]
-- Ziđin i Rudarsko-geološki fakultet jačaju partnerstvo u obrazovanju budućih inženjera <https://www.politika.rs/scc/clanak/814040/zidin-i-rudarsko-geoloski-fakultet-jacaju-partnerstvo-u-obrazovanju-buducih-inzenjera> tags=[]
-- RIK usvojio novo uputstvo za glasanje van biračkog mesta <https://www.politika.rs/scc/clanak/814035/rik-usvojio-novo-uputstvo-za-glasanje-van-birackog-mesta> tags=[]
-- Evropa uvezla 127.000 tona vatrometa za gotovo 400 miliona evra <https://www.politika.rs/scc/clanak/814034/evropa-uvezla-127-000-tona-vatrometa-za-gotovo-400-miliona-evra> tags=[]
-- Sudovima preti paraliza, četvrtina sudijskih mesta već nepopunjena <https://www.politika.rs/scc/clanak/814031/sudovima-preti-paraliza-cetvrtina-sudijskih-mesta-vec-nepopunjena> tags=[]
-- Novi pritisak EU: Srbija i BiH na udaru zbog vizne politike <https://www.politika.rs/scc/clanak/814027/novi-pritisak-eu-srbija-i-bih-na-udaru-zbog-vizne-politike> tags=[]
+- U Srbiji sutra oblačno i hladno <https://www.politika.rs/scc/clanak/814164/u-srbiji-sutra-oblacno-i-hladno> tags=[]
+- Nataša Pirc Musar najavila kandidaturu za drugi predsednički mandat <https://www.politika.rs/scc/clanak/814160/natasa-pirc-musar-najavila-kandidaturu-za-drugi-predsednicki-mandat> tags=[]
+- Kokanović i Krizmanić reagovali zbog sumnje da predstavnica plenuma snima sednicu i dokumentaciju <https://www.politika.rs/scc/clanak/814159/kokanovic-i-krizmanic-reagovali-zbog-sumnje-da-predstavnica-plenuma-snima-sednicu-i-dokumentaciju> tags=[]
+- Promenu posla u Srbiji planira 38,5 odsto zaposlenih <https://www.politika.rs/scc/clanak/814158/promenu-posla-u-srbiji-planira-38-5-odsto-zaposlenih> tags=[]
+- Dva tankera pogođena kod obale Omana, prijavljeno više žrtava <https://www.politika.rs/scc/clanak/814150/dva-tankera-pogodena-kod-obale-omana-prijavljeno-vise-zrtava> tags=[]
+- Na VMA primljeno šestoro ljudi zbog padova sa krovova u Bariču <https://www.politika.rs/scc/clanak/814151/na-vma-primljeno-sestoro-ljudi-zbog-padova-sa-krovova-u-baricu> tags=[]
 
 ### RTS
-Categories: {"hronika":5,"ostalo":1,"politika":7,"region":1,"drustvo":4,"zivot":1,"ekonomija":1}
-Uncategorized sample:
-- RIK: Usvojeno uputstvo za glasanje van biračkih mesta <https://www.rts.rs/vesti/predsednicki-izbori-2026/6113383/rik-usvojeno-uputstvo-za-glasanje-van-birackih-mesta.html> tags=["Predsednički izbori 2026"]
+Categories: {"hronika":7,"ekonomija":2,"svet":1,"drustvo":5,"region":2,"politika":2,"zivot":1}
