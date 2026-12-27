@@ -1,95 +1,90 @@
 # Feed check
 
-Run: 2026-12-27T10:33:52.211Z
+Run: 2026-12-27T20:27:41.699Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 49 | https://n1info.rs/feed/ | 49 | 0 |
+| N1 | yes | 44 | https://n1info.rs/feed/ | 44 | 1 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +74) | 77 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +90) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"ekonomija":3,"politika":10,"zivot":8,"ostalo":7,"svet":14,"region":1,"drustvo":3,"hronika":2,"sport":1}
-- [ekonomija] Stručnjak za energetiku: Poskupljenje struje moguće od februara ili marta
-- [politika] RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore
-- [zivot] Nije sebičnost već granica: Sedam stvari koje srećni ljudi ne dele sa drugima
-- [politika] (BLOG) Srbija bira predsednika, glasali Dačić i Saičić: Objavljena izlaznost do 10 časova
-- [ostalo] CRTA: Bez ozbiljnih nepravilnosti, osam odsto biračkih mesta otvoreno sa zakašnjenjem
-- [politika] "Ako je u Pukovcu mirno, znate kako protiču izbori": Izlaznost u Nišu "nezahvalna" - neka biračka mesta ukinuta, neka promenjena
+Categories: {"politika":20,"drustvo":5,"ostalo":4,"svet":7,"hronika":5,"zivot":3}
+- [politika] Saičić nakon proglašenja pobede: Želimo da Srbija bude zemlja na koju će se svi drugi ugledati
+- [politika] Iako je izlaznost bila mala, Saičić osvojio više glasova od Tome Nikolića kada je SNS došao na vlast
+- [politika] (BLOG) Radomir Saičić, novi predsednik Srbije, poručio da će sa vladom sarađivati u okviru ustavnih ovlašćenja
+- [politika] Crta: Radomir Saičić pobednik na predsedničkim izborima, osvojio 83,7 odsto glasova
+- [politika] Pored RIK-a i CRTE, i Vučić brojao glasove: "Izlaznost 34,1 posto, posle 63 dana šikaniranja građani Srbije odgovorili"
+- [drustvo] Petrović: Mala izlaznost je možda i poruka - glas 25. oktobra je bio protiv nečega, a ovo je glas za nekoga
+  - flagged (self): N1 Studio Live: Drugačiji izbori https://n1info.rs/najave-emisija/n1-studio-live-drugaciji-izbori/
 
 Uncategorized sample (for tuning):
-- CRTA: Bez ozbiljnih nepravilnosti, osam odsto biračkih mesta otvoreno sa zakašnjenjem | https://n1info.rs/vesti/crta-bez-ozbiljnih-nepravilnosti-osam-odsto-birackih-mesta-otvoreno-sa-zakasnjenjem/ | tags: ["Vesti","predsednički izbori","crta","raša nedeljkov","predsednički izbori 2026"]
-- I u Novom Pazaru na nekim biračkim mestima nedovoljno članova biračkih odbora | https://n1info.rs/vesti/i-u-pazaru-na-nekim-birackim-mestima-nedovoljno-clanova-birackih-odbora/ | tags: ["Vesti","novi pazar","predsednički izbori 2026"]
-- Veliki odziv srpske dijaspore u Australiji: U Melburnu do 18 časova glasalo 80,6 odsto birača | https://n1info.rs/vesti/veliki-odziv-srpske-dijaspore-u-australiji-u-melburnu-do-18-casova-glasalo-806-odsto-biraca/ | tags: ["Vesti","predsednički izbori 2026","australija"]
-- Na današnji dan, 27. decembar: Indonezija dobila suverenitet, osnovan MMF, rođen Luj Paster | https://n1info.rs/vesti/na-danasnji-dan-27-decembar-indonezija-dobila-suverenitet-osnovan-mmf-rodjen-luj-paster/ | tags: ["Vesti","na današnji dan","beta kalendar"]
-- Direktor Vojvodinašuma: Sanacija Deliblatske peščare trebalo bi da počne krajem januara | https://n1info.rs/vesti/direktor-vojvodinasuma-sanacija-deliblatske-pescare-pocetak-krajem-januara/ | tags: ["Vesti","Zeleni kutak","vojvodinašume","sanacija","marko marinković","deliblatska peščara"]
-- Najmanje deset napada za mesec i po dana na kuće i firme: Zašto baš Obrenovac? | https://n1info.rs/vesti/sta-stoji-iza-sve-ucestalijih-bombaskih-napada-u-obrenovcu/ | tags: ["Vesti","obrenovac","maloletnici","bombe","pretnje","poslovni objekat"]
-- Dnevnik u 19 (26.12.2026) | https://n1info.rs/video/dnevnik-n1-26-decembar-2026/ | tags: ["Video","Dnevnik","dnevnik u 19 h","dnevnik","video","dnevnik u 19"]
+- Mediji: Slab odziv birača sa KiM | https://n1info.rs/vesti/mediji-slab-odziv-biraca-sa-kim/ | tags: ["Vesti","kosovo","predsednički izbori 2026"]
+- U Kraljevu bez većih nepravilnosti, izlaznost do 18 sati nešto više od 31 odsto | https://n1info.rs/vesti/u-kraljevu-bez-vecih-nepravilnosti-izlaznost-do-18-sati-nesto-vise-od-31-odsto/ | tags: ["Vesti","predsednički izbori","predsednički izbori 2026","kraljevo","izbori 2026"]
+- Uručena priznanja Milunka Savić za 2026. godinu, posthumno nagrađena i majorka Žandarmerije stradala u Bariču | https://n1info.rs/vesti/urucena-priznanja-milunka-savic-za-2026-godinu-posthumno-nagradjena-i-majorka-zandarmerije-stradala-u-baricu/ | tags: ["Vesti","milica đurđević stamenkovski","milica tešić","milunka savić","nagrada"]
+- Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka | https://n1info.rs/vesti/putevi-srbije-upozorili-vozace-na-maglu-pogotovo-na-deonicama-u-blizini-reka/ | tags: ["Vesti","magla","vozači","putevi srbije"]
 
 ## Nova.rs
-Categories: {"politika":14,"zabava":6,"sport":12,"zivot":7,"svet":6,"ekonomija":1,"drustvo":1,"hronika":3}
-- [politika] BLOG UŽIVO CRTA saopštila koliko je građana izašlo na izbore do 10.00 sati, iz RIK-a poručuju da izbori prolaze bez većih nepravilnosti
-- [politika] Do 10.00 sati glasalo 5,7 odsto birača: Pogledajte kakva je bila izlaznost 25. oktobra u isto vreme, ali i na prošlim predsedničkim izborima
-- [zabava] Ćerka Olge Odanović je poznata glumica: Evo zašto je odbila da igra sa majkom u seriji "Radio Mileva" (FOTO)
-- [sport] Jakiroviću pozlilo protiv Liverpula, sada se oglasio i objasnio šta se dogodilo
-- [sport] Sada i zvanično: Bivši as Zvezde potpisao za Olimpijakos
-- [politika] "Na VMA sam bio, imao sam tešku operaciju": Povređen u Bariču, ali ipak izašao na glasanje
+Categories: {"sport":13,"politika":17,"hronika":2,"zabava":5,"drustvo":4,"svet":5,"zivot":4}
+- [sport] Inter zabija "nož u leđa" najvećem rivalu, na pomolu jedna od najbolnijih izdaja u istoriji italijanskog fudbala
+- [politika] Prvo obraćanje Radomira Saičića kao predsednika: Želim da Srbija bude zemlja na koju će se drugi ugledati
+- [hronika] Tragedija u Ugrinovcima: Žena poginula u eksploziji kotla
+- [politika] Radomir Saičić je izabran za predsednika Srbije
+- [zabava] Misteriozne smrti dvojice čuvenih srpskih glumaca: Bili su blizanci, a za kraj njihovih života vezuju se priče koje bude jezu
+- [politika] BLOG UŽIVO Srbija izabrala predsednika, CRTA: Radomir Saičić osvojio 1,8 miliona glasova
 
 ## B92
-Categories: {"zdravlje":4,"sport":11,"politika":6,"zivot":21,"ekonomija":11,"svet":8,"tehnologija":3,"kultura":5,"hronika":4,"ostalo":1,"zabava":2,"region":2,"drustvo":2}
-- [zdravlje] Mislite da se hranite zdravo, a zapravo se gojite: Ove četiri namirnice mogu da vam pokvare dijetu
-- [sport] Poznato kada Đoković izlazi na teren
-- [sport] Saša Obradović gleda ka 21. uzastopnoj pobedi
-- [politika] Srbija bira predsednika: Izlaznost do 10 časova – 5,01 odsto; Glasali Čupić, Dačić, Saičić... FOTO/VIDEO
-- [zivot] Zabranili Božić, pa se predomislili: Strah od udara na turizam?
-- [zivot] Neverovatan pronalazak u Dunavu: Otkriće kakvo do sada nije zabeleženo u Evropi
+Categories: {"sport":13,"politika":14,"kultura":3,"zivot":18,"ekonomija":8,"zdravlje":4,"hronika":2,"region":1,"svet":10,"ostalo":2,"zabava":2,"drustvo":1,"tehnologija":2}
+- [sport] "Zmajevi" razbili Široki
+- [politika] Radomir Saičić je novi predsednik Republike Srbije
+- [politika] Radomir Saičić drži prvi govor nakon proglašenja pobede
+- [politika] Saičić je predsednik Srbije – Studentski pokret proglasio pobedu svog kandidata
+- [politika] CRTA objavila prve preliminarne rezultate – Saičić osvojio 83,7 odsto glasova
+- [kultura] Ema Votson ostvarila san: Završila master studije na Oksfordu FOTO
 
 Uncategorized sample (for tuning):
-- Ovo su četiri znaka da te tvoja mama razume bolje od bilo koga drugog | https://superzena.b92.net/dom-i-porodica/roditeljstvo/297063/4-znaka-da-te-tvoja-mama-razume-bolje-od-bilo-koga-drugog/vest | tags: []
+- Žene su prestale da traže puno, a muškarci su navikli da daju još manje | https://superzena.b92.net/superstav/marija/292775/ljubavne-veze-sta-traze-muskarci-a-sta-zene/vest | tags: []
+- Sedam stvari koje srećni ljudi čuvaju samo za sebe | https://superzena.b92.net/lepa-i-zdrava/zdrav-duh/296136/sedam-stvari-koje-srecni-ljudi-cuvaju-samo-za-sebe/vest | tags: []
 
 ## Blic
-Categories: {"zivot":6,"zabava":16,"drustvo":3,"svet":9,"hronika":5,"politika":8,"ekonomija":16,"kultura":2,"ostalo":2,"zdravlje":3}
-- [zivot] Ostavili su ih na Arktiku bez hrane i opreme, a onda su se vratili posle 9 meseci: Nisu mogli da veruju što su zatekli u napuštenoj kolibi
-- [zabava] (FOTO) U JEKU PRIČA O RASKIDU TANJA SAVIĆ I MUKI BEŠIĆ U AMERICI Pevačica na muzičkoj turneji, a sada se oglasio i on, lokacija ga odala
-- [drustvo] Opština Obrenovac saopštila najnovije rezultate analiza vode: Evo gde građani mogu da se snabdeju pijaćom vodom
-- [svet] Ugroženo 62 miliona ljudi: Snažna ciklonska oluja preti istočnoj obali SAD, nižu upozorenja! Pašće i do 40 cm snega, prete poplave
-- [hronika] Pištolj u ruci dok leži u bolničkoj postelji: Ko su osumnjičeni za smrt biznismena u Sarajevu?! Zastrašivali ga zbog fudbalskog saveza, povezani sa navijačkim grupama (Foto)
-- [politika] RIK saopštio prve podatke o izlaznosti do 10 sati: Evo koliko je birača glasalo
+Categories: {"zabava":16,"politika":30,"zivot":7,"hronika":4,"ostalo":1,"drustvo":3,"ekonomija":1,"svet":5,"kultura":2,"zdravlje":1}
+- [zabava] KO JE BILJANA SAIČIĆ, PRVA DAMA SRBIJE Iza sebe ima uspešnu karijeru, a retko se pojavljivala u javnosti
+- [politika] OVO SU PORUKE NOVOG PREDSEDNIKA SRBIJE! Saičić održao prvi govor nakon proglašenja pobede: Slavlje u štabu Studentskog pokreta (FOTO, VIDEO)
+- [zabava] SUPRUGA RADOMIRA SAIČIĆA U SUZAMA NAKON POBEDE NA PREDSEDNIČKIM IZBORIMA Biljanu preplavile emocije u izbornom štabu
+- [politika] Kreni-Promeni: Saičić osvojio više glasova nego Tomislav Nikolić 2012. godine
+- [politika] "RADOMIR SAIČIĆ OSVOJIO 86,6% GLASOVA" Oglasili se iz Studentskog pokreta: Evo koliko ostali kandidati imaju procenata
+- [politika] Upravo održani predsednički izbori oborili neslavni rekord! Pre njih najmanja izlaznost bila je na ovim izborima, evo ko je tada bio na glasačkom listiću
 
 Uncategorized sample (for tuning):
-- Hublot i Džef Kuns podigli su luksuz na novi nivo: MP-14 Origin je više od sata, pravi bestidno raskošan umetnički spektakl | https://www.blic.rs/good-life/satovi-i-nakit/futuristicki-sat-iz-sveta-umetnosti-hublot-i-dzef-kuns-sokirali-luksuznim-detaljima/6415khk | tags: []
-- Ko je novi vlasnik luksuzne jahte Vanish od 71,5 metara? Svi nagađaju | https://www.blic.rs/good-life/automobili-i-jahte/tajanstveni-milijarder-kupio-superjahtu-za-1227-miliona-funti-pred-bozic/r6419th | tags: []
+- BLIC STRIP Crta i piše: Marko Somborac | https://www.blic.rs/blicstrip/blic-strip-crta-i-pise-marko-somborac/bn160np | tags: []
 
 ## Politika
-Categories: {"ostalo":11,"region":1,"svet":6,"sport":1,"drustvo":1}
-- [ostalo] „Telekom Srbijaˮ isplatio peti kupon druge emisije korporativnih obveznica
-- [ostalo] RIK: do 10 sati glasalo 5,01 odsto upisanih birača
-- [ostalo] Voda iz obrenovačkog vodovoda ispravna za piće
-- [ostalo] U Kini predložene nove mere za stabilizaciju tržišta akcija
-- [ostalo] Rekordan broj mladih Holanđana traži pomoć stručnjaka u odvikavanju od vejpa
-- [region] Dodik: Spremni smo da preuzmemo odgovornost i postignemo dogovor o formiranju vlasti
+Categories: {"politika":2,"ostalo":5,"ekonomija":1,"hronika":3,"svet":7,"sport":1,"drustvo":1}
+- [politika] Vučić: Izlaznost od svega 34,1 odsto pokazala duboku podeljenost Srbije
+- [ostalo] Dimitrijević: Prvi rezultati sa birališta stižu posle 21 čas, sve proteklo mirno
+- [ekonomija] Banka Rusije će u februaru razmotriti povećanja kamatnih stopa
+- [hronika] Slučaj ubistva petnaestogodišnje Marili Bert rešen posle više od pola veka
+- [ostalo] Astronauti proveli više od šest sati u svemirskoj šetnji zbog neispravne pumpe
+- [svet] „Njujork tajms”: Ukrajina širi delovanje protiv ruskih interesa širom sveta
 
 Uncategorized sample (for tuning):
-- „Telekom Srbijaˮ isplatio peti kupon druge emisije korporativnih obveznica | https://www.politika.rs/scc/clanak/814927/telekom-srbija%CB%AE-isplatio-peti-kupon-druge-emisije-korporativnih-obveznica | tags: []
-- RIK: do 10 sati glasalo 5,01 odsto upisanih birača | https://www.politika.rs/scc/clanak/814889/rik-do-10-sati-glasalo-5-01-odsto-upisanih-biraca | tags: []
-- Voda iz obrenovačkog vodovoda ispravna za piće | https://www.politika.rs/scc/clanak/814926/voda-iz-obrenovackog-vodovoda-ispravna-za-pice | tags: []
-- U Kini predložene nove mere za stabilizaciju tržišta akcija | https://www.politika.rs/scc/clanak/814925/u-kini-predlozene-nove-mere-za-stabilizaciju-trzista-akcija | tags: []
-- Rekordan broj mladih Holanđana traži pomoć stručnjaka u odvikavanju od vejpa | https://www.politika.rs/scc/clanak/814924/rekordan-broj-mladih-holandana-trazi-pomoc-strucnjaka-u-odvikavanju-od-vejpa | tags: []
-- Dušan Đurković imenovan za v.d. direktora JP „Jugoimport - SDPR” | https://www.politika.rs/scc/clanak/814922/dusan-durkovic-imenovan-za-v-d-direktora-jp-jugoimport-sdpr | tags: []
-- Dvomesečna beba iz Banjaluke hitno prebačena na lečenje u Beograd | https://www.politika.rs/scc/clanak/814919/dvomesecna-beba-iz-banjaluke-hitno-prebacena-na-lecenje-u-beograd | tags: []
-- Aleksandar Čupić glasao u Sopotu | https://www.politika.rs/scc/clanak/814917/aleksandar-cupic-glasao-u-sopotu | tags: []
+- Dimitrijević: Prvi rezultati sa birališta stižu posle 21 čas, sve proteklo mirno | https://www.politika.rs/scc/clanak/815073/dimitrijevic-prvi-rezultati-sa-biralista-stizu-posle-21-cas-sve-proteklo-mirno | tags: []
+- Astronauti proveli više od šest sati u svemirskoj šetnji zbog neispravne pumpe | https://www.politika.rs/scc/clanak/815069/astronauti-proveli-vise-od-sest-sati-u-svemirskoj-setnji-zbog-neispravne-pumpe | tags: []
+- Isključena novogodišnja rasveta u Kikindi zbog sova | https://www.politika.rs/scc/clanak/815066/iskljucena-novogodisnja-rasveta-u-kikindi-zbog-sova | tags: []
+- Karić optužio medije za bojkot | https://www.politika.rs/scc/clanak/815058/karic-optuzio-medije-za-bojkot | tags: []
+- Minsk spreman na obnovu vojnog dijaloga sa Zapadom radi smanjenja tenzija | https://www.politika.rs/scc/clanak/815055/minsk-spreman-na-obnovu-vojnog-dijaloga-sa-zapadom-radi-smanjenja-tenzija | tags: []
 
 ## RTS
-Categories: {"politika":2,"drustvo":6,"region":1,"svet":5,"ekonomija":3,"ostalo":1,"zivot":1,"hronika":1}
-- [politika] Srbija bira predsednika – u izbornoj trci tri kandidata; RIK: Do 10 sati glasalo 5,01 odsto birača
-- [drustvo] Dušan Đurković imenovan za vršioca dužnosti JP "Jugoimport - SDPR"
-- [drustvo] Danas su Materice – kakva je simbolika "vezivanja"
-- [region] Uhapšen osumnjičeni iz Sarajeva za podmetanje požara u restoranu u Sarajevu
-- [drustvo] U Bariču popis štete i procena bezbednosti objekata – stranci smešteni na Sajmu večeras putuje u Indiju
-- [svet] Odlazak poslednjeg kamikaze - smrt o kojoj Japan ćuti
+Categories: {"politika":5,"zivot":1,"svet":2,"hronika":2,"ekonomija":2,"region":1,"drustvo":6,"ostalo":1}
+- [politika] Radomir Saičić pobedio u prvom krugu predsedničkih izbora sa 83,7 odsto glasova, slavlje u štabu "Studenti ponovo pobeđuju"
+- [politika] Saičić: Želimo da Srbija bude zemlja na koju će se drugi ugledati
+- [politika] Šta su kandidati za predsednika Srbije poručili posle glasanja na vanrednim izborima
+- [politika] Srbija bira između tri predsednička kandidata – RIK: Do 18 časova glasalo 30,17 odsto birača; Crta: Do 19 časova glasalo je 31,8 odsto birača
+- [zivot] Vremenska prognoza 28. decembar 2026.
+- [svet] Američka opsada Kube - Karibi imeđu Pompeja i Če Gevare, poslednji sudar imperijalizma i komunizma
 
 Uncategorized sample (for tuning):
 - Orestijević: Manji broj kandidata i izostanak kampanje uticaće na izlaznost; birački spisak čeka suštinska promena | https://www.rts.rs/vesti/predsednicki-izbori-2026/6115894/orestijevic-manji-broj-kandidata-i-izostanak-kampanje-uticace-na-izlaznost-biracki-spisak-ceka-sustinska-promena.html | tags: ["Predsednički izbori 2026"]
