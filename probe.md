@@ -1,10 +1,16 @@
 # Probe
 
-Run: 2026-12-27T20:27:51.644Z
+Run: 2026-12-28T11:59:00.534Z
 
 ## B92 feeds
-RSS directory page https://www.b92.net/info/rss/: 17557 bytes; feed-like links found: 0
-- https://www.b92.net/info/rss/vesti.xml -> ERROR HTTP_404
+RSS directory page https://www.b92.net/info/rss/: 17294 bytes; feed-like links found: 0
+- https://www.b92.net/info/rss/vesti.xml -> 17551 bytes, 20 items, newest 2026-12-28T11:47:00.000Z, oldest 2026-12-28T08:35:00.000Z
+    * Stanković negirao krivicu za ratne zločine na KiM, ostaje u pritvoru još dva meseca | 2026-12-28T11:47 | cats=["Info"] | https://www.b92.net/info/kosovo/297357/stankovic-negirao-krivicu-za-ratne-zlocine-na-kim-ostaje-u-pritvoru-jos-dva-meseca/vest
+    * Dok je jurio Nobelovu nagradu za mir, Donald otvorio nove frontove; Od Iraka, Somalije, Kube.... | 2026-12-28T11:36 | cats=["Info"] | https://www.b92.net/info/svet/297356/trampovi-vojni-napadi-osam-drzava-na-meti-sad-u-drugom-mandatu/vest
+    * Svet u šoku; Napad izveden; F-35 i 32 navođene bombe; Tri zemlje pobesnele FOTO/VIDEO | 2026-12-28T11:32 | cats=["Info"] | https://www.b92.net/info/svet/297285/amerika-napala-kubu/vest
+    * Samleće ih? | 2026-12-28T11:19 | cats=["Info"] | https://www.b92.net/info/svet/297351/tramp-ce-nastaviti-vazdusne-udare-na-kubu/vest
+    * Novoizabrane sudije položile zakletvu | 2026-12-28T11:02 | cats=["Info"] | https://www.b92.net/info/politika/297344/novoizabrane-sudije-polozile-zakletvu/vest
+    * Ovako je Srbija glasala; Na sajtu RIK-a građani mogu da provere izlaznost na svom biračkom mestu | 2026-12-28T10:53 | cats=["Info"] | https://www.b92.net/info/politika/297346/rezultati-predsednickih-izbora-u-srbiji/vest
 - https://www.b92.net/info/rss/svevesti.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/najnovije.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/info.xml -> ERROR HTTP_404
@@ -14,80 +20,80 @@ RSS directory page https://www.b92.net/info/rss/: 17557 bytes; feed-like links f
 - https://www.b92.net/info/rss/drustvo.xml -> ERROR HTTP_404
 - https://www.b92.net/rss/ -> 237950 bytes, 0 items, newest -, oldest -
 - https://www.b92.net/rss -> 237950 bytes, 0 items, newest -, oldest -
-- https://www.b92.net/feed/ -> 17425 bytes, 20 items, newest 2026-12-27T20:17:00.000Z, oldest 2026-12-27T19:09:00.000Z
-    * Saičić je predsednik Srbije – Studentski pokret proglasio pobedu svog kandidata | 2026-12-27T20:07 | cats=["Najnovije"] | https://www.b92.net/info/politika/296984/predsednicki-izbori-u-srbiji-2026/vest
-    * Radomir Saičić je novi predsednik Republike Srbije | 2026-12-27T20:17 | cats=["Najnovije"] | https://www.b92.net/info/politika/297221/radomir-saicic-je-novi-predsednik-republike-srbije/vest
-    * "Zmajevi" razbili Široki | 2026-12-27T20:17 | cats=["Najnovije"] | https://www.b92.net/sport/kosarka/aba/297219/cedevita-olimpija-pobedila-siroki-brijeg-aba-liga-13-kolo/vest
-    * Radomir Saičić drži prvi govor nakon proglašenja pobede | 2026-12-27T20:15 | cats=["Najnovije"] | https://www.b92.net/info/politika/297220/radomir-saicic-drzi-prvi-govor-nakon-proglasenja-pobede/vest
-    * CRTA objavila prve preliminarne rezultate – Saičić osvojio 83,7 odsto glasova | 2026-12-27T20:04 | cats=["Najnovije"] | https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest
-    * "Probao sam sve sa Gaštarovim, niko nije reagovao – zvao me je i Terzić" | 2026-12-27T20:00 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/srpski-fudbal/297217/ranko-stojic-o-odlasku-talenata-iz-srbije-probao-sam-sve-sa-gastarovim/vest
+- https://www.b92.net/feed/ -> 17162 bytes, 20 items, newest 2026-12-28T11:57:00.000Z, oldest 2026-12-28T10:50:00.000Z
+    * Raskinula je sa 17 godina mlađim – baš pred praznike: "Pomislila sam da je poseban" FOTO | 2026-12-28T11:57 | cats=["Najnovije"] | https://superzena.b92.net/ljubav-i-strast/veze-i-odnosi/297333/esli-roberts-raskinula-sa-17-godina-mladjim-deckom/vest
+    * "Amerikanci, branićemo se, ovo je kukavičluk" | 2026-12-28T11:56 | cats=["Najnovije"] | https://www.b92.net/info/svet/297361/kubanski-predsednik-branicemo-se/vest
+    * Gotovo: Dejan Stanković ponovo u Italiji | 2026-12-28T11:55 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/vesti/297360/dejan-stankovic-preuzima-pizu/vest
+    * Stanković negirao krivicu za ratne zločine na KiM, ostaje u pritvoru još dva meseca | 2026-12-28T11:47 | cats=["Najnovije"] | https://www.b92.net/info/kosovo/297357/stankovic-negirao-krivicu-za-ratne-zlocine-na-kim-ostaje-u-pritvoru-jos-dva-meseca/vest
+    * Crvena zvezda u trci za krilo Brentforda | 2026-12-28T11:41 | cats=["Najnovije"] | https://www.b92.net/sport/fudbal/srpski-fudbal/297314/crvena-zvezda-zainteresovana-za-igraca-brentforda/vest
+    * Dok je jurio Nobelovu nagradu za mir, Donald otvorio nove frontove; Od Iraka, Somalije, Kube.... | 2026-12-28T11:36 | cats=["Najnovije"] | https://www.b92.net/info/svet/297356/trampovi-vojni-napadi-osam-drzava-na-meti-sad-u-drugom-mandatu/vest
 
 ### B92 homepage headlines vs feeds
-homepage: 678991 bytes, 77 headline-like links
-- Tajna studija ogolila američku vojsku; Kina bi ih uništila? | https://www.b92.net/info/svet/297190/tajna-americka-studija-otkrila-porazavajuce-cinjenice-o-toj-vojsci/vest | in feeds: NONE
-- uživo Ukrajina na udaru; Rusi &quot;biju&quot; balističkim raketama; Aktivirana PVO FOTO/V | https://www.b92.net/info/svet/297052/rat-u-ukrajini-1767-dan/vest | in feeds: NONE
-- Fico ponovo otišao kod Putina, opozicija ga žestoko napala; &quot;Nema mandat da mu ljubi  | https://www.b92.net/info/svet/297180/robert-fico-otisao-u-moskvu-ponovo/vest | in feeds: NONE
-- Tragedija u Ugrinovcima; Žena poginula nakon eksplozije kotla | https://www.b92.net/info/hronika/297207/zena-poginula-nakon-eksplozije-kotla-u-ugrinovcima/vest | in feeds: NONE
-- uživo Saičić je predsednik Srbije – Studentski pokret proglasio pobedu svog kandidata | https://www.b92.net/info/politika/296984/predsednicki-izbori-u-srbiji-2026/vest | in feeds: NONE
-- Radomir Saičić je novi predsednik Republike Srbije | https://www.b92.net/info/politika/297221/radomir-saicic-je-novi-predsednik-republike-srbije/vest | in feeds: NONE
-- CRTA objavila prve preliminarne rezultate – Saičić osvojio 83,7 odsto glasova | https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest | in feeds: NONE
-- Saičić: &quot;Ovo su prvi izbori koji su potekli u fer atmosferi&quot;; &quot;Ne bih sada  | https://www.b92.net/info/politika/297212/saicic-ovo-su-prvi-izbori-koji-su-potekli-u-fer-atmosferi-ne-bih-sada-nagadjao-o-konacnim-rezultatima/vest | in feeds: NONE
-- Bogoljub Karić je glasao, samo nije snimljen ili fotografisan | https://www.b92.net/info/politika/297203/bogoljub-karic-se-oglasio-nakon-spekulacija-da-nije-glasao/vest | in feeds: NONE
-- Dačić: &quot;Očekujem bolji rezultat nego na parlamentarnim izborima&quot; | https://www.b92.net/info/politika/297082/predsednicki-izbori-u-srbiji-oglasio-se-ivica-dacic/vest | in feeds: NONE
-- Radomir Saičić drži prvi govor nakon proglašenja pobede | https://www.b92.net/info/politika/297220/radomir-saicic-drzi-prvi-govor-nakon-proglasenja-pobede/vest | in feeds: NONE
-- Da li predsednički izbori mogu da propadnu zbog male izlaznosti?; Ovo su odgovori na sva v | https://www.b92.net/info/politika/297198/ne-postoji-minimalna-izlaznost-za-predsednicke-izbore-u-srbiji/vest | in feeds: NONE
-- Šta se zaista dogodilo u Bariču?; Vojni analitičar otkrio šta se zna o dronu i upozorio na | https://www.b92.net/info/hronika/297186/dron-u-baricu-vojni-analiticar-otkrio-sta-se-zna-o-incidentu-i-odbrani-srbije/vest | in feeds: NONE
-- Haos u Turskoj: Gorela hala, navijači divljali – prekinut derbi Fenera i Galate VIDEO | https://www.b92.net/sport/kosarka/vesti/297211/prekinuta-utakmica-zenske-kosarke-derbi-fenerbahce-galatasaraj/vest | in feeds: NONE
-- Oglasili se lekari zbog GTA 6: &quot;Hitno uklonite, mi nismo meta&quot; | https://www.b92.net/zivot/aktuelno/297210/lekari-traze-od-rokstara-da-izbace-scene-nasilja-iz-bolnice-iz-igrice-gta-6/vest | in feeds: NONE
-- Banka građanima preporučuje da imaju 70 evra u kešu: &quot;Budite spremni&quot;; Tri dana  | https://www.b92.net/biz/svet/vesti/297189/banka-gradjanima-preporucuje-da-imaju-70-evra-u-kesu-budite-spremni-tri-dana-su-kljucna/vest | in feeds: NONE
-- Mančester pobegao iz zone ispadanja! | https://www.b92.net/sport/fudbal/lige-petice/297201/mancester-junajted-pobedio-notingem-forest-20-premijer-liga-17-kolo/vest | in feeds: NONE
-- Hitno aktivirana PVO; Granica je ugrožena? | https://www.b92.net/info/svet/297196/poljska-aktivirala-danas-pvo-zbog-ruskih-napada-u-blizini-njene-granice/vest | in feeds: NONE
-- SAD zadale novi udarac Kini: Zabranjeni &quot;tajni&quot; DJI dronovi i kamere | https://www.b92.net/tehnopolis/aktuelno/296630/sad-zabranile-uvoz-i-prodaju-rebrendiranih-dji-dronova/vest | in feeds: NONE
-- Banke na udaru hakera: Šteta se meri milionima; Uzbuna širom Azije | https://www.b92.net/biz/svet/vesti/297135/talas-sajber-napada-tokom-praznika-pogodio-kinu-japan-i-druge-azijske-zemlje/vest | in feeds: NONE
-- Posle Venecuele, Tramp prelazi na novu metu; Zna li se datum mogućeg napada? | https://www.b92.net/info/svet/297174/tramp-razmatra-vojni-napad-na-kubu-nakon-operacije-u-venecueli/vest | in feeds: NONE
-- Skinuo je naočare poslednji put i nestao iz Holivuda: Gde je nestao Horejšio Kejn? FOTO | https://www.b92.net/zivot/aktuelno/297184/horejsio-kejn-nekad-slavan-sada-zivi-povuceno-iz-javnosti/vest | in feeds: NONE
-- Velike promene u kafićima i restoranima: Evo šta se sve menja od 1. januara | https://www.b92.net/biz/region/vesti/297140/velike-promene-u-kaficima-i-restoranima-evo-sta-se-sve-menja-od-1-januara/vest | in feeds: NONE
-- Teško za gledanje: Zvezda odnela pobedu u Bratislavi pod niskim naponom | https://www.b92.net/sport/kosarka/aba/297131/aba-liga-13-kolo-slovan-crvena-zvezda-5361/vest | in feeds: NONE
-- Ema Votson ostvarila san: Završila master studije na Oksfordu FOTO | https://www.b92.net/kultura/aktuelno/297216/ema-votson-stekla-master-diplomu-na-oksfordu-studiranje-mi-je-bilo-zivotni-san/vest | in feeds: NONE
+homepage: 672792 bytes, 75 headline-like links
+- Putinov čovek: &quot;Mala Trampova pobednička operacija&quot; | https://www.b92.net/info/svet/297339/medvedev-tramp-posle-neuspeha-u-iranu-zeli-malu-pobednicku-operaciju/vest | in feeds: vesti.xml,
+- uživo Ukrajina udarila duboko u Rusiju: Gori važna fabrika; Moskva pokrenula nove napade F | https://www.b92.net/info/svet/297249/rat-u-ukrajini-1768-dan/vest | in feeds: vesti.xml
+- Fico ponovo kod Putina; Slovački premijer otvoreno protiv plana Evropske unije | https://www.b92.net/info/svet/297322/putin-i-fico-u-kremlju/vest | in feeds: vesti.xml
+- Ovo je razlog američkog napada na Kubu; Oglasio se Hegset | https://www.b92.net/info/svet/297278/pit-hegset-o-razlozima-napada-na-kubu/vest | in feeds: NONE
+- uživo Svet u šoku; Napad izveden; F-35 i 32 navođene bombe; Tri zemlje pobesnele FOTO/VIDE | https://www.b92.net/info/svet/297285/amerika-napala-kubu/vest | in feeds: vesti.xml,
+- Ovako je Srbija glasala; Na sajtu RIK-a građani mogu da provere izlaznost na svom biračkom | https://www.b92.net/info/politika/297346/rezultati-predsednickih-izbora-u-srbiji/vest | in feeds: vesti.xml,
+- Ubedljiva pobeda Radomira Saičića uprkos niskoj izlaznosti; Napravljena &quot;politička ra | https://www.b92.net/info/politika/297310/ubedljiva-pobeda-radomira-saicica-na-predsednickim-izborima/vest | in feeds: vesti.xml
+- Saičić poslao poruku svetskim silama posle pobede na izborima: &quot;Uticajnim državama po | https://www.b92.net/info/politika/297245/govor-radomira-saicica-posle-izborne-pobede/vest | in feeds: NONE
+- Šta je obeležilo predsedničke izbore 2026. | https://www.b92.net/info/politika/297247/sta-je-obelezilo-predsednicke-izbore-u-srbiji-2026-godine/vest | in feeds: NONE
+- Gotovo: Dejan Stanković ponovo u Italiji | https://www.b92.net/sport/fudbal/vesti/297360/dejan-stankovic-preuzima-pizu/vest | in feeds: NONE
+- Da li komšije sede na bogatstvu? Prvi tragovi otkriveni još pre 137 godina | https://www.b92.net/biz/region/vesti/297334/da-li-komsije-sede-na-bogatstvu-prvi-tragovi-otkriveni-jos-pre-137-godina/vest | in feeds: NONE
+- Nikola Milenković zatražio sastanak zbog Vlahovića | https://www.b92.net/sport/fudbal/vesti/297294/nikola-milenkovic-na-sastanku-zbog-prelaska-u-besiktas/vest | in feeds: NONE
+- Otkazani koncerti Seke Aleksić i Dina Merlina: &quot;Povodom tragedije...&quot; | https://www.b92.net/zivot/aktuelno/297330/otkazani-koncerti-seke-aleksic-i-dina-merlina-u-baru/vest | in feeds: NONE
+- Proverava se bezbednost &quot;Osmeha Vojvodine&quot;: Koridori Srbije traže reviziju | https://www.b92.net/biz/srbija/vesti/297338/proverava-se-bezbednost-osmeha-vojvodine-koridori-srbije-traze-reviziju/vest | in feeds: NONE
+- Ljajić najavio dva velika projekta u Partizanu: &quot;Želimo da navijači učestvuju u odluk | https://www.b92.net/sport/fudbal/srpski-fudbal/297354/rasim-ljajic-iz-dva-razloga-sam-nezadovoljan-a-imamo-dva-velika-projekta-za-2027-godinu/vest | in feeds: NONE
+- Policija na nogama – velika akcija u Beogradu; &quot;Palo&quot; 10 osoba, u toku pretresi  | https://www.b92.net/info/hronika/297298/hapsenje-u-beogradu-zbog-dilovanja-droge/vest | in feeds: vesti.xml
+- Skandal trese tehnološki svet: Krijumčarili Nvidia čipove za 160 miliona dolara u Kinu? | https://www.b92.net/tehnopolis/aktuelno/297273/megaspeed-optuzen-u-singapuru-za-ilegalan-transfer-nvidia-cipova-vrednih-160-miliona-dolara/vest | in feeds: NONE
+- Sveštenik Ivan Crnogorčević o Radomiru Saičiću: &quot;Prvi put još od vremena Tita...&quot | https://www.b92.net/zivot/aktuelno/297353/svestenik-ivan-crnogorcevic-cestitao-radomiru-saicicu-srbija-je-dobila-coveka-iz-naroda-i-vernog-sina-spc/vest | in feeds: NONE
+- Kupci prestali da kupuju njihove proizvode; Konditorski div priznaje: &quot;Preterali smo  | https://www.b92.net/biz/svet/vesti/297282/lindt-priznao-preterali-smo-s-cenama/vest | in feeds: NONE
+- Dok je jurio Nobelovu nagradu za mir, Donald otvorio nove frontove; Od Iraka, Somalije, Ku | https://www.b92.net/info/svet/297356/trampovi-vojni-napadi-osam-drzava-na-meti-sad-u-drugom-mandatu/vest | in feeds: vesti.xml,
+- Nemci premašili rekord: Izvoz oružja eksplodirao, evo ko najviše kupuje | https://www.b92.net/biz/svet/vesti/297304/nemci-premasili-rekord-izvoz-oruzja-eksplodirao-evo-ko-najvise-kupuje/vest | in feeds: NONE
+- Novi trener Žalgirisa pred Partizan – traži se centar! | https://www.b92.net/sport/kosarka/euroleague/297350/darijus-songaila-izjava-pred-zalgiris-partizan-evroliga-20-kolo/vest | in feeds: NONE
+- Novi Hari Poter otkrio šta mu je rekao Danijel Redklif | https://www.b92.net/kultura/filmtv/297318/mladi-glumac-iz-serije-hari-poter-i-kamen-mudrosti-otkrio-sta-mu-je-rekao-danijel-redklif-koji-je-prvi-igrao-ulogu-harija/vest | in feeds: NONE
+- Zatvara se punkt na Sajmu: 14 stranaca seli se u centre u Bujanovcu i Preševu | https://www.b92.net/lokal/beograd/drustvo/297289/zatvara-se-punkt-na-sajmu-14-stranaca-seli-se-u-centre-u-bujanovcu-i-presevu/vest | in feeds: NONE
+- Dabl-dabl u &quot;starkama&quot; – NBA as šokirao planetu! VIDEO | https://www.b92.net/sport/kosarka/nba/297320/nba-dzeret-alen-u-starkama-upisao-dabl-dabl-protiv-vasingtona/vest | in feeds: NONE
 
 ### B92 homepage markup samples (to find where story images live)
 ```html
-="icon"> <svg width='10' height="9"> <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="297190" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/297190/tajna-americka-studija-otkrila-porazavajuce-cinjenice-o-toj-vojsci/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2026-07-22/256521_13289066_s.webp?timestamp=1798394008" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2026-07-22/256521_13289066_kf.jpg?timestamp=1798394008" alt="Tajna studija ogolila američku vojsku; Kina bi ih uništila?" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+="icon"> <svg width='10' height="9"> <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="297339" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/297339/medvedev-tramp-posle-neuspeha-u-iranu-zeli-malu-pobednicku-operaciju/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2025-10-17/178967_najnovija-vest-b92_s.webp?timestamp=1798454171" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2025-10-17/178967_najnovija-vest-b92_kf.jpg?timestamp=1798454171" alt="Putinov čovek: &quot;Mala Trampova pobednička operacija&quot;" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-ef="https://www.b92.net/svi-komentari/297190" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/297190/tajna-americka-studija-otkrila-porazavajuce-cinjenice-o-toj-vojsci/vest"> <span data-upscore-title > Tajna studija ogolila američku vojsku; Kina bi ih uništila? </span> </a></h2> <p class="news-item-description">Tajna studija, koju je naručilo Ratno vazduho
+ef="https://www.b92.net/svi-komentari/297339" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/297339/medvedev-tramp-posle-neuspeha-u-iranu-zeli-malu-pobednicku-operaciju/vest"> <span data-upscore-title > Putinov čovek: &quot;Mala Trampova pobednička operacija&quot; </span> </a></h2> <p class="news-item-description">Zamenik predsednika Saveta bezbednosti Rusije
 ```
 ```html
-/p> <p class="news-item-before-time"> <span class="before-time-number">2</span> <span class="before-time-text">h</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="297052" > <div class="news-item-image-wrapper"> <span class="live-dot"><span></span></span> <a href="https://www.b92.net/info/svet/297052/rat-u-ukrajini-1767-dan/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2026-12-26/299047_14358723_s.webp?timestamp=1798394428" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2026-12-26/299047_14358723_kf.jpg?timestamp=1798394428" alt="Ukrajina na udaru; Rusi &quot;biju&quot; balističkim raketama; Aktivirana PVO FOTO/VIDEO" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+/p> <p class="news-item-before-time"> <span class="before-time-number">1</span> <span class="before-time-text">h</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="297249" > <div class="news-item-image-wrapper"> <span class="live-dot"><span></span></span> <a href="https://www.b92.net/info/svet/297249/rat-u-ukrajini-1768-dan/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2026-12-01/292630_tan2026-12-0113052168-3_s.webp?timestamp=1798458719" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2026-12-01/292630_tan2026-12-0113052168-3_kf.jpg?timestamp=1798458719" alt="Ukrajina udarila duboko u Rusiju: Gori važna fabrika; Moskva pokrenula nove napade FOTO/VIDEO" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-ef="https://www.b92.net/svi-komentari/297052" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/297052/rat-u-ukrajini-1767-dan/vest"> <span class="live-text-title"> uživo </span> <span data-upscore-title > Ukrajina na udaru; Rusi &quot;biju&quot; balističkim raketama; Aktivirana PVO FOTO/VIDEO </span> </a></h2> <p class="news-item-description">Rat u Ukrajini – 1.767. dan. Ruske snage su t
+297249" class="news-item-comments-number">1</a> <a href="https://www.b92.net/svi-komentari/297249" class="news-item-author"></a> </div> <div class="news-item-data"> <span class="news-item-category" style="color:#106DB9" > Istočni front </span> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/297249/rat-u-ukrajini-1768-dan/vest"> <span class="live-text-title"> uživo </span> <span data-upscore-title > Ukrajina udarila duboko u Rusiju: Gori važna fabrika; Moskva pokrenula nove napade FOTO/VIDEO </span> </a></h2> <p class="news-item-description">Rat u Ukrajini – 1.768. dan. Rusija nastavlja
 ```
-img tags on homepage: 209; with data-src: 0; picture/source: 640
+img tags on homepage: 208; with data-src: 0; picture/source: 634
 
 ## YouTube
 ### N1
 feed https://n1info.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@N1infoTV ; https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw
   https://www.youtube.com/@N1infoTV -> id UCpglal7d5mhV4lA1b3-DsCw  name N1
-  video feed OK: 15 videos, newest 2026-12-27T20:19: Saičić: Ne sumnjam u podršku naroda programu studentskog pokreta | thumb yes
+  video feed OK: 15 videos, newest 2026-12-28T11:36: Čečen: Neverovatno je da smo šokirani dosadnošću izbora | thumb yes
   https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw -> id UCpglal7d5mhV4lA1b3-DsCw
-  video feed OK: 15 videos, newest 2026-12-27T20:19: Saičić: Ne sumnjam u podršku naroda programu studentskog pokreta | thumb yes
+  video feed OK: 15 videos, newest 2026-12-28T11:36: Čečen: Neverovatno je da smo šokirani dosadnošću izbora | thumb yes
 ### Nova.rs
 feed https://nova.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg
   https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg -> id UCloa3CgQMtGSeqjLkpQlEFg
-  video feed OK: 15 videos, newest 2026-12-27T12:42: Marko Vujić: Barič i izbor premijera uticali na izlaznost | thumb yes
+  video feed OK: 15 videos, newest 2026-12-28T11:04: Mentalno razgibavanje: Gospodin Predsednik | thumb yes
 ### B92
 feed https://www.b92.net/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@B92TV
   https://www.youtube.com/@B92TV -> id UCOJ46tnlQ39S11UreLtkq5Q  name B92 TV
-  video feed OK: 15 videos, newest 2026-12-25T17:30: Banka - Čačak (25.12.2026) | thumb yes
+  video feed OK: 15 videos, newest 2026-12-25T17:30: Koji pisac je tražio da mu se dela spale nakon smrti? | Banka | thumb yes
 ### Blic
 feed https://www.blic.rs/rss/danasnje-vesti: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@Bliconline1 ; https://www.youtube.com/channel/UCvUZc0dr8pQkjYwKhw632Zw
   https://www.youtube.com/@Bliconline1 -> id UCh8iuMWj3-8WvABLcAjWDPQ  name Blic
-  video feed OK: 15 videos, newest 2026-12-27T19:30: ISTINA O NASLEDSTVU DŽEJA RAMADANOVSKOG Ćerka Marija o borbi za autorska prava:" | thumb yes
+  video feed OK: 15 videos, newest 2026-12-28T11:00: "Crep po crep - krov" - kako su solidarnost i humanost influensera pomogle ljudi | thumb yes
   https://www.youtube.com/channel/UCvUZc0dr8pQkjYwKhw632Zw -> id UCvUZc0dr8pQkjYwKhw632Zw
   video feed OK: 15 videos, newest 2025-12-17T19:42: AI u školama: Posete srednjoškolaca kompanijama Nordeus, Vega IT i Tenderly | thumb yes
 ### Politika
