@@ -1,90 +1,100 @@
 # Feed check
 
-Run: 2026-12-27T20:27:41.699Z
+Run: 2026-12-28T11:58:44.820Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 44 | https://n1info.rs/feed/ | 44 | 1 |
-| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +90) | 76 | 0 |
+| N1 | yes | 48 | https://n1info.rs/feed/ | 48 | 3 |
+| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 1 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +87) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"politika":20,"drustvo":5,"ostalo":4,"svet":7,"hronika":5,"zivot":3}
-- [politika] Saičić nakon proglašenja pobede: Želimo da Srbija bude zemlja na koju će se svi drugi ugledati
-- [politika] Iako je izlaznost bila mala, Saičić osvojio više glasova od Tome Nikolića kada je SNS došao na vlast
-- [politika] (BLOG) Radomir Saičić, novi predsednik Srbije, poručio da će sa vladom sarađivati u okviru ustavnih ovlašćenja
-- [politika] Crta: Radomir Saičić pobednik na predsedničkim izborima, osvojio 83,7 odsto glasova
-- [politika] Pored RIK-a i CRTE, i Vučić brojao glasove: "Izlaznost 34,1 posto, posle 63 dana šikaniranja građani Srbije odgovorili"
-- [drustvo] Petrović: Mala izlaznost je možda i poruka - glas 25. oktobra je bio protiv nečega, a ovo je glas za nekoga
-  - flagged (self): N1 Studio Live: Drugačiji izbori https://n1info.rs/najave-emisija/n1-studio-live-drugaciji-izbori/
+Categories: {"politika":10,"hronika":4,"sport":1,"ostalo":4,"svet":14,"ekonomija":5,"zivot":5,"region":3,"drustvo":2}
+- [politika] (BLOG) Srbija posle predsedničkih izbora: Saičić ubedljivo pobedio - "bilo je očekivano"
+- [hronika] Tužilaštvo traži dve godine zatvora za optuženog za paljenje "Central paba" na Novom Beogradu
+- [sport / AD:self] "Pick and roll" sa Mićom Berićem u 22.40: Partizan mora u "rudnik", dokle će Zvezda da gazi?
+- [politika] Drugi osnovni sud: Rešenje o produženju pritvora Vučićeviću doneto u zakonski propisanom roku
+- [ostalo] Deo Bariča dobija vodu, ali samo za tehničku upotrebu
+- [ostalo / AD:sponsored] Godina dobrih dela: Humanost koja menja živote
+  - flagged (self): "Pick and roll" sa Mićom Berićem u 22.40: Partizan mora u "rudnik", dokle će Zvezda da gazi? https://n1info.rs/najave-emisija/pick-and-roll-sa-micom-bericem-u-2240-partizan-mora-u-rudnik-dokle-ce-zvezda-da-gazi/
+  - flagged (sponsored): Godina dobrih dela: Humanost koja menja živote https://n1info.rs/vesti/godina-dobrih-dela-humanost-koja-menja-zivote/
+  - flagged (self): Dan uživo: Poruke i opomene predsedničkih izbora https://n1info.rs/najave-emisija/dan-uzivo-poruke-i-opomene-predsednickih-izbora/
 
 Uncategorized sample (for tuning):
-- Mediji: Slab odziv birača sa KiM | https://n1info.rs/vesti/mediji-slab-odziv-biraca-sa-kim/ | tags: ["Vesti","kosovo","predsednički izbori 2026"]
-- U Kraljevu bez većih nepravilnosti, izlaznost do 18 sati nešto više od 31 odsto | https://n1info.rs/vesti/u-kraljevu-bez-vecih-nepravilnosti-izlaznost-do-18-sati-nesto-vise-od-31-odsto/ | tags: ["Vesti","predsednički izbori","predsednički izbori 2026","kraljevo","izbori 2026"]
-- Uručena priznanja Milunka Savić za 2026. godinu, posthumno nagrađena i majorka Žandarmerije stradala u Bariču | https://n1info.rs/vesti/urucena-priznanja-milunka-savic-za-2026-godinu-posthumno-nagradjena-i-majorka-zandarmerije-stradala-u-baricu/ | tags: ["Vesti","milica đurđević stamenkovski","milica tešić","milunka savić","nagrada"]
-- Putevi Srbije upozorili vozače na maglu, pogotovo na deonicama u blizini reka | https://n1info.rs/vesti/putevi-srbije-upozorili-vozace-na-maglu-pogotovo-na-deonicama-u-blizini-reka/ | tags: ["Vesti","magla","vozači","putevi srbije"]
+- Deo Bariča dobija vodu, ali samo za tehničku upotrebu | https://n1info.rs/vesti/deo-barica-dobija-vodu-ali-samo-za-tehnicku-upotrebu/ | tags: ["Vesti","barič","mislođin","voda","obrenovac","tehnička voda"]
+- Godina dobrih dela: Humanost koja menja živote | https://n1info.rs/vesti/godina-dobrih-dela-humanost-koja-menja-zivote/ | tags: ["Vesti","teatar humanosti","pr","fondacija mozzart"]
+- Prvi rezultati pregleda objekata u Bariču: U najteže pogođenom sektoru 95 odsto nije za upotrebu | https://n1info.rs/vesti/prvi-rezultati-pregleda-objekata-u-baricu-u-najteze-pogodjenom-sektoru-95-odsto-nije-za-upotrebu/ | tags: ["Vesti","procena štete","eksplozija","eksplozija u bariču","ivan ignjatović","inženjeri"]
+- Odbor za odbranu obišao Barič: "Neophodni su brža reakcija i bolja koordinacija" | https://n1info.rs/vesti/odbor-za-odbranu-obisao-baric-neophodni-su-brza-reakcija-i-bolja-koordinacija/ | tags: ["Vesti","odbor za odbranu i unutrašnje poslove","odbor skupštine srbije za odbranu i unutrašnja pitanja","mala moštanica","barič","mislođin"]
 
 ## Nova.rs
-Categories: {"sport":13,"politika":17,"hronika":2,"zabava":5,"drustvo":4,"svet":5,"zivot":4}
-- [sport] Inter zabija "nož u leđa" najvećem rivalu, na pomolu jedna od najbolnijih izdaja u istoriji italijanskog fudbala
-- [politika] Prvo obraćanje Radomira Saičića kao predsednika: Želim da Srbija bude zemlja na koju će se drugi ugledati
-- [hronika] Tragedija u Ugrinovcima: Žena poginula u eksploziji kotla
-- [politika] Radomir Saičić je izabran za predsednika Srbije
-- [zabava] Misteriozne smrti dvojice čuvenih srpskih glumaca: Bili su blizanci, a za kraj njihovih života vezuju se priče koje bude jezu
-- [politika] BLOG UŽIVO Srbija izabrala predsednika, CRTA: Radomir Saičić osvojio 1,8 miliona glasova
+Categories: {"hronika":5,"svet":8,"zabava":5,"drustvo":2,"politika":12,"zivot":4,"sport":6,"kultura":3,"ostalo":2,"ekonomija":3}
+- [hronika] Razbio staklo, pa ubacio četiri Molotovljeva koktela u "Central pab": Uhapšen piroman
+- [svet] BLOG UŽIVO Tramp nazvao Kubu "zatvoreničkim logorom", Moskva i Teheran se oglasili nakon američkog napada: "Neizazvani čin agresije"
+- [svet] Grčka na udaru gripa, koronavirusa i RSV-a: Pune bolnice, zdravstveni sistem na ivici
+- [zabava] Ćerka pokojnog Džeja progovorila o maćehi i borbi za autorska prava: "Sestra i ja smo tatine jedine naslednice"
+- [drustvo] Prvi rezultati pregleda objekata u Bariču: U najteže pogođenom sektoru 95 odsto nije za upotrebu, stručni timovi i dalje obilaze teren
+- [politika] Biber: Kandidati SL pokrivaju ceo politički spektar ali povezuje ih isti cilj
+  - flagged (sponsored): Dejan je savladao brojne životne prepreke, završio Pravni fakultet, a danas svoju snagu daruje drugima https://nova.rs/vesti/drustvo/dejan-je-savladao-brojne-zivotne-prepreke-zavrsio-pravni-fakultet-a-danas-svoju-snagu-daruje-drugima/
+
+Uncategorized sample (for tuning):
+- Kuća sa 1000 vrata - gost Mladen Arsenović, violončelista | https://nova.rs/emisije/kuca-sa-1000-vrata-gost-mladen-arsenovic-violoncelista/ | tags: ["Emisije","kuća sa 1000 vrata cela emisija"]
+- Pokreni se - Cela emisija - 27.12.2026. | https://nova.rs/emisije/pokreni-se-cela-emisija-27122026/ | tags: ["Emisije","pokreni se cela emisija"]
 
 ## B92
-Categories: {"sport":13,"politika":14,"kultura":3,"zivot":18,"ekonomija":8,"zdravlje":4,"hronika":2,"region":1,"svet":10,"ostalo":2,"zabava":2,"drustvo":1,"tehnologija":2}
-- [sport] "Zmajevi" razbili Široki
-- [politika] Radomir Saičić je novi predsednik Republike Srbije
-- [politika] Radomir Saičić drži prvi govor nakon proglašenja pobede
-- [politika] Saičić je predsednik Srbije – Studentski pokret proglasio pobedu svog kandidata
-- [politika] CRTA objavila prve preliminarne rezultate – Saičić osvojio 83,7 odsto glasova
-- [kultura] Ema Votson ostvarila san: Završila master studije na Oksfordu FOTO
+Categories: {"sport":11,"region":2,"svet":14,"ekonomija":9,"zivot":18,"zdravlje":4,"ostalo":3,"politika":6,"tehnologija":3,"drustvo":3,"kultura":2,"hronika":4,"zabava":1}
+- [sport] Gotovo: Dejan Stanković ponovo u Italiji
+- [sport] Crvena zvezda u trci za krilo Brentforda
+- [region] Stanković negirao krivicu za ratne zločine na KiM, ostaje u pritvoru još dva meseca
+- [svet] Dok je jurio Nobelovu nagradu za mir, Donald otvorio nove frontove; Od Iraka, Somalije, Kube....
+- [svet] Svet u šoku; Napad izveden; F-35 i 32 navođene bombe; Tri zemlje pobesnele FOTO/VIDEO
+- [ekonomija] Evropa započela dopunu gasnih skladišta, prvi put ove grejne sezone
 
 Uncategorized sample (for tuning):
-- Žene su prestale da traže puno, a muškarci su navikli da daju još manje | https://superzena.b92.net/superstav/marija/292775/ljubavne-veze-sta-traze-muskarci-a-sta-zene/vest | tags: []
-- Sedam stvari koje srećni ljudi čuvaju samo za sebe | https://superzena.b92.net/lepa-i-zdrava/zdrav-duh/296136/sedam-stvari-koje-srecni-ljudi-cuvaju-samo-za-sebe/vest | tags: []
+- Prva menstruacija dolazi sve ranije, a detinjstvo se skraćuje – šta se događa? | https://superzena.b92.net/lepa-i-zdrava/zdravlje-zene/297150/zasto-devojcice-ranije-sazrevaju-i-dobijaju-prvu-menstruaciju/vest | tags: ["Najnovije"]
+- Ove stvari 31. decembra nikako ne iznosite iz kuće: Veruje se da s njima odlazi i sreća | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/297325/ove-stvari-31-decembra-nikako-ne-iznosite-iz-kuce/vest | tags: []
+- Šest navika koje otkrivaju kakvo vaspitanje i detinjstvo je neko imao | https://superzena.b92.net/dom-i-porodica/roditeljstvo/297306/6-navika-koje-otkrivaju-kakvo-vaspitanje-i-detinjstvo-je-neko-imao/vest | tags: []
 
 ## Blic
-Categories: {"zabava":16,"politika":30,"zivot":7,"hronika":4,"ostalo":1,"drustvo":3,"ekonomija":1,"svet":5,"kultura":2,"zdravlje":1}
-- [zabava] KO JE BILJANA SAIČIĆ, PRVA DAMA SRBIJE Iza sebe ima uspešnu karijeru, a retko se pojavljivala u javnosti
-- [politika] OVO SU PORUKE NOVOG PREDSEDNIKA SRBIJE! Saičić održao prvi govor nakon proglašenja pobede: Slavlje u štabu Studentskog pokreta (FOTO, VIDEO)
-- [zabava] SUPRUGA RADOMIRA SAIČIĆA U SUZAMA NAKON POBEDE NA PREDSEDNIČKIM IZBORIMA Biljanu preplavile emocije u izbornom štabu
-- [politika] Kreni-Promeni: Saičić osvojio više glasova nego Tomislav Nikolić 2012. godine
-- [politika] "RADOMIR SAIČIĆ OSVOJIO 86,6% GLASOVA" Oglasili se iz Studentskog pokreta: Evo koliko ostali kandidati imaju procenata
-- [politika] Upravo održani predsednički izbori oborili neslavni rekord! Pre njih najmanja izlaznost bila je na ovim izborima, evo ko je tada bio na glasačkom listiću
+Categories: {"politika":10,"drustvo":10,"hronika":5,"svet":8,"zivot":10,"ekonomija":15,"zabava":7,"kultura":3,"zdravlje":1,"ostalo":1}
+- [politika] Brnabić kaže da su joj upućene pretnje: "Veliki su junaci ovi njihovi"
+- [drustvo] GODINA DOBRIH DELA: Humanost koja menja živote
+- [hronika] Predsednik Foruma pravnika Srbije podneo krivičnu prijavu JTOK protiv Zagorke Dolovac i Nemanje Đurića
+- [svet] (Foto, video) Dok je Kuba pod napadom, Kubanci u Majamiju slave! Šampanjac, sirene i američke zastave na ulicama: "Moji roditelji su ovo čekali ceo život"
+- [politika] Kina čestitala Radomiru Saičiću na izboru za predsednika Srbije: "Peking je spreman da sarađuje sa Beogradom na unapređenju saradnje"
+- [hronika] Pucao u cimera, pa telo odvukao do Dunava?! Filip (36) osuđen na 14 godina zbog ubistva Nemanje (20), a sada mu je presuda ukinuta
 
 Uncategorized sample (for tuning):
-- BLIC STRIP Crta i piše: Marko Somborac | https://www.blic.rs/blicstrip/blic-strip-crta-i-pise-marko-somborac/bn160np | tags: []
+- Franck Muller: Luksuzni sat koji cveta u ritmu mehaničkog srca | https://www.blic.rs/good-life/satovi-i-nakit/franck-muller-cvetni-satovi/15jt9v4 | tags: []
 
 ## Politika
-Categories: {"politika":2,"ostalo":5,"ekonomija":1,"hronika":3,"svet":7,"sport":1,"drustvo":1}
-- [politika] Vučić: Izlaznost od svega 34,1 odsto pokazala duboku podeljenost Srbije
-- [ostalo] Dimitrijević: Prvi rezultati sa birališta stižu posle 21 čas, sve proteklo mirno
-- [ekonomija] Banka Rusije će u februaru razmotriti povećanja kamatnih stopa
-- [hronika] Slučaj ubistva petnaestogodišnje Marili Bert rešen posle više od pola veka
-- [ostalo] Astronauti proveli više od šest sati u svemirskoj šetnji zbog neispravne pumpe
-- [svet] „Njujork tajms”: Ukrajina širi delovanje protiv ruskih interesa širom sveta
+Categories: {"politika":3,"hronika":3,"ostalo":7,"svet":4,"zdravlje":1,"region":1,"sport":1}
+- [politika] Patrijarh srpski Porfirije čestitao Saičiću na izboru za predsednika Srbije
+- [hronika] Dijaz-Kanel: U napadu povređena jedna osoba, spremni smo da odbijemo agresiju
+- [ostalo] Novak: Ruski LNG se preusmerava nakon zabrane EU na druga tržišta
+- [hronika] U sukobima u Bangladešu poginule najmanje dve osobe
+- [politika] Vuletić i Bokan o izborima, lustraciji i ugrožavanju suvereniteta Srbije
+- [ostalo] Gorski spasioci obučeni kao Deda Mrazevi podelili paketiće u vrtiću „Venčićˮ
 
 Uncategorized sample (for tuning):
-- Dimitrijević: Prvi rezultati sa birališta stižu posle 21 čas, sve proteklo mirno | https://www.politika.rs/scc/clanak/815073/dimitrijevic-prvi-rezultati-sa-biralista-stizu-posle-21-cas-sve-proteklo-mirno | tags: []
-- Astronauti proveli više od šest sati u svemirskoj šetnji zbog neispravne pumpe | https://www.politika.rs/scc/clanak/815069/astronauti-proveli-vise-od-sest-sati-u-svemirskoj-setnji-zbog-neispravne-pumpe | tags: []
-- Isključena novogodišnja rasveta u Kikindi zbog sova | https://www.politika.rs/scc/clanak/815066/iskljucena-novogodisnja-rasveta-u-kikindi-zbog-sova | tags: []
-- Karić optužio medije za bojkot | https://www.politika.rs/scc/clanak/815058/karic-optuzio-medije-za-bojkot | tags: []
-- Minsk spreman na obnovu vojnog dijaloga sa Zapadom radi smanjenja tenzija | https://www.politika.rs/scc/clanak/815055/minsk-spreman-na-obnovu-vojnog-dijaloga-sa-zapadom-radi-smanjenja-tenzija | tags: []
+- Novak: Ruski LNG se preusmerava nakon zabrane EU na druga tržišta | https://www.politika.rs/scc/clanak/815194/novak-ruski-lng-se-preusmerava-nakon-zabrane-eu-na-druga-trzista | tags: []
+- Gorski spasioci obučeni kao Deda Mrazevi podelili paketiće u vrtiću „Venčićˮ | https://www.politika.rs/scc/clanak/815191/gorski-spasioci-obuceni-kao-deda-mrazevi-podelili-paketice-u-vrticu-vencic%CB%AE | tags: []
+- U Srbiji sutra pretežno sunačno, temperatura do 13 stepeni | https://www.politika.rs/scc/clanak/815190/u-srbiji-sutra-pretezno-sunacno-temperatura-do-13-stepeni | tags: []
+- Održan sastanak kubanskog Saveta za nacionalnu odbranu | https://www.politika.rs/scc/clanak/815189/odrzan-sastanak-kubanskog-saveta-za-nacionalnu-odbranu | tags: []
+- „Krcko Oraščić“ u Gračanici | https://www.politika.rs/scc/clanak/815183/krcko-orascic-u-gracanici | tags: []
+- Kada udaljenost nije prepreka za obrazovanje, posao i lečenje | https://www.politika.rs/scc/clanak/815180/kada-udaljenost-nije-prepreka-za-obrazovanje-posao-i-lecenje | tags: []
+- Novizabrane sudije položile zakletvu | https://www.politika.rs/scc/clanak/815179/novizabrane-sudije-polozile-zakletvu | tags: []
 
 ## RTS
-Categories: {"politika":5,"zivot":1,"svet":2,"hronika":2,"ekonomija":2,"region":1,"drustvo":6,"ostalo":1}
-- [politika] Radomir Saičić pobedio u prvom krugu predsedničkih izbora sa 83,7 odsto glasova, slavlje u štabu "Studenti ponovo pobeđuju"
-- [politika] Saičić: Želimo da Srbija bude zemlja na koju će se drugi ugledati
-- [politika] Šta su kandidati za predsednika Srbije poručili posle glasanja na vanrednim izborima
-- [politika] Srbija bira između tri predsednička kandidata – RIK: Do 18 časova glasalo 30,17 odsto birača; Crta: Do 19 časova glasalo je 31,8 odsto birača
-- [zivot] Vremenska prognoza 28. decembar 2026.
-- [svet] Američka opsada Kube - Karibi imeđu Pompeja i Če Gevare, poslednji sudar imperijalizma i komunizma
+Categories: {"drustvo":7,"svet":4,"politika":6,"hronika":1,"zivot":1,"ostalo":1}
+- [drustvo] Protest kragujevačkih oružara – traže od lokalne vlasti da se uključi u rešavanje nagomilanih problema
+- [svet] Tramp: Precizan udar na Kubu, uništeno ofanzivno oružje; Migel Dijaz-Kanel: Podmukli napad - osude iz Moskve i Pekinga
+- [svet] Tri osobe poginule u ruskom napadu na Zaporožje; šestoro povređenih u udaru na Rostov na Donu
+- [politika] Regionalni i svetski zvaničnici čestitaju Saičiću pobedu na predsedničkim izborima
+- [politika] Stanković negirao krivicu za ratne zločine na KiM, ostaje u pritvoru još dva meseca
+- [politika] Svetski mediji o pobedi Saičića: Većina građana želi da vidi bolju i lepšu Srbiju
 
 Uncategorized sample (for tuning):
-- Orestijević: Manji broj kandidata i izostanak kampanje uticaće na izlaznost; birački spisak čeka suštinska promena | https://www.rts.rs/vesti/predsednicki-izbori-2026/6115894/orestijevic-manji-broj-kandidata-i-izostanak-kampanje-uticace-na-izlaznost-biracki-spisak-ceka-sustinska-promena.html | tags: ["Predsednički izbori 2026"]
+- Čestitke Radomiru Saičiću iz zemlje, regiona i sveta | https://www.rts.rs/vesti/predsednicki-izbori-2026/6116135/radomir-saicic-pobeda-izbori-cestitke.html | tags: ["Predsednički izbori 2026"]
