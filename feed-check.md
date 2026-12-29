@@ -1,100 +1,93 @@
 # Feed check
 
-Run: 2026-12-28T11:58:44.820Z
+Run: 2026-12-29T00:31:30.857Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 48 | https://n1info.rs/feed/ | 48 | 3 |
-| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 1 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +87) | 76 | 0 |
+| N1 | yes | 44 | https://n1info.rs/feed/ | 44 | 2 |
+| Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +89) | 77 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"politika":10,"hronika":4,"sport":1,"ostalo":4,"svet":14,"ekonomija":5,"zivot":5,"region":3,"drustvo":2}
-- [politika] (BLOG) Srbija posle predsedničkih izbora: Saičić ubedljivo pobedio - "bilo je očekivano"
-- [hronika] Tužilaštvo traži dve godine zatvora za optuženog za paljenje "Central paba" na Novom Beogradu
-- [sport / AD:self] "Pick and roll" sa Mićom Berićem u 22.40: Partizan mora u "rudnik", dokle će Zvezda da gazi?
-- [politika] Drugi osnovni sud: Rešenje o produženju pritvora Vučićeviću doneto u zakonski propisanom roku
-- [ostalo] Deo Bariča dobija vodu, ali samo za tehničku upotrebu
-- [ostalo / AD:sponsored] Godina dobrih dela: Humanost koja menja živote
-  - flagged (self): "Pick and roll" sa Mićom Berićem u 22.40: Partizan mora u "rudnik", dokle će Zvezda da gazi? https://n1info.rs/najave-emisija/pick-and-roll-sa-micom-bericem-u-2240-partizan-mora-u-rudnik-dokle-ce-zvezda-da-gazi/
-  - flagged (sponsored): Godina dobrih dela: Humanost koja menja živote https://n1info.rs/vesti/godina-dobrih-dela-humanost-koja-menja-zivote/
-  - flagged (self): Dan uživo: Poruke i opomene predsedničkih izbora https://n1info.rs/najave-emisija/dan-uzivo-poruke-i-opomene-predsednickih-izbora/
+Categories: {"drustvo":2,"svet":10,"zivot":4,"ekonomija":5,"politika":9,"hronika":4,"ostalo":4,"sport":3,"region":2,"kultura":1}
+- [drustvo] Zatražena hitna provera navoda o radu direktorke Politehničke škole u Subotici
+- [svet] Zamenica generalnog sekretara NATO: Očekujemo da srpske vlasti sprovedu ozbiljnu istragu u Bariču
+- [svet] (BLOG) SAD napale Kubu - Havana negira proizvodnju "ofanzivnog oružja", prekinula diplomatske odnose s Vašingtonom
+- [svet] Protesti širom Evrope zbog američkog bombardovanja Kube
+- [zivot] Kevin Bejkon otkrio zašto je Klint Istvud bio poseban reditelj
+- [ekonomija] Iako im je plata za novembar isplaćena, kragujevački oružari nastavili štrajk - traže dugoročno rešenje
+  - flagged (self): Bez granica sa Andrejem, utorak od 23.30h: Prvi susret sa plemenima Omo doline u Etiopiji https://n1info.rs/najave-emisija/bez-granica-sa-andrejem-utorak-od-2330h-prvi-susret-sa-plemenima-omo-doline-u-etiopiji/
+  - flagged (betting): Analitička firma: Veliki broj klađenja na napad SAD na Kubu na Polimarketu - odakle korisnicima vojne tajne https://n1info.rs/svet/veliki-broj-kladjenja-na-napad-sad-na-kubu-na-polimarketu-odakle-korisnicima-vojne-tajne/
 
 Uncategorized sample (for tuning):
-- Deo Bariča dobija vodu, ali samo za tehničku upotrebu | https://n1info.rs/vesti/deo-barica-dobija-vodu-ali-samo-za-tehnicku-upotrebu/ | tags: ["Vesti","barič","mislođin","voda","obrenovac","tehnička voda"]
-- Godina dobrih dela: Humanost koja menja živote | https://n1info.rs/vesti/godina-dobrih-dela-humanost-koja-menja-zivote/ | tags: ["Vesti","teatar humanosti","pr","fondacija mozzart"]
-- Prvi rezultati pregleda objekata u Bariču: U najteže pogođenom sektoru 95 odsto nije za upotrebu | https://n1info.rs/vesti/prvi-rezultati-pregleda-objekata-u-baricu-u-najteze-pogodjenom-sektoru-95-odsto-nije-za-upotrebu/ | tags: ["Vesti","procena štete","eksplozija","eksplozija u bariču","ivan ignjatović","inženjeri"]
-- Odbor za odbranu obišao Barič: "Neophodni su brža reakcija i bolja koordinacija" | https://n1info.rs/vesti/odbor-za-odbranu-obisao-baric-neophodni-su-brza-reakcija-i-bolja-koordinacija/ | tags: ["Vesti","odbor za odbranu i unutrašnje poslove","odbor skupštine srbije za odbranu i unutrašnja pitanja","mala moštanica","barič","mislođin"]
+- Dnevnik u 19 (28.12.2026) | https://n1info.rs/video/dnevnik/dnevnik-u-19-28122026/ | tags: ["Dnevnik","video","dnevnik u 19"]
+- Ambasada: Svih 10 državljana Srbije na Kubi - dobro | https://n1info.rs/vesti/ambasada-svih-10-drzavljana-srbije-na-kubi-dobro/ | tags: ["Vesti","državljani srbije","ambasada srbije","kuba","havana"]
+- Održana komemoracija novinaru Savi Majstorovu: Bio je energija koja ċe nedostajati | https://n1info.rs/vesti/odrzana-komemoracija-novinaru-savi-majstorovu/ | tags: ["Vesti","sombor","novinar","komemoracija","sava majstorov"]
+- Bez granica sa Andrejem, utorak od 23.30h: Prvi susret sa plemenima Omo doline u Etiopiji | https://n1info.rs/najave-emisija/bez-granica-sa-andrejem-utorak-od-2330h-prvi-susret-sa-plemenima-omo-doline-u-etiopiji/ | tags: ["Najave emisija","bez granica sa andrejem"]
 
 ## Nova.rs
-Categories: {"hronika":5,"svet":8,"zabava":5,"drustvo":2,"politika":12,"zivot":4,"sport":6,"kultura":3,"ostalo":2,"ekonomija":3}
-- [hronika] Razbio staklo, pa ubacio četiri Molotovljeva koktela u "Central pab": Uhapšen piroman
-- [svet] BLOG UŽIVO Tramp nazvao Kubu "zatvoreničkim logorom", Moskva i Teheran se oglasili nakon američkog napada: "Neizazvani čin agresije"
-- [svet] Grčka na udaru gripa, koronavirusa i RSV-a: Pune bolnice, zdravstveni sistem na ivici
-- [zabava] Ćerka pokojnog Džeja progovorila o maćehi i borbi za autorska prava: "Sestra i ja smo tatine jedine naslednice"
-- [drustvo] Prvi rezultati pregleda objekata u Bariču: U najteže pogođenom sektoru 95 odsto nije za upotrebu, stručni timovi i dalje obilaze teren
-- [politika] Biber: Kandidati SL pokrivaju ceo politički spektar ali povezuje ih isti cilj
-  - flagged (sponsored): Dejan je savladao brojne životne prepreke, završio Pravni fakultet, a danas svoju snagu daruje drugima https://nova.rs/vesti/drustvo/dejan-je-savladao-brojne-zivotne-prepreke-zavrsio-pravni-fakultet-a-danas-svoju-snagu-daruje-drugima/
+Categories: {"sport":11,"zivot":3,"zabava":9,"drustvo":6,"svet":11,"politika":6,"hronika":3,"ostalo":1}
+- [sport] Legendarni fudbaler postao selektor i otkrio ko će mu biti pomoćnici
+- [sport] Pogledajte tabele ABA lige - Zvezda i Partizan nisu na vrhu, "studenti" izgubili i bore se za opstanak
+- [zivot] Vremenska prognoza za utorak 29. decembar 2026: Danas sunčano, temperatura do 13 stepeni
+- [zabava] „Da, vidi se razlika, ali...“ Supruga Joce Stefanovića o razlici u godinama i oštrim komentarima koje dobija na mrežama
+- [sport] "Ne otkrivam šta sam uradio, reći ću ti privatno": Đoković napravio promenu, pa ostao tajanstven na pitanje čuvene Francuskinje
+- [drustvo] Zatražena hitna provera navoda o radu direktorke Politehničke škole u Subotici
 
 Uncategorized sample (for tuning):
-- Kuća sa 1000 vrata - gost Mladen Arsenović, violončelista | https://nova.rs/emisije/kuca-sa-1000-vrata-gost-mladen-arsenovic-violoncelista/ | tags: ["Emisije","kuća sa 1000 vrata cela emisija"]
-- Pokreni se - Cela emisija - 27.12.2026. | https://nova.rs/emisije/pokreni-se-cela-emisija-27122026/ | tags: ["Emisije","pokreni se cela emisija"]
+- Dnevnik - Cela emisija - 27.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-27122026/ | tags: ["Emisije","dnevnik cela emisija"]
 
 ## B92
-Categories: {"sport":11,"region":2,"svet":14,"ekonomija":9,"zivot":18,"zdravlje":4,"ostalo":3,"politika":6,"tehnologija":3,"drustvo":3,"kultura":2,"hronika":4,"zabava":1}
-- [sport] Gotovo: Dejan Stanković ponovo u Italiji
-- [sport] Crvena zvezda u trci za krilo Brentforda
-- [region] Stanković negirao krivicu za ratne zločine na KiM, ostaje u pritvoru još dva meseca
-- [svet] Dok je jurio Nobelovu nagradu za mir, Donald otvorio nove frontove; Od Iraka, Somalije, Kube....
-- [svet] Svet u šoku; Napad izveden; F-35 i 32 navođene bombe; Tri zemlje pobesnele FOTO/VIDEO
-- [ekonomija] Evropa započela dopunu gasnih skladišta, prvi put ove grejne sezone
+Categories: {"ostalo":1,"svet":10,"sport":16,"hronika":5,"politika":7,"drustvo":4,"zivot":14,"ekonomija":10,"zdravlje":5,"zabava":4,"kultura":3,"tehnologija":1}
+- [ostalo] Na današnji dan, 29. decembar
+- [svet] Prekinuti diplomatski odnosi sa SAD; Republikanci besni; Kuba proglasila mobilizaciju FOTO/VIDEO
+- [svet] Rat – dan 1.768: Rusi sejali smrt u Šostki; Putin se izvinio; "Pobeda će pripasti Rusiji" FOTO/VIDEO
+- [sport] Neobičan prizor: Igra u golmanskim rukavicama, a ne brani VIDEO
+- [hronika] Detalji udesa kod Pećinaca: Poznato stanje povređenih
+- [politika] Gardijan: "Kojim putem ide Studentski pokret? Izbor Saičića otvorio pitanje ideologije"
 
 Uncategorized sample (for tuning):
-- Prva menstruacija dolazi sve ranije, a detinjstvo se skraćuje – šta se događa? | https://superzena.b92.net/lepa-i-zdrava/zdravlje-zene/297150/zasto-devojcice-ranije-sazrevaju-i-dobijaju-prvu-menstruaciju/vest | tags: ["Najnovije"]
-- Ove stvari 31. decembra nikako ne iznosite iz kuće: Veruje se da s njima odlazi i sreća | https://superzena.b92.net/dom-i-porodica/prakticni-saveti/297325/ove-stvari-31-decembra-nikako-ne-iznosite-iz-kuce/vest | tags: []
-- Šest navika koje otkrivaju kakvo vaspitanje i detinjstvo je neko imao | https://superzena.b92.net/dom-i-porodica/roditeljstvo/297306/6-navika-koje-otkrivaju-kakvo-vaspitanje-i-detinjstvo-je-neko-imao/vest | tags: []
+- Na današnji dan, 29. decembar | https://www.b92.net/info/razno/297532/na-danasnji-dan-29-decembar/vest | tags: ["Najnovije"]
 
 ## Blic
-Categories: {"politika":10,"drustvo":10,"hronika":5,"svet":8,"zivot":10,"ekonomija":15,"zabava":7,"kultura":3,"zdravlje":1,"ostalo":1}
-- [politika] Brnabić kaže da su joj upućene pretnje: "Veliki su junaci ovi njihovi"
-- [drustvo] GODINA DOBRIH DELA: Humanost koja menja živote
-- [hronika] Predsednik Foruma pravnika Srbije podneo krivičnu prijavu JTOK protiv Zagorke Dolovac i Nemanje Đurića
-- [svet] (Foto, video) Dok je Kuba pod napadom, Kubanci u Majamiju slave! Šampanjac, sirene i američke zastave na ulicama: "Moji roditelji su ovo čekali ceo život"
-- [politika] Kina čestitala Radomiru Saičiću na izboru za predsednika Srbije: "Peking je spreman da sarađuje sa Beogradom na unapređenju saradnje"
-- [hronika] Pucao u cimera, pa telo odvukao do Dunava?! Filip (36) osuđen na 14 godina zbog ubistva Nemanje (20), a sada mu je presuda ukinuta
-
-Uncategorized sample (for tuning):
-- Franck Muller: Luksuzni sat koji cveta u ritmu mehaničkog srca | https://www.blic.rs/good-life/satovi-i-nakit/franck-muller-cvetni-satovi/15jt9v4 | tags: []
+Categories: {"ekonomija":5,"drustvo":7,"svet":12,"politika":11,"zivot":10,"zabava":17,"hronika":6,"tehnologija":1,"zdravlje":1}
+- [ekonomija] Preko 12.800 evra mesečno za 28 dana na Mesecu: Šta sve uključuje najneobičniji posao na svetu
+- [drustvo] Zabranjene posete pacijentima u ovom gradu Srbije, evo šta je razlog
+- [ekonomija] Prodaju čitavo selo sa sedam kuća, vodopadom i dva hektara zemlje za 28.500 evra - ali postoji caka
+- [svet] Rusija i Kina zatražile hitnu sednicu SB UN nakon američkog napada na Kubu
+- [drustvo] Spektakl na Ušću: 1.500 trkača na novogodišnjoj trci, sav prihod ide kao pomoć za Barič!
+- [ekonomija] Četiri trika koja štede pare za Novu godinu: Ako ovo uradite pre ponoći, račun za struju biće znatno manji
 
 ## Politika
-Categories: {"politika":3,"hronika":3,"ostalo":7,"svet":4,"zdravlje":1,"region":1,"sport":1}
-- [politika] Patrijarh srpski Porfirije čestitao Saičiću na izboru za predsednika Srbije
-- [hronika] Dijaz-Kanel: U napadu povređena jedna osoba, spremni smo da odbijemo agresiju
-- [ostalo] Novak: Ruski LNG se preusmerava nakon zabrane EU na druga tržišta
-- [hronika] U sukobima u Bangladešu poginule najmanje dve osobe
-- [politika] Vuletić i Bokan o izborima, lustraciji i ugrožavanju suvereniteta Srbije
-- [ostalo] Gorski spasioci obučeni kao Deda Mrazevi podelili paketiće u vrtiću „Venčićˮ
+Categories: {"svet":7,"ostalo":8,"hronika":4,"drustvo":1}
+- [svet] Putin naložio nastavak „čišćenja” ruske privrede od sivih tokova
+- [ostalo] Uzbekistan u energetskoj krizi: nema dovoljno gasa ni za domaće potrebe
+- [ostalo] Zaharova: Mihal nije razumeo šta je izjavio o američkom napadu na Kubu
+- [ostalo] Si-En-En: Kubanski dronovi nisu predstavljali ozbiljnu pretnju SAD, reč je o tehnološki jednostavnim letelicama
+- [svet] Litvanija podržala Stubov poziv na direktan dijalog sa Putinom
+- [svet] Lavrov: Zapad podstiče Kijev da proširi sukob na Crno, Baltičko i Sredozemno more
 
 Uncategorized sample (for tuning):
-- Novak: Ruski LNG se preusmerava nakon zabrane EU na druga tržišta | https://www.politika.rs/scc/clanak/815194/novak-ruski-lng-se-preusmerava-nakon-zabrane-eu-na-druga-trzista | tags: []
-- Gorski spasioci obučeni kao Deda Mrazevi podelili paketiće u vrtiću „Venčićˮ | https://www.politika.rs/scc/clanak/815191/gorski-spasioci-obuceni-kao-deda-mrazevi-podelili-paketice-u-vrticu-vencic%CB%AE | tags: []
-- U Srbiji sutra pretežno sunačno, temperatura do 13 stepeni | https://www.politika.rs/scc/clanak/815190/u-srbiji-sutra-pretezno-sunacno-temperatura-do-13-stepeni | tags: []
-- Održan sastanak kubanskog Saveta za nacionalnu odbranu | https://www.politika.rs/scc/clanak/815189/odrzan-sastanak-kubanskog-saveta-za-nacionalnu-odbranu | tags: []
-- „Krcko Oraščić“ u Gračanici | https://www.politika.rs/scc/clanak/815183/krcko-orascic-u-gracanici | tags: []
-- Kada udaljenost nije prepreka za obrazovanje, posao i lečenje | https://www.politika.rs/scc/clanak/815180/kada-udaljenost-nije-prepreka-za-obrazovanje-posao-i-lecenje | tags: []
-- Novizabrane sudije položile zakletvu | https://www.politika.rs/scc/clanak/815179/novizabrane-sudije-polozile-zakletvu | tags: []
+- Uzbekistan u energetskoj krizi: nema dovoljno gasa ni za domaće potrebe | https://www.politika.rs/scc/clanak/815369/uzbekistan-u-energetskoj-krizi-nema-dovoljno-gasa-ni-za-domace-potrebe | tags: []
+- Zaharova: Mihal nije razumeo šta je izjavio o američkom napadu na Kubu | https://www.politika.rs/scc/clanak/815368/zaharova-mihal-nije-razumeo-sta-je-izjavio-o-americkom-napadu-na-kubu | tags: []
+- Si-En-En: Kubanski dronovi nisu predstavljali ozbiljnu pretnju SAD, reč je o tehnološki jednostavnim letelicama | https://www.politika.rs/scc/clanak/815305/si-en-en-kubanski-dronovi-nisu-predstavljali-ozbiljnu-pretnju-sad-rec-je-o-tehnoloski-jednostavnim-letelicama | tags: []
+- Đogo: Sve više govorimo o duhovnosti, a sve manje je pretvaramo u svakodnevni život | https://www.politika.rs/scc/clanak/815365/dogo-sve-vise-govorimo-o-duhovnosti-a-sve-manje-je-pretvaramo-u-svakodnevni-zivot | tags: []
+- Dijaz-Kanel: SAD žele da istrebe kubanski narod, odgovorićemo na svaku agresiju | https://www.politika.rs/scc/clanak/815195/dijaz-kanel-sad-zele-da-istrebe-kubanski-narod-odgovoricemo-na-svaku-agresiju | tags: []
+- Ronaldo pozvao svetske lidere da zaustave ratove: Svetu je potreban mir | https://www.politika.rs/scc/clanak/815364/ronaldo-pozvao-svetske-lidere-da-zaustave-ratove-svetu-je-potreban-mir | tags: []
+- Misteriozni demografski pad u džunglama Konga pre 1.400 godina | https://www.politika.rs/scc/clanak/815363/misteriozni-demografski-pad-u-dzunglama-konga-pre-1-400-godina | tags: []
+- Obećanja o miru, udari na osam država | https://www.politika.rs/scc/clanak/815362/obecanja-o-miru-udari-na-osam-drzava | tags: []
 
 ## RTS
-Categories: {"drustvo":7,"svet":4,"politika":6,"hronika":1,"zivot":1,"ostalo":1}
-- [drustvo] Protest kragujevačkih oružara – traže od lokalne vlasti da se uključi u rešavanje nagomilanih problema
-- [svet] Tramp: Precizan udar na Kubu, uništeno ofanzivno oružje; Migel Dijaz-Kanel: Podmukli napad - osude iz Moskve i Pekinga
-- [svet] Tri osobe poginule u ruskom napadu na Zaporožje; šestoro povređenih u udaru na Rostov na Donu
-- [politika] Regionalni i svetski zvaničnici čestitaju Saičiću pobedu na predsedničkim izborima
-- [politika] Stanković negirao krivicu za ratne zločine na KiM, ostaje u pritvoru još dva meseca
-- [politika] Svetski mediji o pobedi Saičića: Većina građana želi da vidi bolju i lepšu Srbiju
+Categories: {"drustvo":3,"politika":7,"hronika":5,"region":1,"ekonomija":2,"zivot":1,"ostalo":1}
+- [drustvo] RIK: Saičić osvojio 84,82 odsto glasova, obrađeno više od 99 odsto biračkih mesta
+- [politika] Čupić: Tužilaštvo bliže istini o eksploziji u Bariču
+- [drustvo] Odnos vrha SPC prema Studentskom pokretu – od "cvetnaje revolucije" do podrške iz "paralelnih univerzuma"
+- [politika] Oko: Kraj izborne godine – šta očekuje novu vlast i koji su politički izazovi u 2027. godini
+- [politika] Ko je odgovoran za kamp u Pionirskom parku – Dačić, novinari i stručnjaci pred skupštinskim odborom
+- [politika] Ubedljiva pobeda Saičića i rekordno niska izlaznost – koji su uzroci i kakve su posledice
 
 Uncategorized sample (for tuning):
-- Čestitke Radomiru Saičiću iz zemlje, regiona i sveta | https://www.rts.rs/vesti/predsednicki-izbori-2026/6116135/radomir-saicic-pobeda-izbori-cestitke.html | tags: ["Predsednički izbori 2026"]
+- Od 33 tima do finala: Pobeda tima „Komšo“ na takmičenju u Naučno-tehnološkom parku Čačak | https://www.rts.rs/vesti/srbija-danas/6116628/od-33-tima-do-finala-pobeda-tima-komso-na-takmicenju-u-naucno-tehnoloskom-parku-cacak.html | tags: ["Srbija danas"]
