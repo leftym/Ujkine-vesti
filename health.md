@@ -1,89 +1,90 @@
 # Vesti health report
 
-Run: 2027-01-02T03:31:17.050Z  |  items: 286  |  front-page clusters: 10 (10 multi-outlet)
+Run: 2027-01-02T16:09:27.780Z  |  items: 287  |  front-page clusters: 10 (10 multi-outlet)
 
 ## Recommendations (priority order)
-1. **MED** [Politika] 55% of stories are uncategorized ("Ostalo"). Common words in them: trazi(1), evrope(1), usred(1), stepeni(1), hamnei(1), atentata(1), manikira(1), borbenih(1). Add section names / keyword stems in lib/classify.js.
-2. **LOW** [N1] Possible ads NOT flagged: "Evropski potrošači okreću leđa "kinezima": "Više ne postoje jeftini pametni telefoni""
-3. **LOW** [B92] Possible ads NOT flagged: "Tramp nikad oštriji: "Najveći državni sponzor terorizma na svetu NIKADA ne sme da poseduje nuklearno oružje""
-4. **LOW** [RTS] Icon address unreachable (fetch failed); the app shows a colored dot instead.
+1. **LOW** [B92] Possible ads NOT flagged: "Stiže WhatsApp opcija koju su svi čekali, ali nije besplatna za sve"; "Analiza: Veštačka inteligencija u 2027. za korisnike jeftinija, za vlasnike skuplja"
+2. **LOW** [Politika] 50% of stories landed in "svet": check the classifier is not over-matching.
 
 ## Outlet table
 | Outlet | OK | Items | Newest | Images | Ostalo | Ads |
 |---|---|---|---|---|---|---|
-| N1 | yes | 46 | 4.4h | 100% | 9% | 0 |
-| Nova.rs | yes | 50 | 4.0h | 100% | 4% | 0 |
-| B92 | yes | 80 | 0.9h | 96% | 4% | 0 |
-| Blic | yes | 70 | 3.3h | 100% | 1% | 0 |
-| Politika | yes | 20 | 2.3h | 100% | 55% | 0 |
-| RTS | yes | 20 | 0.9h | 100% | 5% | 0 |
+| N1 | yes | 47 | 0.1h | 100% | 21% | 1 |
+| Nova.rs | yes | 50 | 0.1h | 100% | 2% | 0 |
+| B92 | yes | 80 | 0.2h | 95% | 1% | 0 |
+| Blic | yes | 70 | 0.1h | 100% | 0% | 0 |
+| Politika | yes | 20 | 0.1h | 100% | 25% | 0 |
+| RTS | yes | 20 | 0.8h | 100% | 0% | 0 |
 
 ## Front page right now
-1. [multi, 3 outlets, score 38.8] SAD i Izrael izveli nove udare na Iran, Teheran uzvraća raketama i dronovima; Tramp: Ako napadnu energetske objekte, biće zbrisani
-   - also (politika): Iran uzvratio raketama ka Izraelu
-   - also (blic): "Posle više od četvrt veka" Kušner: "U 2026. iz Pojasa Gaze nije ispaljena nijedna raketa na Izrael"
-2. [multi, 3 outlets, score 35.6] U protestima u Libanu ranjena 24 pripadnika vojske i bezbednosnih snaga
-   - also (b92): Sukobi na protestu Hezbolaha u Libanu; Povređena 24 pripadnika vojske
-   - also (n1): Na protestima u Libanu ranjena najmanje 24 vojnika
-3. [multi, 3 outlets, score 33.4] Trojica mladića povređena nožem kod Merošine, uhapšena dvojica osumnjičenih
-   - also (n1): Uhapšen mladić u Valjevu zbog sumnje da je bacio eksploziv ispred hotela u Ubu
-   - also (nova): Uhapšen mladić (20) zbog bacanja eksplozivne naprave na hotel u Ubu, traži se još jedan osumnjičeni
-   - also (n1): Hapšenja zbog ubistva u pokušaju kod Merošine: Nožem naneli povrede trojici mladića ispred lokala
-4. [multi, 3 outlets, score 32.8] (VIDEO) DANIMA NIKO NIJE ZNAO DA SU ZATRPANI ISPOD 4 METRA SNEGA! Lavina "progutala" celo selo: Preživeli se jedva probili do signala da pozovu pomoć, poginulo više od 70 osoba
-   - also (n1): Jedna osoba poginula, više povređenih u pucnjavi u tržnom centru u SAD
-   - also (b92): Pucnjava u tržnom centru: Ima mrtvih i povređenih FOTO
-5. [multi, 2 outlets, score 28.8] Bačena "majka svih bombi"; Meta – Modžtaba Hamnei; Tramp: Rak mora biti iskorenjen; Iran gađao Izrael
-   - also (politika): Hamnei meta atentata
-6. [multi, 2 outlets, score 26.7] Rat – dan 1.772: Primirje isteklo, Moskva i Kijev razmenjuju optužbe; Ukrajina čeka švedske lovce FOTO/VIDEO
-   - also (blic): Isteklo novogodišnje primirje Rusije i Ukrajine! Hiljade optužbi za kršenje dogovora: Evo šta sledi za Božić
-7. [multi, 2 outlets, score 25.5] Prve fotografije eksplozije kamiona na Menhetnu: Razneta prikolica, najmanje osmoro povređenih FOTO
-   - also (nova): Kamion eksplodirao na Menhetnu: Najmanje osmoro povređenih
-   - also (n1): Eksplozija kamiona na Menhetnu: Osmoro povređenih, popucala stakla na obližnjim zgradama
-8. [multi, 2 outlets, score 25.1] Predsednik Tajvana pozvao na očuvanje statusa kvo sa Kinom i mir sa njom
-   - also (nova): Predsednik Tajvana pozvao na očuvanje statusa kvo sa Kinom i mir sa njom
-9. [multi, 2 outlets, score 24.8] Magla progutala auto-put
-   - also (blic): (Video) Ne vidi se prst pred okom! Gusta magla okovala auto-put između Beograda i Novog Sada: Saobraćaj otežan
-10. [multi, 2 outlets, score 24.5] NVO o ubistvu romske devojčice u Mađarskoj: Očekujemo temeljnu istragu zločina, uključujući i njegov mogući rasni motiv
-   - also (n1): NVO o ubistvu romske devojčice u Mađarskoj: Očekujemo temeljnu istragu zločina, uključujući i njegov mogući rasni motiv
+1. [multi, 5 outlets, score 56.9] Šta je "majka svih bombi“ koju su SAD bacile na Iran
+   - also (b92): Šta je "majka svih bombi" koju su SAD bacile na Iran?
+   - also (rts): Novi udari SAD i Izraela na Iran – skoro 100 mrtvih, oprečne informacije o sudbini Modžtabe Hamneija; Teheran uzvraća napadima širom regiona
+   - also (b92): Izrael tvrdi: Modžtaba Hamnei je ubijen
+   - also (b92): "Majka svih bombi" pala na iransko ostrvo; Pogođeno 30 gradova – ovo su bile mete VIDEO
+   - also (nova): Snimak koji ledi krv u žilama: Američka vojska objavila kako je bacila "majku svih bombi" na Iran VIDEO
+   - also (n1): Tramp: Postoji 50 odsto šanse da je Modžtaba Hamnei ubijen, Iran demantuje
+   - also (blic): Amerikanci bacili MAJKU SVIH BOMBI, Iran uzvraća! Čuju se eksplozije u članici EU, naređena evakuacija britanske vojne baze! Izraelci tvrde da je AJATOLAH UBIJEN, Teheran negira
+2. [multi, 4 outlets, score 44.3] Preminula vizuelna umetnica Dragana Žarevac
+   - also (nova): Preminula Dragana Žarevac
+   - also (b92): Preminula Dragana Žarevac
+   - also (blic): Umrla Dragana Žarevac u 68. godini: Saopštena tužna vest
+3. [multi, 3 outlets, score 35.9] Kaja Kalas: Prioritet sprečavanje dalje eskalacije sukoba na Bliskom istoku
+   - also (blic): "Dovodi u rizik ceo Bliski istok": Kalas sazvala hitan sastanak ministara EU zbog eskalacije između SAD, Izraela i Irana
+   - also (politika): Kalas: Eskalacija sukoba u Iranu dovodi čitav Bliski istok u opasnost
+4. [multi, 3 outlets, score 34.3] Gde je vrhovni vođa Irana? Ajatolah nije viđen u javnosti od početka rata, sada je bio meta udara SAD i Izraela
+   - also (n1): Gde je vrhovni vođa Irana: Ajatolah Mojtaba Hamnei nije viđen u javnosti od početka rata
+   - also (blic): Arakči tvrdi da vrhovni vođa Irana nije ubijen u napadu
+5. [multi, 3 outlets, score 33.7] Ministarstvo: General Janković obišao jedinice Vojske u Kopnenoj zoni bezbednosti
+   - also (nova): Ministarstvo: General Janković obišao jedinice Vojske u Kopnenoj zoni bezbednosti
+   - also (blic): General Janković obišao snage Vojske Srbije u kopnenoj zoni bezbednosti (Video)
+6. [multi, 3 outlets, score 33.7] SAD zvanično izašle iz UNESCO
+   - also (nova): Sjedinjene Američke Države zvanično izašle iz UNESCO
+   - also (b92): Amerika napušta UNESCO: Ne žele da budu sa ovom državom
+7. [multi, 3 outlets, score 33.6] Beogradski Zavod za javno zdravlje: Voda u Bariču nije za piće
+   - also (n1): Beogradski Zavod za javno zdravlje: Voda u Bariču nije za piće
+   - also (blic): Upozorenje Gradskog zavoda: Voda u Bariču nije za piće, samo je za tehničku upotrebu
+8. [multi, 2 outlets, score 29] Hoćemo li ponovo na birališta 2027: Lokalne vlasti će se urušavati same od sebe
+   - also (politika): Hoće li cela Srbija ponovo na birališta
+9. [multi, 2 outlets, score 27.4] Opština Obrenovac: U Bariču procena štete svakog dana sem sutra i na Božić 6. i 7. januara
+   - also (nova): Opština Obrenovac: U Bariču procena štete svakog dana sem sutra i na Božić 6. i 7. januara
+10. [multi, 2 outlets, score 27.2] MSP Srbije: Građanima se ne preporučuju putovanja u 12 zemalja Bliskog istoka
+   - also (n1): Ministarstvo spoljnih poslova savetuje građanima da izbegavaju putovanja na Bliski istok
 
 ## Details
 ### N1
-Categories: {"zivot":9,"svet":17,"ekonomija":4,"hronika":4,"region":3,"zdravlje":1,"ostalo":4,"drustvo":2,"kultura":1,"politika":1}
+Categories: {"politika":9,"svet":13,"drustvo":2,"region":2,"kultura":3,"zivot":2,"ostalo":10,"hronika":1,"ekonomija":3,"zdravlje":1,"sport":1}
+Flagged:
+- (self) Pregled godine sa Jelenom Mirković, večeras u 20h: Ko se još probudio, a ko i dalje spava? <https://n1info.rs/najave-emisija/pregled-godine-sa-jelenom-mirkovic-veceras-u-20h-ko-se-jos-probudio-a-ko-i-dalje-spava/>
 Uncategorized sample:
-- Ulica otvorenog srca danas tradicionalno u centru Beograda, humanitarno za Barič <https://n1info.rs/vesti/ulica-otvorenog-srca-danas-u-centru-beograda/> tags=["Vesti","ulica otvorenog srca","makedonska","barič","svetogorska ulica"]
-- Putevi Srbije: Na auto-putu Miloš veliki smanjena vidljivost zbog magle, kao i u zoni tunela Bancarevo kod Niša <https://n1info.rs/vesti/putevi-srbije-na-auto-putu-milos-veliki-smanjena-vidljivost-zbog-magle-kao-i-u-zoni-tunela-bancarevo-kod-nisa/> tags=["Vesti","magla","amss","tuneli","vidljivost"]
-- Koraksova ćerka: Humor za mog oca nije bio samo deo profesije, već način kako je pristupao životu <https://n1info.rs/vesti/koraksova-cerka-humor-za-mog-oca-nije-bio-samo-deo-profesije-vec-nacin-kako-je-pristupao-zivotu/> tags=["Vesti","tatjana koraksić","humor","karikature","danas","predrag koraksić koraks"]
-- Deo Novog Sada ostao bez struje i vode, očekuje se normalizacija sistema vodosnabdevanja <https://n1info.rs/vesti/deo-novog-sada-ostao-bez-struje-i-vode/> tags=["Vesti","bez vode","bez struje","novosadski vodovod"]
+- Pregled godine sa Jelenom Mirković, večeras u 20h: Ko se još probudio, a ko i dalje spava? <https://n1info.rs/najave-emisija/pregled-godine-sa-jelenom-mirkovic-veceras-u-20h-ko-se-jos-probudio-a-ko-i-dalje-spava/> tags=["Najave emisija","pregled godine","najave emisije"]
+- Vazduh bio zagađen u četiri grada, a u Požegi - veoma zagađen <https://n1info.rs/vesti/vazduh-bio-zagadjen-u-cetiri-grada-a-u-pozegi-veoma-zagadjen/> tags=["Vesti","zagađenje vazduha","agencija za zaštitu životne sredine"]
+- Ruski portal: Jovo Bakić najopasnija glava nove vlasti u Srbiji <https://n1info.rs/vesti/ruski-portal-jovo-bakic-najopasnija-glava-nove-vlasti-u-srbiji/> tags=["Vesti","srpski svet","eksplozija u bariču","studentska lista","jovo bakić","evropske integracije"]
+- ANEM: Bezbednost istraživačkih novinara u Srbiji na dnu lestvice <https://n1info.rs/vesti/anem-bezbednost-istrazivackih-novinara-u-srbiji-na-dnu-lestvice/> tags=["Vesti","anem","centar za razvoj lokalnih medija","bezbednost","istraživački novinari"]
+- Voda iz pukle cevi na Banjici već mesec dana teče ulicom, Vodovod ne reaguje <https://n1info.rs/vesti/voda-iz-pukle-cevi-na-banjici-vec-mesec-dana-tece-ulicom-vodovod-ne-reaguje/> tags=["Vesti","jkp beogradski vodovod i kanalizacija","banjica","cevi","voda"]
+- Dobrovoljni vatrogasci prvi stižu na lice mesta u selima, ostaju do kraja s profesionalcima <https://n1info.rs/vesti/dobrovoljna-vatrogasna-drustva-u-srbiji/> tags=["Vesti","požar","vatrogasci","dobrovoljno vatrogasno društvo","vatrogasac"]
 
 ### Nova.rs
-Categories: {"svet":13,"sport":16,"zivot":1,"zabava":6,"ekonomija":3,"hronika":4,"ostalo":2,"politika":3,"drustvo":1,"kultura":1}
+Categories: {"kultura":4,"sport":11,"svet":5,"zabava":12,"drustvo":6,"zivot":5,"politika":4,"hronika":2,"ostalo":1}
 Uncategorized sample:
-- Dnevnik - Cela emisija - 31.12.2026. <https://nova.rs/emisije/dnevnik-cela-emisija-31122026/> tags=["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 31.12.2026. <https://nova.rs/emisije/medju-nama-cela-emisija-31122026/> tags=["Emisije","među nama cela emisija"]
+- "Dobri duh iz „dva’esšestice": Piše Ivan Mrđen <https://nova.rs/kolumne/dobri-duh-iz-dvaessestice-pise-ivan-mrdjen/> tags=["Kolumne","radomir saičić","čedomir jovanović","šesti oktobar","janez drnovšek"]
 
 ### B92
-Categories: {"svet":17,"ostalo":3,"sport":15,"zivot":17,"kultura":3,"ekonomija":9,"region":1,"politika":2,"zdravlje":4,"tehnologija":1,"zabava":2,"drustvo":5,"hronika":1}
+Categories: {"sport":12,"svet":17,"ekonomija":10,"zivot":19,"hronika":3,"zabava":4,"tehnologija":3,"drustvo":2,"politika":3,"ostalo":1,"zdravlje":2,"kultura":4}
 Uncategorized sample:
-- Na današnji dan, 2. januar <https://www.b92.net/info/razno/298562/na-danasnji-dan-2-januar/vest> tags=["Info"]
-- Godina polovičnih odnosa, velikih emocija i bolnih istina: Ovako ćemo pamtiti 2026. <https://superzena.b92.net/superstav/marija/297723/sta-nam-je-odnela-a-sta-donela-2026-godina/vest> tags=[]
-- Nije sve u osmehu: 13 znakova da je vaše dete zaista, zaista srećno <https://superzena.b92.net/dom-i-porodica/roditeljstvo/298483/13-znakova-da-je-vase-dete-zaista-zaista-srecno/vest> tags=[]
+- Šest boja kose koje će obeležiti 2027. godinu – slavne lepotice ih već nose FOTO <https://superzena.b92.net/lepa-i-zdrava/lepota-zene/298630/6-boja-kose-koje-ce-obeleziti-2027-godinu/vest> tags=[]
 
 ### Blic
-Categories: {"zabava":25,"ekonomija":8,"svet":15,"drustvo":5,"hronika":5,"zivot":7,"politika":3,"zdravlje":1,"ostalo":1}
-Uncategorized sample:
-- 'La Bamba': Preminuo Lui Peres, jedan od osnivača grupe Los Lobos <https://www.blic.rs/bbc/la-bamba-preminuo-lui-peres-jedan-od-osnivaca-grupe-los-lobos/zbmf5vm> tags=[]
+Categories: {"zdravlje":1,"zabava":17,"kultura":4,"zivot":6,"drustvo":7,"politika":9,"svet":9,"hronika":6,"ekonomija":11}
 
 ### Politika
-Categories: {"ostalo":11,"svet":8,"zabava":1}
+Categories: {"ostalo":5,"zabava":1,"svet":10,"sport":4}
 Uncategorized sample:
-- Olgu traži pola Evrope <https://www.politika.rs/scc/clanak/816251/olgu-trazi-pola-evrope> tags=[]
-- Usred zime i do 18 stepeni <https://www.politika.rs/scc/clanak/816250/usred-zime-i-do-18-stepeni> tags=[]
-- Hamnei meta atentata <https://www.politika.rs/scc/clanak/816247/hamnei-meta-atentata> tags=[]
-- Od manikira do borbenih dronova <https://www.politika.rs/scc/clanak/816246/od-manikira-do-borbenih-dronova> tags=[]
-- Magla progutala auto-put <https://www.politika.rs/scc/clanak/816245/magla-progutala-auto-put> tags=[]
-- Ratni bubnjevi oko Nila <https://www.politika.rs/scc/clanak/816243/ratni-bubnjevi-oko-nila> tags=[]
+- Nemiri u Bangladešu, vlasti zabranile sva okupljanja <https://www.politika.rs/scc/clanak/816335/nemiri-u-bangladesu-vlasti-zabranile-sva-okupljanja> tags=[]
+- Kličko objavio fotografije sa vidljivim vojnim podacima <https://www.politika.rs/scc/clanak/816357/klicko-objavio-fotografije-sa-vidljivim-vojnim-podacima> tags=[]
+- Hoće li cela Srbija ponovo na birališta <https://www.politika.rs/scc/clanak/816355/hoce-li-cela-srbija-ponovo-na-biralista> tags=[]
+- Arakči: Vojne baze SAD u regionu legitimni ciljevi <https://www.politika.rs/scc/clanak/816343/arakci-vojne-baze-sad-u-regionu-legitimni-ciljevi> tags=[]
+- Sa tržišta povučene dečje patike sa platforme „Šein” zbog opasnih hemikalija <https://www.politika.rs/scc/clanak/816348/sa-trzista-povucene-decje-patike-sa-platforme-sein-zbog-opasnih-hemikalija> tags=[]
 
 ### RTS
-Categories: {"svet":3,"ekonomija":3,"drustvo":7,"ostalo":1,"zivot":2,"politika":1,"hronika":1,"region":2}
-Uncategorized sample:
-- Normalizuje se snabdevanje strujom i vodom u Novom Sadu <https://www.rts.rs/vesti/servisne-informacije/6119328/normalizuje-se-snabdevanje-strujom-i-vodom-u-novom-sadu.html> tags=["Servisne vesti"]
+Categories: {"svet":5,"drustvo":7,"politika":2,"zivot":2,"ekonomija":3,"hronika":1}
