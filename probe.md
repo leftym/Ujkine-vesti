@@ -1,16 +1,16 @@
 # Probe
 
-Run: 2027-01-02T03:31:06.223Z
+Run: 2027-01-02T16:09:12.034Z
 
 ## B92 feeds
-RSS directory page https://www.b92.net/info/rss/: 17699 bytes; feed-like links found: 0
-- https://www.b92.net/info/rss/vesti.xml -> 18133 bytes, 20 items, newest 2027-01-02T02:37:00.000Z, oldest 2027-01-01T17:12:00.000Z
-    * Bačena "majka svih bombi"; Meta – Modžtaba Hamnei; Tramp: Rak mora biti iskorenjen; Iran gađao Izrael | 2027-01-02T02:37 | cats=["Info"] | https://www.b92.net/info/svet/298559/sad-i-izrael-napade-iran-meta-modztaba-hamnei-tramp-ponovo-preti/vest
-    * Tramp nikad oštriji: "Najveći državni sponzor terorizma na svetu NIKADA ne sme da poseduje nuklearno oružje" | 2027-01-02T00:11 | cats=["Info"] | https://www.b92.net/info/svet/298563/tramp-nikad-ostriji-najveci-drzavni-sponzor-terorizma-na-svetu-nikada-ne-sme-da-poseduje-nuklearno-oruzje/vest
-    * Na današnji dan, 2. januar | 2027-01-01T23:00 | cats=["Info"] | https://www.b92.net/info/razno/298562/na-danasnji-dan-2-januar/vest
-    * Rat – dan 1.772: Primirje isteklo, Moskva i Kijev razmenjuju optužbe; Ukrajina čeka švedske lovce FOTO/VIDEO | 2027-01-01T22:46 | cats=["Info"] | https://www.b92.net/info/svet/298366/rat-u-ukrajini-1772-dan/vest
-    * Tramp steže obruč oko Kube; Oružje se premešta; Vojnici bi mogli da krenu svakog časa | 2027-01-01T22:18 | cats=["Info"] | https://www.b92.net/info/svet/298558/sad-premestaju-vojnu-opremu-za-moguce-nove-napade-na-kubu/vest
-    * Velika akcija obaveštajaca; Trojica visokih pripadnika Islamske države vraćena u Irak | 2027-01-01T21:45 | cats=["Info"] | https://www.b92.net/info/svet/298555/irak-uhapsio-trojicu-visokih-lidera-islamske-drzave-nakon-visegodisnje-potrage/vest
+RSS directory page https://www.b92.net/info/rss/: 17818 bytes; feed-like links found: 0
+- https://www.b92.net/info/rss/vesti.xml -> 18523 bytes, 20 items, newest 2027-01-02T15:53:00.000Z, oldest 2027-01-02T10:20:00.000Z
+    * Pojavio se neverovatan snimak napada iz aviona; Opet zavijaju sirene na Kipru FOTO/VIDEO | 2027-01-02T14:54 | cats=["Info"] | https://www.b92.net/info/svet/298565/rat-sad-izraela-i-irana-2-januar/vest
+    * Jeziv snimak: Iranski dron se zakucao u američku ambasadu VIDEO | 2027-01-02T15:53 | cats=["Info"] | https://www.b92.net/info/svet/298682/iranski-dron-pogodio-americku-ambasadu-u-bagdadu-dramaticni-snimci-prikazuju-trenutak-udara-kompleks-zahvatio-pozar/vest
+    * Zelenski upozorava: "Rusija sprema novi pakao" FOTO | 2027-01-02T15:53 | cats=["Info"] | https://www.b92.net/info/svet/298572/rat-u-ukrajini-1773-dan/vest
+    * Dron upao u vazdušni prostor NATO države; Građanima izdato upozorenje | 2027-01-02T15:32 | cats=["Info"] | https://www.b92.net/info/svet/298679/dron-oboren-sistemom-mistral-nakon-ulaska-u-rumunski-vazdusni-prostor/vest
+    * Nuklearna katastrofa na pomolu? Pogođena sva tri ključna atomska postrojenja | 2027-01-02T15:15 | cats=["Info"] | https://www.b92.net/info/svet/298674/pogodjena-sva-tri-kljucna-iranska-nuklearna-centra/vest
+    * Ovo je direktno i veoma jezivo zvanično saopštenje Ministarstva spoljnih poslova Irana | 2027-01-02T15:10 | cats=["Info"] | https://www.b92.net/info/svet/298662/ovo-je-direktno-i-veoma-jezivo-zvanicno-saopstenje-ministarstva-spoljnih-poslova-irana/vest
 - https://www.b92.net/info/rss/svevesti.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/najnovije.xml -> ERROR HTTP_404
 - https://www.b92.net/info/rss/info.xml -> ERROR HTTP_404
@@ -20,94 +20,94 @@ RSS directory page https://www.b92.net/info/rss/: 17699 bytes; feed-like links f
 - https://www.b92.net/info/rss/drustvo.xml -> ERROR HTTP_404
 - https://www.b92.net/rss/ -> 238173 bytes, 0 items, newest -, oldest -
 - https://www.b92.net/rss -> 238173 bytes, 0 items, newest -, oldest -
-- https://www.b92.net/feed/ -> 17687 bytes, 20 items, newest 2027-01-02T02:37:00.000Z, oldest 2027-01-01T20:43:00.000Z
-    * Bačena "majka svih bombi"; Meta – Modžtaba Hamnei; Tramp: Rak mora biti iskorenjen; Iran gađao Izrael | 2027-01-02T02:37 | cats=["Info"] | https://www.b92.net/info/svet/298559/sad-i-izrael-napade-iran-meta-modztaba-hamnei-tramp-ponovo-preti/vest
-    * Tramp nikad oštriji: "Najveći državni sponzor terorizma na svetu NIKADA ne sme da poseduje nuklearno oružje" | 2027-01-02T00:11 | cats=["Info"] | https://www.b92.net/info/svet/298563/tramp-nikad-ostriji-najveci-drzavni-sponzor-terorizma-na-svetu-nikada-ne-sme-da-poseduje-nuklearno-oruzje/vest
-    * Na današnji dan, 2. januar | 2027-01-01T23:00 | cats=["Info"] | https://www.b92.net/info/razno/298562/na-danasnji-dan-2-januar/vest
-    * Podzijemski mora na pauzu | 2027-01-01T22:50 | cats=["Košarka"] | https://www.b92.net/sport/kosarka/nba/298556/kosarkas-golden-stejta-brandin-podzijemski-pauzirace-dve-nedelje-zbog-povrede/vest
-    * Rat – dan 1.772: Primirje isteklo, Moskva i Kijev razmenjuju optužbe; Ukrajina čeka švedske lovce FOTO/VIDEO | 2027-01-01T22:46 | cats=["Info"] | https://www.b92.net/info/svet/298366/rat-u-ukrajini-1772-dan/vest
-    * "Musijala ne može bez lekova, nikada nismo imali takav slučaj" | 2027-01-01T22:36 | cats=["Fudbal"] | https://www.b92.net/sport/fudbal/lige-petice/298561/predsednik-bajerna-uli-henes-o-zdravstvenom-stanju-dzamala-musijale/vest
-- https://www.b92.net/rss/latest -> 17687 bytes, 20 items, newest 2027-01-02T02:37:00.000Z, oldest 2027-01-01T20:43:00.000Z
-    * Bačena "majka svih bombi"; Meta – Modžtaba Hamnei; Tramp: Rak mora biti iskorenjen; Iran gađao Izrael | 2027-01-02T02:37 | cats=["Info"] | https://www.b92.net/info/svet/298559/sad-i-izrael-napade-iran-meta-modztaba-hamnei-tramp-ponovo-preti/vest
-    * Tramp nikad oštriji: "Najveći državni sponzor terorizma na svetu NIKADA ne sme da poseduje nuklearno oružje" | 2027-01-02T00:11 | cats=["Info"] | https://www.b92.net/info/svet/298563/tramp-nikad-ostriji-najveci-drzavni-sponzor-terorizma-na-svetu-nikada-ne-sme-da-poseduje-nuklearno-oruzje/vest
-    * Na današnji dan, 2. januar | 2027-01-01T23:00 | cats=["Info"] | https://www.b92.net/info/razno/298562/na-danasnji-dan-2-januar/vest
-    * Podzijemski mora na pauzu | 2027-01-01T22:50 | cats=["Košarka"] | https://www.b92.net/sport/kosarka/nba/298556/kosarkas-golden-stejta-brandin-podzijemski-pauzirace-dve-nedelje-zbog-povrede/vest
-    * Rat – dan 1.772: Primirje isteklo, Moskva i Kijev razmenjuju optužbe; Ukrajina čeka švedske lovce FOTO/VIDEO | 2027-01-01T22:46 | cats=["Info"] | https://www.b92.net/info/svet/298366/rat-u-ukrajini-1772-dan/vest
-    * "Musijala ne može bez lekova, nikada nismo imali takav slučaj" | 2027-01-01T22:36 | cats=["Fudbal"] | https://www.b92.net/sport/fudbal/lige-petice/298561/predsednik-bajerna-uli-henes-o-zdravstvenom-stanju-dzamala-musijale/vest
+- https://www.b92.net/feed/ -> 17812 bytes, 20 items, newest 2027-01-02T16:00:00.000Z, oldest 2027-01-02T14:30:00.000Z
+    * Pojavio se neverovatan snimak napada iz aviona; Opet zavijaju sirene na Kipru FOTO/VIDEO | 2027-01-02T14:54 | cats=["Info"] | https://www.b92.net/info/svet/298565/rat-sad-izraela-i-irana-2-januar/vest
+    * Šamarčina za Gatuzov Lacio na "Frankiju"! | 2027-01-02T16:00 | cats=["Fudbal"] | https://www.b92.net/sport/fudbal/lige-petice/298683/fiorentina-nanela-prvi-poraz-laciju-u-seriji-a-52/vest
+    * Jeziv snimak: Iranski dron se zakucao u američku ambasadu VIDEO | 2027-01-02T15:53 | cats=["Info"] | https://www.b92.net/info/svet/298682/iranski-dron-pogodio-americku-ambasadu-u-bagdadu-dramaticni-snimci-prikazuju-trenutak-udara-kompleks-zahvatio-pozar/vest
+    * Zelenski upozorava: "Rusija sprema novi pakao" FOTO | 2027-01-02T15:53 | cats=["Info"] | https://www.b92.net/info/svet/298572/rat-u-ukrajini-1773-dan/vest
+    * Navaro najavio teško gostovanje u Zagrebu | 2027-01-02T15:45 | cats=["Košarka"] | https://www.b92.net/sport/kosarka/aba/298675/navaro-ocekuje-nas-teska-utakmica-cibona-pokazala-da-ima-i-talenat-i-iskustvo/vest
+    * Tesline isporuke iznad očekivanja analitičara | 2027-01-02T15:36 | cats=["Svet"] | https://www.b92.net/biz/svet/vesti/298667/tesline-isporuke-iznad-ocekivanja-analiticara/vest
+- https://www.b92.net/rss/latest -> 17812 bytes, 20 items, newest 2027-01-02T16:00:00.000Z, oldest 2027-01-02T14:30:00.000Z
+    * Pojavio se neverovatan snimak napada iz aviona; Opet zavijaju sirene na Kipru FOTO/VIDEO | 2027-01-02T14:54 | cats=["Info"] | https://www.b92.net/info/svet/298565/rat-sad-izraela-i-irana-2-januar/vest
+    * Šamarčina za Gatuzov Lacio na "Frankiju"! | 2027-01-02T16:00 | cats=["Fudbal"] | https://www.b92.net/sport/fudbal/lige-petice/298683/fiorentina-nanela-prvi-poraz-laciju-u-seriji-a-52/vest
+    * Jeziv snimak: Iranski dron se zakucao u američku ambasadu VIDEO | 2027-01-02T15:53 | cats=["Info"] | https://www.b92.net/info/svet/298682/iranski-dron-pogodio-americku-ambasadu-u-bagdadu-dramaticni-snimci-prikazuju-trenutak-udara-kompleks-zahvatio-pozar/vest
+    * Zelenski upozorava: "Rusija sprema novi pakao" FOTO | 2027-01-02T15:53 | cats=["Info"] | https://www.b92.net/info/svet/298572/rat-u-ukrajini-1773-dan/vest
+    * Navaro najavio teško gostovanje u Zagrebu | 2027-01-02T15:45 | cats=["Košarka"] | https://www.b92.net/sport/kosarka/aba/298675/navaro-ocekuje-nas-teska-utakmica-cibona-pokazala-da-ima-i-talenat-i-iskustvo/vest
+    * Tesline isporuke iznad očekivanja analitičara | 2027-01-02T15:36 | cats=["Svet"] | https://www.b92.net/biz/svet/vesti/298667/tesline-isporuke-iznad-ocekivanja-analiticara/vest
 
 ### B92 homepage headlines vs feeds
-homepage: 656015 bytes, 73 headline-like links
-- Tramp nikad oštriji: &quot;Najveći državni sponzor terorizma na svetu NIKADA ne sme da pos | https://www.b92.net/info/svet/298563/tramp-nikad-ostriji-najveci-drzavni-sponzor-terorizma-na-svetu-nikada-ne-sme-da-poseduje-nuklearno-oruzje/vest | in feeds: vesti.xml,,latest
-- Otkrivena tajna misija; 300 Ukrajinaca na strani pobunjenika | https://www.b92.net/info/svet/298545/oko-300-ukrajinskih-obavestajaca-ucestvovalo-u-borbama-u-sudanu-na-strani-rsf-a/vest | in feeds: vesti.xml,,latest
-- Mađar poslao ozbiljno upozorenje Briselu; &quot;Evropa mora da se probudi&quot; | https://www.b92.net/info/region/298553/peter-madjar-eu-mora-da-se-obnovi-najavio-novi-ustav-i-otvaranje-dosijea-u-madjarskoj/vest | in feeds: vesti.xml,,latest
-- Novi napadi na tankere: Eksplozija odjeknula kod Omana; Projektil završio u moru | https://www.b92.net/info/svet/298535/napadi-na-dva-tankera-kod-omana-prijavljena-eksplozija-i-projektil-u-moru/vest | in feeds: vesti.xml
-- Bačena &quot;majka svih bombi&quot;; Meta – Modžtaba Hamnei; Tramp: Rak mora biti iskorenj | https://www.b92.net/info/svet/298559/sad-i-izrael-napade-iran-meta-modztaba-hamnei-tramp-ponovo-preti/vest | in feeds: vesti.xml,,latest
-- Pulišić: &quot;Ja nisam Hrvat&quot; | https://www.b92.net/sport/fudbal/vesti/298527/kristijan-pulisic-o-svom-poreku-i-zasto-nije-igrao-za-hrvatsku/vest | in feeds: NONE
-- Nemački gigant otišao u stečaj nakon 167 godina | https://www.b92.net/biz/svet/vesti/298541/nemacka-kompanija-za-proizvodnju-stakla-glaskoh-ide-u-stecaj-posle-167-godina/vest | in feeds: NONE
-- Tramp steže obruč oko Kube; Oružje se premešta; Vojnici bi mogli da krenu svakog časa | https://www.b92.net/info/svet/298558/sad-premestaju-vojnu-opremu-za-moguce-nove-napade-na-kubu/vest | in feeds: vesti.xml,,latest
-- Peđa Stojaković o odluci sina Andreja: &quot;Koliko je Srbin, toliko je Grk!&quot; | https://www.b92.net/sport/kosarka/srpska-kosarka/298510/predrag-stojakovic-o-sinu-andreju-i-izboru-reprezentacije/vest | in feeds: NONE
-- Baba Vanga predvidela šta čeka svet u 2027: Nova bolest, ljudi sa supermoćima i odlazak va | https://www.b92.net/zivot/aktuelno/295798/sta-je-baba-vanga-predvidela-za-2027-godinu/vest | in feeds: ,latest
-- Tramp podnosi ostavku, krah berzi, inflacija na nuli? | https://www.b92.net/biz/svet/vesti/298425/tramp-podnosi-ostavku-krah-berzi-inflacija-na-nuli/vest | in feeds: NONE
-- Mitar Bošnjaković ima novi klub u Srbiji | https://www.b92.net/sport/kosarka/srpska-kosarka/298540/mitar-bosnjakovic-potpisao-za-kk-vojvodina/vest | in feeds: NONE
-- Rat – dan 1.772: Primirje isteklo, Moskva i Kijev razmenjuju optužbe; Ukrajina čeka švedsk | https://www.b92.net/info/svet/298366/rat-u-ukrajini-1772-dan/vest | in feeds: vesti.xml,,latest
-- Čuvena Windows XP pozadina vratila se u novom ruhu – nije korišćen AI | https://www.b92.net/tehnopolis/racunari/297592/microsoft-oziveo-kultnu-windows-xp-pozadinu-bliss-za-windows-11-bez-pomoci-ai/vest | in feeds: NONE
-- Amerika napušta UNESCO: Ne žele da budu sa ovom državom | https://www.b92.net/kultura/aktuelno/298546/amerika-napusta-ubesco-zbog-palestine/vest | in feeds: NONE
-- &quot;Voz budućnosti&quot; stiže u Rusiju | https://www.b92.net/biz/svet/vesti/298516/prvi-putnicki-voz-na-vodonik-u-rusiji-bice-pusten-u-probni-rad-tokom-godine/vest | in feeds: NONE
-- Kraj za BIA kakvu poznajemo?; El Sarag: &quot;Novu službu gradimo od nule&quot; | https://www.b92.net/info/politika/298550/sara-el-sarag-bia-mora-biti-ukinuta-najavljeno-otvaranje-dosijea-i-procesuiranje-odgovornih/vest | in feeds: vesti.xml,,latest
-- Mali: Država godinu završila sa 352,3 milijarde dinara na računu; 2012. bilo 8,4 milijarde | https://www.b92.net/biz/srbija/vesti/298434/mali-drzava-godinu-zavrsila-sa-3523-milijarde-dinara-na-racunu-2012-bilo-84-milijarde/vest | in feeds: NONE
-- &quot;Čuo sam da bi Jokić mogao kod Dončića&quot; VIDEO | https://www.b92.net/sport/kosarka/nba/298531/sakil-onil-cuo-sam-glasine-da-bi-jokic-mogao-kod-doncica/vest | in feeds: NONE
-- Spektakularni prizori iz svemira: Astronaut NASA-e snimio novogodišnje vatromete VIDEO | https://www.b92.net/zivot/aktuelno/298538/astronaut-pokazao-kako-izgledaju-vatrometi-za-novu-godinu-iz-svemira/vest | in feeds: NONE
-- Priča o &quot;tajnoj gej mreži&quot; u NFL-u izazvala haos: &quot;Pokrenuli ste lov na veš | https://www.b92.net/zivot/aktuelno/298461/prica-o-tajnoj-gej-mrezi-u-nfl-u-izazvala-haos-pokrenuli-ste-lov-na-vestice/vest | in feeds: NONE
-- Dok Srbija slavi, u selima podno Radana ni najmiliji ne dolaze: &quot;Ovde ni nove godine  | https://www.b92.net/lokal/leskovac/drustvo/298497/dok-srbija-slavi-u-selima-podno-radana-ni-najmiliji-ne-dolaze-ovde-ni-nove-godine-vise-ne-doodu/vest | in feeds: NONE
-- Jovićev saigrač namestio utakmicu? Pljušte optužbe, isplivao i &quot;dokaz&quot;VIDEO | https://www.b92.net/sport/kosarka/nba/298549/jovicev-saigrac-namestio-utakmicu-pljuste-optuzbe-isplivao-i-dokazvideo/vest | in feeds: ,latest
-- Ako tražite jedan praznični film za gledanje neka to bude ovaj: Prestigao je klasike VIDEO | https://www.b92.net/kultura/filmtv/295535/the-holdovers-film-koji-je-nadmasio-bozicne-klasike-video/vest | in feeds: NONE
-- Prekinuti diplomatski odnosi sa SAD; Republikanci besni; Kuba proglasila mobilizaciju FOTO | https://www.b92.net/info/svet/297285/napad-na-kubu/vest | in feeds: NONE
+homepage: 678173 bytes, 79 headline-like links
+- Dron upao u vazdušni prostor NATO države; Građanima izdato upozorenje | https://www.b92.net/info/svet/298679/dron-oboren-sistemom-mistral-nakon-ulaska-u-rumunski-vazdusni-prostor/vest | in feeds: vesti.xml,,latest
+- Kamera zabeležila zastrašujuć trenutak: Novinarka ranjena tokom uključenja uživo u Iraku V | https://www.b92.net/info/svet/298646/kamera-zabelezila-zastrasujuc-trenutak-novinarka-ranjena-tokom-ukljucenja-uzivo-u-iraku-video/vest | in feeds: vesti.xml
+- Strah od odmazde se širi; Sledeća na meti je Evropa? | https://www.b92.net/info/svet/298647/izraelski-analiticar-sukob-bi-mogao-da-se-prosiri-i-na-evropu/vest | in feeds: vesti.xml
+- Zatražen hitan sastanak lidera EU – dve teme su na stolu | https://www.b92.net/info/svet/298624/djordja-meloni-trazi-hitan-sastanak-eu-o-iranu-i-kubi/vest | in feeds: vesti.xml
+- Ovo je direktno i veoma jezivo zvanično saopštenje Ministarstva spoljnih poslova Irana | https://www.b92.net/info/svet/298662/ovo-je-direktno-i-veoma-jezivo-zvanicno-saopstenje-ministarstva-spoljnih-poslova-irana/vest | in feeds: vesti.xml,,latest
+- Nuklearna katastrofa na pomolu? Pogođena sva tri ključna atomska postrojenja | https://www.b92.net/info/svet/298674/pogodjena-sva-tri-kljucna-iranska-nuklearna-centra/vest | in feeds: vesti.xml,,latest
+- Jeziv snimak: Iranski dron se zakucao u američku ambasadu VIDEO | https://www.b92.net/info/svet/298682/iranski-dron-pogodio-americku-ambasadu-u-bagdadu-dramaticni-snimci-prikazuju-trenutak-udara-kompleks-zahvatio-pozar/vest | in feeds: vesti.xml,,latest
+- Članica EU na udaru iranskih raketa: Čule se eksplozije, ljudi u panici; Naređena hitna ev | https://www.b92.net/info/svet/298656/iranske-rakete-presretnute-iznad-kipra-cule-se-eksplozije-kod-akrotirija/vest | in feeds: vesti.xml
+- uživo Pojavio se neverovatan snimak napada iz aviona; Opet zavijaju sirene na Kipru FOTO/V | https://www.b92.net/info/svet/298565/rat-sad-izraela-i-irana-2-januar/vest | in feeds: vesti.xml,,latest
+- Šta je &quot;majka svih bombi&quot; koju su SAD bacile na Iran? | https://www.b92.net/info/svet/298618/sta-je-majka-svih-bombi-koju-su-sad-bacile-na-iran/vest | in feeds: vesti.xml
+- Šamarčina realnosti: Nepobedivi su savladani! | https://www.b92.net/sport/fudbal/lige-petice/298683/fiorentina-nanela-prvi-poraz-laciju-u-seriji-a-52/vest | in feeds: ,latest
+- Fiskalni savet upozorava: Otkazivanje EXPO 2027 moglo bi da košta milijardu evra | https://www.b92.net/biz/srbija/vesti/298650/otkazivanje-ekspa-moglo-bi-da-smanji-rast-bdp-a-za-jedan-procentni-poen/vest | in feeds: NONE
+- Obratio se Tramp o novom talasu napada na Iran: &quot;Imaju oružje kakvo svet do sada nije | https://www.b92.net/info/svet/298663/obratio-se-tramp-o-novom-talasu-napada-na-iran-imaju-oruzje-kakvo-svet-do-sada-nije-video-foto/vest | in feeds: vesti.xml
+- Problem za Partizan – povredio se Olmen | https://www.b92.net/sport/kosarka/euroleague/298670/nevolja-za-partizan-povredio-se-kajl-olmen/vest | in feeds: ,latest
+- Radomir Saičić na ulicama u nesvakidašnjem izdanju: Odlučio se za neobično prevozno sredst | https://www.b92.net/zivot/aktuelno/298673/radomir-saicic-snimljen-kako-vozi-rolere-snimak-osvanuo-na-drustvenim-mrezama/vest | in feeds: ,latest
+- Katаr enerdži obustavlja sve lučke operacije | https://www.b92.net/biz/svet/vesti/298665/katar-enerdzi-obustavlja-sve-lucke-operacije/vest | in feeds: ,latest
+- &quot;U Zvezdi su mislili da je stigao Mesi&quot; | https://www.b92.net/sport/fudbal/srpski-fudbal/298579/idan-vered-otvorio-dusu-o-crvenoj-zvezdi/vest | in feeds: NONE
+- U 2027. godini biće preispitani svi slučajevi partijskog zapošljavanja u javnom sektoru | https://www.b92.net/info/politika/298632/u-2027-godini-bice-preispitani-svi-slucajevi-partijskog-zaposljavanja-u-javnom-sektoru/vest | in feeds: vesti.xml
+- Stiže WhatsApp opcija koju su svi čekali, ali nije besplatna za sve | https://www.b92.net/tehnopolis/apps/297414/whatsapp-testira-slanje-fotografija-bez-kompresije-ali-samo-za-whatsapp-plus-pretplatnike/vest | in feeds: NONE
+- Dodatni novac za penzionere u Srbiji: Poznato ko će ga dobijati i do kada | https://www.b92.net/biz/srbija/vesti/298623/dodatak-uz-penziju-u-2027-godini-ko-ima-pravo-na-novac-i-koliki-je-limit/vest | in feeds: NONE
+- uživo Zelenski upozorava: &quot;Rusija sprema novi pakao&quot; FOTO | https://www.b92.net/info/svet/298572/rat-u-ukrajini-1773-dan/vest | in feeds: vesti.xml,,latest
+- BMW i Mercedes povlače skoro 800.000 vozila: Ovo je razlog | https://www.b92.net/biz/svet/vesti/298521/bmw-i-mercedes-povlace-gotovo-800000-vozila-u-kini-zbog-bezbednosnih-problema/vest | in feeds: NONE
+- Albanci ga obožavaju, on sanja klupu Zvezde: &quot;To mi je životna želja&quot; | https://www.b92.net/sport/fudbal/vesti/297707/albanci-ga-velicaju-on-sanja-klupu-zvezde-to-mi-je-zivotna-zelja/vest | in feeds: ,latest
+- Džejli Ramović pozlilo na Kopaoniku: Prekinut nastup | https://www.b92.net/zivot/aktuelno/298621/dzejli-ramovic-pozlilo-na-kopaoniku-prekinut-nastup/vest | in feeds: NONE
+- Tužna vest iz Čačka: Preminuo ugledni advokat Vitomir Ćalović | https://www.b92.net/lokal/cacak/hronika/298652/tuzna-vest-iz-cacka-preminuo-ugledni-advokat-vitomir-calovic/vest | in feeds: NONE
 
 ### B92 homepage markup samples (to find where story images live)
 ```html
-="icon"> <svg width='10' height="9"> <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="298563" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/298563/tramp-nikad-ostriji-najveci-drzavni-sponzor-terorizma-na-svetu-nikada-ne-sme-da-poseduje-nuklearno-oruzje/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2025-01-13/98196_shutterstock-2540179307_s.webp?timestamp=1798849073" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2025-01-13/98196_shutterstock-2540179307_kf.jpg?timestamp=1798849073" alt="Tramp nikad oštriji: &quot;Najveći državni sponzor terorizma na svetu NIKADA ne sme da poseduje nuklearno oružje&quot;" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+="icon"> <svg width='10' height="9"> <use xlink:href="/files/b92/fontawesome/solid.svg#chevron-right"></use> </svg> </span> </a> </div> <div class="selected-news-box"> <article class="news-item " data-upscore-object-id="298679" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/298679/dron-oboren-sistemom-mistral-nakon-ulaska-u-rumunski-vazdusni-prostor/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2025-10-17/178967_najnovija-vest-b92_s.webp?timestamp=1798903978" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2025-10-17/178967_najnovija-vest-b92_kf.jpg?timestamp=1798903978" alt="Dron upao u vazdušni prostor NATO države; Građanima izdato upozorenje" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-ps://www.b92.net/svi-komentari/298563" class="news-item-author">B92.net</a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/298563/tramp-nikad-ostriji-najveci-drzavni-sponzor-terorizma-na-svetu-nikada-ne-sme-da-poseduje-nuklearno-oruzje/vest"> <span data-upscore-title > Tramp nikad oštriji: &quot;Najveći državni sponzor terorizma na svetu NIKADA ne sme da poseduje nuklearno oružje&quot; </span> </a></h2> <p class="news-item-description">Predsednik Sjedinjenih američkih država Donal
+ef="https://www.b92.net/svi-komentari/298679" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/298679/dron-oboren-sistemom-mistral-nakon-ulaska-u-rumunski-vazdusni-prostor/vest"> <span data-upscore-title > Dron upao u vazdušni prostor NATO države; Građanima izdato upozorenje </span> </a></h2> <p class="news-item-description">Bespilotna letelica koja je ušla u rumunski v
 ```
 ```html
- <p class="news-item-date"> 2.1.2027.</p> <p class="news-item-before-time"> <span class="before-time-number">3</span> <span class="before-time-text">h</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="298545" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/298545/oko-300-ukrajinskih-obavestajaca-ucestvovalo-u-borbama-u-sudanu-na-strani-rsf-a/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2026-11-02/284928_shutterstock-2290259391_s.webp?timestamp=1798836241" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2026-11-02/284928_shutterstock-2290259391_kf.jpg?timestamp=1798836241" alt="Otkrivena tajna misija; 300 Ukrajinaca na strani pobunjenika" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
+ <p class="news-item-date"> 2.1.2027.</p> <p class="news-item-before-time"> <span class="before-time-number">34</span> <span class="before-time-text">min</span> </p> </div> </div> </article> <article class="news-item " data-upscore-object-id="298646" > <div class="news-item-image-wrapper"> <a href="https://www.b92.net/info/svet/298646/kamera-zabelezila-zastrasujuc-trenutak-novinarka-ranjena-tokom-ukljucenja-uzivo-u-iraku-video/vest" class="news-item-image" data-upscore-url > <picture> <source srcset="/data/images/2027-01-02/300439_tan2027-01-0206511711-6_s.webp?timestamp=1798898793" media="(min-width: 100px)" type="image/webp"> <img src="/data/images/2027-01-02/300439_tan2027-01-0206511711-6_kf.jpg?timestamp=1798898793" alt="Kamera zabeležila zastrašujuć trenutak: Novinarka ranjena tokom uključenja uživo u Iraku VIDEO" class="lazyload" loading="lazy" > </picture> </a> <a href="https://www.b
 ```
 ```html
-ef="https://www.b92.net/svi-komentari/298545" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/298545/oko-300-ukrajinskih-obavestajaca-ucestvovalo-u-borbama-u-sudanu-na-strani-rsf-a/vest"> <span data-upscore-title > Otkrivena tajna misija; 300 Ukrajinaca na strani pobunjenika </span> </a></h2> <p class="news-item-description">Oko 300 pripadnika ukrajinske vojne obaveštaj
+ef="https://www.b92.net/svi-komentari/298646" class="news-item-author"></a> </div> <div class="news-item-data"> <a href="https://www.b92.net/info/svet" class="news-item-category" style="color:#106DB9" >Svet</a> <h2 class="news-item-title"> <a href="https://www.b92.net/info/svet/298646/kamera-zabelezila-zastrasujuc-trenutak-novinarka-ranjena-tokom-ukljucenja-uzivo-u-iraku-video/vest"> <span data-upscore-title > Kamera zabeležila zastrašujuć trenutak: Novinarka ranjena tokom uključenja uživo u Iraku VIDEO </span> </a></h2> <p class="news-item-description">Snimak koji kruži društvenim mrežama zabeleži
 ```
-img tags on homepage: 204; with data-src: 0; picture/source: 610
+img tags on homepage: 209; with data-src: 0; picture/source: 640
 
 ## YouTube
 ### N1
 feed https://n1info.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@N1infoTV ; https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw
   https://www.youtube.com/@N1infoTV -> id UCpglal7d5mhV4lA1b3-DsCw  name N1
-  video feed FAILED HTTP_503
+  video feed OK: 15 videos, newest 2027-01-02T15:07: Dan uživo: Šta je obeležilo godinu za nama? | thumb yes
   https://www.youtube.com/channel/UCpglal7d5mhV4lA1b3-DsCw -> id UCpglal7d5mhV4lA1b3-DsCw
-  video feed FAILED HTTP_503
+  video feed OK: 15 videos, newest 2027-01-02T15:07: Dan uživo: Šta je obeležilo godinu za nama? | thumb yes
 ### Nova.rs
 feed https://nova.rs/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg
   https://www.youtube.com/channel/UCloa3CgQMtGSeqjLkpQlEFg -> id UCloa3CgQMtGSeqjLkpQlEFg
-  video feed FAILED HTTP_503
+  video feed OK: 15 videos, newest 2027-01-01T20:57: DNEVNIK - CELA EMISIJA - 01.01.2027. | thumb yes
 ### B92
 feed https://www.b92.net/feed/: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@B92TV
   https://www.youtube.com/@B92TV -> id UCOJ46tnlQ39S11UreLtkq5Q  name B92 TV
-  video feed FAILED HTTP_503
+  video feed OK: 15 videos, newest 2026-12-31T17:30: Banka - Inđija (31.12.2026) | thumb yes
 ### Blic
 feed https://www.blic.rs/rss/danasnje-vesti: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@Bliconline1 ; https://www.youtube.com/channel/UCvUZc0dr8pQkjYwKhw632Zw
   https://www.youtube.com/@Bliconline1 -> id UCh8iuMWj3-8WvABLcAjWDPQ  name Blic
-  video feed FAILED HTTP_503
+  video feed OK: 15 videos, newest 2027-01-02T15:30: DA NISMO U BOLNICI I ZATVORU Nataša Bekvalac o lekcijama iz 2026. godine, bivšim | thumb yes
   https://www.youtube.com/channel/UCvUZc0dr8pQkjYwKhw632Zw -> id UCvUZc0dr8pQkjYwKhw632Zw
-  video feed FAILED HTTP_503
+  video feed OK: 15 videos, newest 2025-12-17T19:42: AI u školama: Posete srednjoškolaca kompanijama Nordeus, Vega IT i Tenderly | thumb yes
 ### Politika
 feed https://www.politika.rs/rss: 0 distinct YouTube video links in the raw feed
 homepage YouTube channel links: https://www.youtube.com/@politika1904
   https://www.youtube.com/@politika1904 -> id UCqKJytAkssdCcbz6CHEdX7g  name Politika
-  video feed FAILED HTTP_503
+  video feed OK: 15 videos, newest 2027-01-01T18:10: SRPSKI NAROD se ujedini kada se desi TRAGEDIJA – Aleksandar Đurđević, teolog i v | thumb yes
 ### RTS
 feed https://www.rts.rs/vesti/rss.html: 0 distinct YouTube video links in the raw feed
 homepage failed: {"__err":"redirect not allowed"}
