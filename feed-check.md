@@ -1,97 +1,90 @@
 # Feed check
 
-Run: 2027-01-02T03:30:55.997Z
+Run: 2027-01-02T16:08:58.925Z
 
 | Outlet | OK | Items | Feed used | With image | Ads flagged |
 |---|---|---|---|---|---|
-| N1 | yes | 46 | https://n1info.rs/feed/ | 46 | 0 |
+| N1 | yes | 47 | https://n1info.rs/feed/ | 47 | 1 |
 | Nova.rs | yes | 50 | https://nova.rs/feed/ | 50 | 0 |
-| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +92) | 77 | 0 |
+| B92 | yes | 80 | https://www.b92.net/feed/ + https://www.b92.net/info/rss/vesti.xml + https://www.b92.net (homepage, +88) | 76 | 0 |
 | Blic | yes | 70 | https://www.blic.rs/rss/danasnje-vesti | 70 | 0 |
 | Politika | yes | 20 | https://www.politika.rs/rss | 20 | 0 |
 | RTS | yes | 20 | https://www.rts.rs/vesti/rss.html | 20 | 0 |
 
 ## N1
-Categories: {"zivot":9,"svet":17,"ekonomija":4,"hronika":4,"region":3,"zdravlje":1,"ostalo":4,"drustvo":2,"kultura":1,"politika":1}
-- [zivot] Glumac tuži GTA 6: Tvrdi da jedan lik veoma liči na njega
-- [svet] Eksplozije prijavljene u dva iranska grada, uključujući Teheran, nakon što je Tramp zapretio novim napadima
-- [svet] Broj ulazaka migranata u Britaniju preko Lamanša najniži za poslednjih šest godina
-- [zivot] Kina objavila nacrt zakona o kontroli veštačke inteligencije
-- [svet] Sudan ulazi u 2027. godinu sa najvećom humanitarnom krizom na svetu
-- [svet] Izraelska vojska: U Pojasu Gaze ubijeno najmanje pet operativaca Hamasa
+Categories: {"politika":9,"svet":13,"drustvo":2,"region":2,"kultura":3,"zivot":2,"ostalo":10,"hronika":1,"ekonomija":3,"zdravlje":1,"sport":1}
+- [politika] Hoćemo li ponovo na birališta 2027: Lokalne vlasti će se urušavati same od sebe
+- [svet] Devetoro poginulih i 25 povređenih u sukobu policije i pristalica bivše premijerke Bangladeša
+- [svet] (BLOG) Tramp tvrdi da Iran želi nuklearno oružje, vlast u Teheranu nazvao "fanatičnom i potpuno bolesnom"
+- [drustvo] Opština Obrenovac: U Bariču procena štete svakog dana sem sutra i na Božić 6. i 7. januara
+- [svet] Tramp: Iranski režim je planirao moje ubistvo - pobeda je za mene stanje u kojem Iran nikada ne može da napravi nuklearno oružje
+- [politika] Nova godina - nova vlada: Da je moglo brže, moglo je, da je moralo, nije moralo i ne mora
+  - flagged (self): Pregled godine sa Jelenom Mirković, večeras u 20h: Ko se još probudio, a ko i dalje spava? https://n1info.rs/najave-emisija/pregled-godine-sa-jelenom-mirkovic-veceras-u-20h-ko-se-jos-probudio-a-ko-i-dalje-spava/
 
 Uncategorized sample (for tuning):
-- Ulica otvorenog srca danas tradicionalno u centru Beograda, humanitarno za Barič | https://n1info.rs/vesti/ulica-otvorenog-srca-danas-u-centru-beograda/ | tags: ["Vesti","ulica otvorenog srca","makedonska","barič","svetogorska ulica"]
-- Putevi Srbije: Na auto-putu Miloš veliki smanjena vidljivost zbog magle, kao i u zoni tunela Bancarevo kod Niša | https://n1info.rs/vesti/putevi-srbije-na-auto-putu-milos-veliki-smanjena-vidljivost-zbog-magle-kao-i-u-zoni-tunela-bancarevo-kod-nisa/ | tags: ["Vesti","magla","amss","tuneli","vidljivost"]
-- Koraksova ćerka: Humor za mog oca nije bio samo deo profesije, već način kako je pristupao životu | https://n1info.rs/vesti/koraksova-cerka-humor-za-mog-oca-nije-bio-samo-deo-profesije-vec-nacin-kako-je-pristupao-zivotu/ | tags: ["Vesti","tatjana koraksić","humor","karikature","danas","predrag koraksić koraks"]
-- Deo Novog Sada ostao bez struje i vode, očekuje se normalizacija sistema vodosnabdevanja | https://n1info.rs/vesti/deo-novog-sada-ostao-bez-struje-i-vode/ | tags: ["Vesti","bez vode","bez struje","novosadski vodovod"]
+- Pregled godine sa Jelenom Mirković, večeras u 20h: Ko se još probudio, a ko i dalje spava? | https://n1info.rs/najave-emisija/pregled-godine-sa-jelenom-mirkovic-veceras-u-20h-ko-se-jos-probudio-a-ko-i-dalje-spava/ | tags: ["Najave emisija","pregled godine","najave emisije"]
+- Vazduh bio zagađen u četiri grada, a u Požegi - veoma zagađen | https://n1info.rs/vesti/vazduh-bio-zagadjen-u-cetiri-grada-a-u-pozegi-veoma-zagadjen/ | tags: ["Vesti","zagađenje vazduha","agencija za zaštitu životne sredine"]
+- Ruski portal: Jovo Bakić najopasnija glava nove vlasti u Srbiji | https://n1info.rs/vesti/ruski-portal-jovo-bakic-najopasnija-glava-nove-vlasti-u-srbiji/ | tags: ["Vesti","srpski svet","eksplozija u bariču","studentska lista","jovo bakić","evropske integracije"]
+- ANEM: Bezbednost istraživačkih novinara u Srbiji na dnu lestvice | https://n1info.rs/vesti/anem-bezbednost-istrazivackih-novinara-u-srbiji-na-dnu-lestvice/ | tags: ["Vesti","anem","centar za razvoj lokalnih medija","bezbednost","istraživački novinari"]
+- Voda iz pukle cevi na Banjici već mesec dana teče ulicom, Vodovod ne reaguje | https://n1info.rs/vesti/voda-iz-pukle-cevi-na-banjici-vec-mesec-dana-tece-ulicom-vodovod-ne-reaguje/ | tags: ["Vesti","jkp beogradski vodovod i kanalizacija","banjica","cevi","voda"]
+- Dobrovoljni vatrogasci prvi stižu na lice mesta u selima, ostaju do kraja s profesionalcima | https://n1info.rs/vesti/dobrovoljna-vatrogasna-drustva-u-srbiji/ | tags: ["Vesti","požar","vatrogasci","dobrovoljno vatrogasno društvo","vatrogasac"]
+- Kreni-promeni: Odložiti rekonstrukciju Pariske dok se ne objave analize | https://n1info.rs/vesti/kreni-promeni-odloziti-rekonstrukciju-pariske-dok-se-ne-objave-analize/ | tags: ["Vesti","pešačka zona","kreni - promeni","grad beograd","pariska ulica"]
+- Putevi Srbije apelovali na vozače da budu oprezni zbog prognoziranih padavina | https://n1info.rs/vesti/putevi-srbije-apelovali-na-vozace-da-budu-oprezni-zbog-prognoziranih-padavina/ | tags: ["Vesti","oprez","putevi srbije","stanje na putevima"]
 
 ## Nova.rs
-Categories: {"svet":13,"sport":16,"zivot":1,"zabava":6,"ekonomija":3,"hronika":4,"ostalo":2,"politika":3,"drustvo":1,"kultura":1}
-- [svet] Tramp potvrdio napad na Iran: "Ovo je moralo da bude urađeno mnogo ranije, Iran nikada neće imati nuklearno oružje"
-- [svet] Aksios: Izrael pokušao da ubije novog iranskog vrhovnog vođu Modžtabu Hamneija u napadu na Mašhad
-- [svet] Eksplozije u Teheranu i Mašhadu nakon Trampovih pretnji Iranu, Izrael podigao stepen pripravnosti
-- [sport] Čuvena Amerikanka teško povređena, udario je automobil
-- [sport] Čudan kraj takmičenja i debakl čuvenog Slovenca
-- [svet] Prve fotografije eksplozije kamiona na Menhetnu: Razneta prikolica, najmanje osmoro povređenih FOTO
+Categories: {"kultura":4,"sport":11,"svet":5,"zabava":12,"drustvo":6,"zivot":5,"politika":4,"hronika":2,"ostalo":1}
+- [kultura] "Smrt miriše na prebranac, a vreme je ćelavo dete s šiljatim zubima": Miloš Perišić predstavlja "Nedelju palmi"
+- [sport] Tri tumora na mozgu nisu ga zaustavila: Ovo je jedna od najneverovatnijih priča iz sveta sporta
+- [svet] Tramp tvrdi da je Iran planirao da ga ubije: Pominje hemijske supstance, bombe i naoružane dronove, među metama i samiti NATO-a i G7
+- [zabava] "Ništa mi nije teško": Silvija Nedeljković se borila za potomstvo 17 godina, sada progovorila o svojim blizancima
+- [zabava] Dara Bubamara sprema sinu gala punoletstvo, a pevač Majami benda otkrio šta će se sve dešavati: "Od nje očekujemo svakakva iznenađenja"
+- [svet] BLOG Tramp tvrdi da je Iran spremao atentat na njega: "Imali su me na nišanu jednom, još dva puta su bili blizu"
 
 Uncategorized sample (for tuning):
-- Dnevnik - Cela emisija - 31.12.2026. | https://nova.rs/emisije/dnevnik-cela-emisija-31122026/ | tags: ["Emisije","dnevnik cela emisija"]
-- Među nama - Cela emisija - 31.12.2026. | https://nova.rs/emisije/medju-nama-cela-emisija-31122026/ | tags: ["Emisije","među nama cela emisija"]
+- "Dobri duh iz „dva’esšestice": Piše Ivan Mrđen | https://nova.rs/kolumne/dobri-duh-iz-dvaessestice-pise-ivan-mrdjen/ | tags: ["Kolumne","radomir saičić","čedomir jovanović","šesti oktobar","janez drnovšek"]
 
 ## B92
-Categories: {"svet":17,"ostalo":3,"sport":15,"zivot":17,"region":1,"kultura":3,"ekonomija":9,"politika":2,"zdravlje":4,"tehnologija":1,"zabava":2,"drustvo":5,"hronika":1}
-- [svet] Bačena "majka svih bombi"; Meta – Modžtaba Hamnei; Tramp: Rak mora biti iskorenjen; Iran gađao Izrael
-- [svet] Tramp nikad oštriji: "Najveći državni sponzor terorizma na svetu NIKADA ne sme da poseduje nuklearno oružje"
-- [ostalo] Na današnji dan, 2. januar
-- [sport] Podzijemski mora na pauzu
-- [svet] Rat – dan 1.772: Primirje isteklo, Moskva i Kijev razmenjuju optužbe; Ukrajina čeka švedske lovce FOTO/VIDEO
-- [sport] "Musijala ne može bez lekova, nikada nismo imali takav slučaj"
+Categories: {"sport":12,"svet":17,"ekonomija":10,"zivot":19,"hronika":3,"zabava":4,"tehnologija":3,"drustvo":2,"politika":3,"ostalo":1,"zdravlje":2,"kultura":4}
+- [sport] Šamarčina za Gatuzov Lacio na "Frankiju"!
+- [svet] Zelenski upozorava: "Rusija sprema novi pakao" FOTO
+- [svet] Jeziv snimak: Iranski dron se zakucao u američku ambasadu VIDEO
+- [sport] Navaro najavio teško gostovanje u Zagrebu
+- [ekonomija] Tesline isporuke iznad očekivanja analitičara
+- [zivot] Da li znate u kojoj godini braka ljudi najčešće počinju da varaju?
 
 Uncategorized sample (for tuning):
-- Na današnji dan, 2. januar | https://www.b92.net/info/razno/298562/na-danasnji-dan-2-januar/vest | tags: ["Info"]
-- Godina polovičnih odnosa, velikih emocija i bolnih istina: Ovako ćemo pamtiti 2026. | https://superzena.b92.net/superstav/marija/297723/sta-nam-je-odnela-a-sta-donela-2026-godina/vest | tags: []
-- Nije sve u osmehu: 13 znakova da je vaše dete zaista, zaista srećno | https://superzena.b92.net/dom-i-porodica/roditeljstvo/298483/13-znakova-da-je-vase-dete-zaista-zaista-srecno/vest | tags: []
+- Šest boja kose koje će obeležiti 2027. godinu – slavne lepotice ih već nose FOTO | https://superzena.b92.net/lepa-i-zdrava/lepota-zene/298630/6-boja-kose-koje-ce-obeleziti-2027-godinu/vest | tags: []
 
 ## Blic
-Categories: {"zabava":25,"ekonomija":8,"svet":15,"drustvo":5,"hronika":5,"zivot":7,"politika":3,"zdravlje":1,"ostalo":1}
-- [zabava] PRVI PUT O HAPŠENJU VLADIMIRA VOLKOVA Sandra Afrika iskreno o bivšem: "Žao mi je", dotakla se i udaje i majčinstva (Video)
-- [ekonomija] Raspisana nabavka za izradu projektne dokumentacije za dekomisiju reaktora RA u Vinči
-- [svet] "Ovo niste videli u modernoj istoriji!" Tramp potvrdio napad na Iran, pa poslao poruku svetskim liderima: "Pogledajte ono što sam vam dostavio i sve će vam biti jasno!"
-- [svet] SAD sprema nove udare na Kubu? Počelo prebacivanje vojne opreme
-- [zabava] BOBA, VIKTOR I SNAJKA U PRVOM REDU Na nastupu Lepe Brene vrvi:Fudbaler sa ženom razmenjuje nežnosti, a ona se popela na stolicu (Video)
-- [zabava] PERJE, VELIKI IZREZ I PROVIDNO Ceca na primorju za reprizu Nove godine u bombastičnom izdanju: Sve oči uprte u folk divu (VIDEO)
-
-Uncategorized sample (for tuning):
-- 'La Bamba': Preminuo Lui Peres, jedan od osnivača grupe Los Lobos | https://www.blic.rs/bbc/la-bamba-preminuo-lui-peres-jedan-od-osnivaca-grupe-los-lobos/zbmf5vm | tags: []
+Categories: {"kultura":4,"zivot":6,"drustvo":7,"zabava":17,"politika":9,"svet":9,"hronika":6,"ekonomija":12}
+- [kultura] "BIO SAM IZGUBLJEN" Netfliksov španski hit osvojio milione gledalaca: Reditelj otkrio kako je nastala njegova neobična priča
+- [zivot] Pahuljica na radijatoru nije tu bez razloga: Evo šta znači i koju funkciju ima tokom zime
+- [drustvo] Kolaps na ulazu u Rumuniju iz Srbije: Gužve su na tri ključna prelaza, granična policija otkrila alternative
+- [zabava] Nadica Ademov u tajnosti spremila iznenađenje publici: Za dva dana ostvarila neverovatan uspeh
+- [zabava] "SAMO DA NISMO U BOLNICI I ZATVORU" Nataša Bekvalac o lekcijama iz 2026. godine, bivšima i željama: "Kod tvrdoglavih i glupljih kao ja ide teže" (Video)
+- [politika] "Ako nova Vlada to sada ne uradi, neće nikad" Politikolog otkrio 2 stvari koje su ključne u narednim nedeljama: Šoškić ima rok, a ovo su glavne prepreke
 
 ## Politika
-Categories: {"ostalo":11,"svet":8,"zabava":1}
-- [ostalo] Olgu traži pola Evrope
-- [ostalo] Usred zime i do 18 stepeni
-- [svet] Iran uzvratio raketama ka Izraelu
-- [svet] Amerika i Izrael ponovo napali Iran, Tramp se oglasio
-- [svet] Nemačka dve noći u haosu: umesto slavlja, ulični rat
-- [ostalo] Hamnei meta atentata
+Categories: {"ostalo":5,"zabava":1,"svet":10,"sport":4}
+- [ostalo] Nemiri u Bangladešu, vlasti zabranile sva okupljanja
+- [zabava] Het-trik Pelegrina, Fiorentina nanela prvi poraz Laciju ove sezone u Seriji A
+- [svet] Broj poginulih u Iranu porastao na 161, Teheran proširio spisak ciljeva
+- [svet] Aksios: Tramp i Ajzenkot u Mar-a-Lagu dogovorili novu vojnu operaciju protiv Irana
+- [svet] Teheranska berza poništila sve današnje transakcije
+- [sport] Filip Đuričić izostavljen iz sastava APOEL-a posle objave na Instagramu
 
 Uncategorized sample (for tuning):
-- Olgu traži pola Evrope | https://www.politika.rs/scc/clanak/816251/olgu-trazi-pola-evrope | tags: []
-- Usred zime i do 18 stepeni | https://www.politika.rs/scc/clanak/816250/usred-zime-i-do-18-stepeni | tags: []
-- Hamnei meta atentata | https://www.politika.rs/scc/clanak/816247/hamnei-meta-atentata | tags: []
-- Od manikira do borbenih dronova | https://www.politika.rs/scc/clanak/816246/od-manikira-do-borbenih-dronova | tags: []
-- Magla progutala auto-put | https://www.politika.rs/scc/clanak/816245/magla-progutala-auto-put | tags: []
-- Ratni bubnjevi oko Nila | https://www.politika.rs/scc/clanak/816243/ratni-bubnjevi-oko-nila | tags: []
-- Drakula i Frankenštajn od sada pripadaju svima | https://www.politika.rs/scc/clanak/816242/drakula-i-frankenstajn-od-sada-pripadaju-svima | tags: []
-- Oko 10.000 ljudi skočilo u hladno more kod Haga | https://www.politika.rs/scc/clanak/816238/oko-10-000-ljudi-skocilo-u-hladno-more-kod-haga | tags: []
+- Nemiri u Bangladešu, vlasti zabranile sva okupljanja | https://www.politika.rs/scc/clanak/816335/nemiri-u-bangladesu-vlasti-zabranile-sva-okupljanja | tags: []
+- Kličko objavio fotografije sa vidljivim vojnim podacima | https://www.politika.rs/scc/clanak/816357/klicko-objavio-fotografije-sa-vidljivim-vojnim-podacima | tags: []
+- Hoće li cela Srbija ponovo na birališta | https://www.politika.rs/scc/clanak/816355/hoce-li-cela-srbija-ponovo-na-biralista | tags: []
+- Arakči: Vojne baze SAD u regionu legitimni ciljevi | https://www.politika.rs/scc/clanak/816343/arakci-vojne-baze-sad-u-regionu-legitimni-ciljevi | tags: []
+- Sa tržišta povučene dečje patike sa platforme „Šein” zbog opasnih hemikalija | https://www.politika.rs/scc/clanak/816348/sa-trzista-povucene-decje-patike-sa-platforme-sein-zbog-opasnih-hemikalija | tags: []
 
 ## RTS
-Categories: {"svet":3,"ekonomija":3,"drustvo":7,"ostalo":1,"zivot":2,"politika":1,"hronika":1,"region":2}
-- [svet] SAD i Izrael izveli nove udare na Iran, Teheran uzvraća raketama i dronovima; Tramp: Ako napadnu energetske objekte, biće zbrisani
-- [svet] Novogodišnju noć u Nemačkoj obeležili pogibije, teške povrede, požari i napadi na vatrogasce
-- [ekonomija] Cene energenata glavni izazov u Srbiji; Bodroža: Sve projekcije rasta BDP-a su ohrabrujuće
+Categories: {"svet":5,"drustvo":7,"politika":2,"zivot":2,"ekonomija":3,"hronika":1}
+- [svet] Novi udari SAD i Izraela na Iran – skoro 100 mrtvih, oprečne informacije o sudbini Modžtabe Hamneija; Teheran uzvraća napadima širom regiona
+- [svet] Trampovo zbogom Unesku – milionski dugovi i borba za globalni uticaj
+- [svet] Ruski napad na Sumi, povređeno 14 osoba; Finska strahuje za bezbednost, Stub ukazao na pretnju iz Rusije
 - [drustvo] Od zgarišta do novih šuma – kako će se obnavljati Deliblatska peščara
-- [drustvo] Prve bebe u 2027. godini – dečaci u vođstvu, gradovi daruju novorođenčad
-- [ostalo] Normalizuje se snabdevanje strujom i vodom u Novom Sadu
-
-Uncategorized sample (for tuning):
-- Normalizuje se snabdevanje strujom i vodom u Novom Sadu | https://www.rts.rs/vesti/servisne-informacije/6119328/normalizuje-se-snabdevanje-strujom-i-vodom-u-novom-sadu.html | tags: ["Servisne vesti"]
+- [drustvo] Voda u Bariču i dalje nije za piće, novčanice oštećene u eksploziji mogu da se zamene do 31. avgusta 2027. godine
+- [drustvo] Praznična euforija, januarsko trežnjenje – gde nam nestaje novac i kako se đavo krije u sitnim troškovima
